@@ -451,7 +451,7 @@ export const generatedArticles: KnowledgeArticle[] = [
     "pillar": "Sell",
     "type": "Glossary",
     "difficulty": "Intro",
-    "lastUpdated": "November 5, 2026",
+    "lastUpdated": "November 30, 2026",
     "published": "2026-01-23",
     "tags": [
       "kpi",
