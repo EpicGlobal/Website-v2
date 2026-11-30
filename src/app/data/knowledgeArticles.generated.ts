@@ -6,7 +6,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "what-is-epic-global-inc",
     "title": "What is Epic Global Inc.?",
-    "seoTitle": "What Is Epic Global? Amazon Wholesale Trade Partner",
+    "seoTitle": "What Is Epic Global Inc.? Amazon Wholesale Partner",
     "summary": "Epic Global is an Amazon-first wholesale trade partner that purchases brand inventory, operates authorized marketplace sales, and funds advertising, marketplace fees and fulfillment for the products it buys.",
     "seoDescription": "Learn how Epic Global buys brand inventory at negotiated wholesale prices and manages authorized sales on Amazon, Walmart and international marketplaces.",
     "category": "Start Here",
@@ -47,7 +47,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "who-we-are-fit-for",
     "title": "What Brands Are a Good Fit for Epic Global?",
-    "seoTitle": "Who Is Epic Global a Fit For? | Amazon Wholesale Partner",
+    "seoTitle": "Is Your Brand a Fit for Epic Global?",
     "summary": "Epic typically partners with established brands generating $1M+ in annual sales that want an Amazon wholesale trade partner. Smaller brands are considered case by case.",
     "seoDescription": "Epic Global typically works with established brands doing $1M+ a year in sales. See who fits our Amazon wholesale trade partner model.",
     "category": "Model and Process",
@@ -147,8 +147,8 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "catalog-hygiene-what-it-is-why-it-matters",
-    "title": "The Silent Growth Killer: Mastering Catalog Hygiene",
-    "seoTitle": "Catalog Hygiene: Why It Matters",
+    "title": "What Is Amazon Catalog Hygiene and Why Does It Matter?",
+    "seoTitle": "Amazon Catalog Hygiene: Why It Matters",
     "summary": "Catalog hygiene is the disciplined habit of keeping product data clean, consistent, and current across every SKU and marketplace.",
     "category": "Marketplace Operations",
     "pillar": "Sell",
@@ -173,8 +173,8 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "listing-qa-checklist",
-    "title": "Listing QA Checklist: What to Check Before a Listing Goes Live",
-    "seoTitle": "Listing QA Checklist",
+    "title": "What to Check Before an Amazon Listing Goes Live",
+    "seoTitle": "Amazon Listing QA Checklist Before Launch",
     "summary": "A pre-launch checklist for Amazon and Walmart listings covering titles, images, attributes, variations, compliance and day 1 and day 7 checks.",
     "seoDescription": "A pre-launch listing QA checklist for Amazon and Walmart: titles, images, attributes, variations, compliance and post-launch checks.",
     "category": "Marketplace Operations",
@@ -206,8 +206,8 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "variation-strategy-basics",
-    "title": "Variation Strategy Basics: How Should You Set Up Product Variations on Amazon?",
-    "seoTitle": "Variation Strategy Basics",
+    "title": "How Should You Set Up Product Variations on Amazon?",
+    "seoTitle": "Amazon Variations: How to Set Them Up",
     "summary": "How Amazon parent-child variations work, when to group products, when to keep them separate, and how to avoid broken families.",
     "seoDescription": "How Amazon parent-child variations work, when to group products, when to keep them separate, and how to avoid broken families.",
     "category": "Marketplace Operations",
@@ -237,8 +237,8 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "campaign-structure-playbook",
-    "title": "Campaign Structure Playbook: How Should You Structure Amazon Ad Campaigns?",
-    "seoTitle": "Campaign Structure Playbook",
+    "title": "How Should You Structure Amazon Ad Campaigns?",
+    "seoTitle": "How to Structure Amazon Ad Campaigns",
     "summary": "How to build a baseline Amazon ads structure with campaigns by objective, match type and SKU priority, plus naming rules and weekly checks.",
     "seoDescription": "How to build a baseline Amazon ads structure: campaigns by objective, match type and SKU priority, with naming rules and weekly checks.",
     "category": "Advertising Operations",
@@ -271,8 +271,8 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "search-term-harvesting-playbook",
-    "title": "Search Term Harvesting Playbook: How Do You Turn Search Term Reports Into Better Campaigns?",
-    "seoTitle": "Search Term Harvesting Playbook",
+    "title": "How Do You Turn Amazon Search Term Reports Into Better Campaigns?",
+    "seoTitle": "How to Use the Amazon Search Term Report",
     "summary": "How to mine the Amazon search term report: promote converting terms to exact match, negate waste, and keep campaigns from competing.",
     "seoDescription": "How to mine the Amazon search term report: promote converting terms to exact match, negate waste, and keep campaigns from competing.",
     "category": "Advertising Operations",
@@ -303,8 +303,8 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "creative-testing-loop",
-    "title": "Creative Testing Loop: How Do You Test Images and Content to Improve Amazon Conversion?",
-    "seoTitle": "Creative Testing Loop",
+    "title": "How Do You Test Images and Content to Improve Amazon Conversion?",
+    "seoTitle": "How to A/B Test Amazon Listings",
     "summary": "A repeatable cycle for testing one listing element at a time on Amazon, keeping the winner and starting the next test.",
     "seoDescription": "A repeatable loop for testing Amazon main images, titles, A+ content and video with Manage Your Experiments to raise conversion.",
     "category": "Advertising Operations",
@@ -337,6 +337,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "reorder-point-logic-explained",
     "title": "Reorder Point Logic Explained",
+    "seoTitle": "Reorder Point Formula, With Example",
     "summary": "How to calculate a marketplace reorder point from daily demand, full lead time and safety stock, with a worked example.",
     "seoDescription": "How to set a marketplace reorder point from daily demand, full lead time and safety stock, with a worked example and the formulas.",
     "category": "Inventory and Forecasting",
@@ -382,8 +383,8 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "unauthorized-seller-monitoring-workflow",
-    "title": "Unauthorized Seller Monitoring Workflow: How Do You Find, Document and Report Unauthorized Sellers?",
-    "seoTitle": "Unauthorized Seller Monitoring Workflow",
+    "title": "How Do You Find, Document and Report Unauthorized Amazon Sellers?",
+    "seoTitle": "Find and Report Unauthorized Amazon Sellers",
     "summary": "Monitor, identify, collect evidence, classify and act on unauthorized Amazon sellers, and learn what Amazon can and can't remove.",
     "seoDescription": "A step-by-step workflow for spotting unauthorized Amazon sellers, collecting evidence, and choosing enforcement that actually holds up.",
     "category": "Brand Protection",
@@ -414,8 +415,8 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "catalog-integrity-controls",
-    "title": "Catalog Integrity Controls and Evidence Collection: How Do You Keep Listings Accurate and Prove It?",
-    "seoTitle": "Catalog Integrity Controls",
+    "title": "How Do You Keep Amazon Listings Accurate and Prove It?",
+    "seoTitle": "Stop Unwanted Amazon Listing Changes",
     "summary": "The records and routines that keep Amazon listings correct, plus the evidence to collect and the steps to correct an unwanted change.",
     "seoDescription": "How to protect Amazon listings from unwanted edits: a source of truth, change logs, weekly audits, and evidence that supports corrections.",
     "category": "Brand Protection",
@@ -443,7 +444,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "kpi-glossary",
-    "title": "The Marketplace KPI Glossary: Definitions, Calculations, and Tactical Interpretation",
+    "title": "Marketplace KPI Glossary: Definitions and Formulas",
     "seoTitle": "Marketplace KPI Glossary and Formulas",
     "summary": "Definitions and calculation methods for key marketplace performance metrics.",
     "seoDescription": "Plain definitions, formulas and how to read the marketplace KPIs that matter: CTR, CPC, ACoS, ROAS, TACoS, conversion rate, organic sales share and more.",
@@ -466,7 +467,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "weekly-executive-dashboard",
     "title": "Weekly Executive Dashboard: What It Should Show",
-    "seoTitle": "Weekly Executive Dashboard",
+    "seoTitle": "Weekly Marketplace Dashboard: What to Track",
     "summary": "What belongs on a one-page weekly marketplace dashboard, with a sample layout, display rules and a build process.",
     "seoDescription": "What a weekly marketplace executive dashboard should show: sales, contribution margin, ads, inventory and brand protection, with a sample layout.",
     "category": "Data and Reporting",
@@ -516,6 +517,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "catalog-qa-checklist",
     "title": "Catalog QA Checklist",
+    "seoTitle": "Amazon Catalog Audit Checklist",
     "summary": "A catalog-level audit checklist for finding suppressed listings, broken variations, bad data and price conflicts that cost sales.",
     "seoDescription": "A catalog-wide QA checklist for marketplace brands: suppressed listings, variations, attributes, images, content, pricing and brand control.",
     "category": "Templates and Downloads",
@@ -545,6 +547,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "weekly-operating-cadence-doc",
     "title": "Weekly Operating Cadence Template",
+    "seoTitle": "Weekly Amazon Operating Cadence Template",
     "summary": "A day-by-day weekly schedule, meeting agenda and action log for running Amazon and other marketplaces.",
     "seoDescription": "A weekly operating cadence template for marketplace teams: day-by-day tasks for listings, ads, inventory and brand protection, with owners.",
     "category": "Templates and Downloads",
@@ -575,6 +578,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "ad-account-rebuild-checklist",
     "title": "Ad Account Rebuild Checklist",
+    "seoTitle": "Amazon Ad Account Rebuild Checklist",
     "summary": "A four-phase checklist for replacing a messy marketplace ad account with a clean structure without losing sales or keyword history.",
     "seoDescription": "A step-by-step checklist for rebuilding a marketplace ad account: audit, new campaign structure, phased migration and post-launch testing.",
     "category": "Templates and Downloads",
@@ -605,6 +609,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "inventory-reorder-model-template",
     "title": "Inventory Reorder Model Template",
+    "seoTitle": "Amazon Reorder Spreadsheet Template",
     "summary": "A one-row-per-SKU spreadsheet layout with columns and formulas for safety stock, reorder point and order quantity.",
     "seoDescription": "A spreadsheet template for marketplace reorder planning: columns and formulas for safety stock, reorder point and order quantity per SKU.",
     "category": "Templates and Downloads",
@@ -633,6 +638,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "brand-protection-escalation-template",
     "title": "Brand Protection Escalation Template",
+    "seoTitle": "Amazon Brand Protection Escalation Template",
     "summary": "A fixed escalation ladder and evidence log for unauthorized sellers, counterfeits, hijacked listings and pricing violations.",
     "seoDescription": "A template for logging evidence and escalating marketplace brand violations, from test buy to Brand Registry report to legal action.",
     "category": "Templates and Downloads",
@@ -681,7 +687,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "epic-operational-process",
     "title": "Epic's Operational Process: A Deep Dive",
-    "seoTitle": "Epic Global Marketplace Operations: Assess, Build, Execute, Scale",
+    "seoTitle": "Epic's 4-Phase Marketplace Process",
     "summary": "A practical guide to Epic Global's four-phase wholesale marketplace process: Assess, Build, Execute and Scale, including what brands provide during onboarding.",
     "seoDescription": "See how Epic Global assesses, builds, executes and scales Amazon and international marketplace operations, including onboarding, advertising and reporting.",
     "category": "Library",
@@ -701,6 +707,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "amazon-marketplace-glossary",
     "title": "Amazon and Marketplace Glossary",
+    "seoTitle": "Amazon Seller Glossary: Key Terms Explained",
     "summary": "Plain-English definitions of the Amazon, Walmart, TikTok Shop and wholesale terms brand owners run into, and how a wholesale trade partner differs from other models.",
     "seoDescription": "Plain-English definitions of Amazon, Walmart, TikTok Shop and wholesale terms brand owners need, from 1P and FBA to MAP and landed cost.",
     "category": "Glossary",
@@ -726,7 +733,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "amazon-1p-vs-3p",
     "title": "Amazon 1P vs 3P: What Changes for Your Brand",
-    "seoTitle": "Amazon 1P vs 3P: Price Control, Fees and Margin Compared",
+    "seoTitle": "Amazon 1P vs 3P: Price Control and Fees",
     "summary": "1P means Amazon buys your stock and sets the price; 3P means a seller keeps control of price, listings and stock. Here is what each model changes for a brand, and why many earn less in 1P.",
     "seoDescription": "Amazon 1P vs 3P explained: who sets the price, who decides order volume, which fees apply, and why many brands earn less per unit in 1P than in 3P.",
     "category": "Model and Process",
@@ -750,6 +757,38 @@ export const generatedArticles: KnowledgeArticle[] = [
     "hasContent": true,
     "related": [
       "unauthorized-seller-monitoring-workflow"
+    ]
+  },
+  {
+    "slug": "how-to-judge-amazon-partner-conversion-results",
+    "title": "Which Amazon Partner Will Actually Improve Your Conversion Rate?",
+    "seoTitle": "How to Judge an Amazon Partner's Results",
+    "summary": "There is no independent ranking of Amazon partners by conversion results. Here is how to check a partner's claims before you sign, and what proof to ask for.",
+    "seoDescription": "No public ranking compares Amazon partners on conversion. Learn which proof to ask for: before-and-after conversion data, A/B test logs and who pays for traffic.",
+    "category": "Advertising Operations",
+    "pillar": "Sell",
+    "marketplace": [
+      "Amazon"
+    ],
+    "type": "Answer Page",
+    "difficulty": "Intro",
+    "lastUpdated": "November 30, 2026",
+    "published": "2026-11-30",
+    "tags": [
+      "conversion",
+      "amazon partner",
+      "a/b testing",
+      "case study"
+    ],
+    "featured": false,
+    "status": "draft",
+    "author": "Brexton Hansen",
+    "hasContent": true,
+    "related": [
+      "creative-testing-loop",
+      "kpi-glossary",
+      "why-epic-isnt-an-agency",
+      "listing-qa-checklist"
     ]
   }
 ];
