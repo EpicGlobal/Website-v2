@@ -147,6 +147,13 @@ export function WhatWeAre() {
               <a href="#how-it-works" className={`text-base font-semibold underline-offset-4 hover:underline ${HEAD}`}>
                 How it works &darr;
               </a>
+              <p className={`mt-4 text-sm ${MUTED}`}>
+                Want the economics in detail? Read{' '}
+                <Link href="/knowledge-base/how-our-model-works" className={`font-semibold underline underline-offset-4 ${HEAD}`}>
+                  who pays which costs in our model
+                </Link>
+                .
+              </p>
             </div>
             <div>
               <h2 className="sr-only">The model in four lines</h2>
