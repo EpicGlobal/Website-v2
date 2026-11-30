@@ -72,7 +72,7 @@ Epic's published [Sutera case study](/case-studies/sutera-amazon-fees-conversion
 - **What was tested:** titles, bullet points, images and video on Sutera's Amazon US listings, across its top 10 products by sales.
 - **How many tests won:** 6 of those 10 products had a successful A/B test.
 - **The size of the lift:** an average 21% relative increase in conversion across the successful tests. That's a relative change, not 21 percentage points: for example, a listing converting at 10.0% would move to about 12.1%.
-- **Disclosure:** Sutera is owned by members of Epic Global's leadership, rather than by Epic Global Inc. These results are from that relationship and are not a guarantee of performance for other brands.
+- **Disclosure:** Sutera is owned by members of Epic's leadership. It is not owned by Epic Global Inc. Results for other brands will differ.
 
 ## Questions to ask before you sign
 
