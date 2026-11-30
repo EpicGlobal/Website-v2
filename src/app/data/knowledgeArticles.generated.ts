@@ -761,10 +761,10 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "how-to-judge-amazon-partner-conversion-results",
-    "title": "Which Amazon Partner Will Actually Improve Your Conversion Rate?",
-    "seoTitle": "How to Judge an Amazon Partner's Results",
-    "summary": "There is no independent ranking of Amazon partners by conversion results. Here is how to check a partner's claims before you sign, and what proof to ask for.",
-    "seoDescription": "No public ranking compares Amazon partners on conversion. Learn which proof to ask for: before-and-after conversion data, A/B test logs and who pays for traffic.",
+    "title": "How Can You Tell Whether an Amazon Partner Will Improve Conversion?",
+    "seoTitle": "How to Judge an Amazon Partner's Conversion Results",
+    "summary": "There is no standardized, audited ranking of Amazon partners by conversion results. Here is how to check a partner's evidence before you sign.",
+    "seoDescription": "No audited ranking compares Amazon partners on conversion. Learn what proof to ask for: per-product data, A/B test records, test conditions and profit.",
     "category": "Advertising Operations",
     "pillar": "Sell",
     "marketplace": [
