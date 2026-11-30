@@ -176,7 +176,6 @@ export const organizationSchema = {
       '@type': 'ContactPoint',
       contactType: 'Sales',
       telephone: siteConfig.telephone,
-      email: siteConfig.contactEmail,
       areaServed: siteConfig.areaServed,
       availableLanguage: ['English'],
     },

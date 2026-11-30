@@ -192,7 +192,7 @@ export function KnowledgeArticle({ article, related: relatedArticles, body }: Kn
           <div className={INNER}>
             <h2 className={`${H2} mb-4`}>Ready to see how this works for your brand?</h2>
             <p className={`text-lg leading-relaxed max-w-2xl mb-8 ${BODY}`}>
-              Let&apos;s walk through your catalog, marketplace presence, and growth goals. Or email <a href={`mailto:${siteConfig.contactEmail}`} className="underline underline-offset-2 font-medium">{siteConfig.contactEmail}</a>.
+              Let&apos;s walk through your catalog, marketplace presence, and growth goals.
             </p>
             <CtaButton variant="primary" size="lg" location="Knowledge Article Page - Bottom CTA" />
           </div>

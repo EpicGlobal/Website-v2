@@ -318,11 +318,7 @@ export function WhatWeAre() {
             <div className="max-w-2xl">
               <h2 className={`${H2} mb-4`}>Questions about how this works?</h2>
               <p className={`text-lg leading-relaxed ${BODY}`}>
-                Let&apos;s walk through your catalog, marketplace presence, and growth goals. Or email{' '}
-                <a href={`mailto:${siteConfig.contactEmail}`} className={`underline underline-offset-2 font-medium ${HEAD}`}>
-                  {siteConfig.contactEmail}
-                </a>
-                .
+                Let&apos;s walk through your catalog, marketplace presence, and growth goals.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4 shrink-0 self-start sm:self-auto">

@@ -81,7 +81,7 @@ export function FAQ({ links = {} }: { links?: Record<string, FaqLink> }) {
         <div className={INNER}>
           <h2 className={`${H2} mb-4`}>Still have questions?</h2>
           <p className={`text-lg leading-relaxed max-w-2xl mb-8 ${BODY}`}>
-            Let&apos;s talk through your specific situation and see if our operating model is a fit. Or email <a href={`mailto:${siteConfig.contactEmail}`} className="underline underline-offset-2 font-medium">{siteConfig.contactEmail}</a>.
+            Let&apos;s talk through your specific situation and see if our operating model is a fit.
           </p>
           <div className="flex flex-col sm:flex-row sm:items-center gap-4">
             <CtaButton variant="primary" size="lg" location="FAQ Page - Still Have Questions CTA" />

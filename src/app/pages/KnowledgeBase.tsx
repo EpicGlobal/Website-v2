@@ -327,7 +327,7 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles }: K
         <div className={`${INNER} border-t ${RULE} pt-14`}>
           <h2 className={`${H2} mb-4`}>Can&apos;t find what you&apos;re looking for?</h2>
           <p className={`text-lg leading-relaxed max-w-2xl mb-8 ${BODY}`}>
-            Let&apos;s talk through your specific situation and map the right approach. Or email <a href={`mailto:${siteConfig.contactEmail}`} className="underline underline-offset-2 font-medium">{siteConfig.contactEmail}</a>.
+            Let&apos;s talk through your specific situation and map the right approach.
           </p>
           <div className="flex flex-col sm:flex-row sm:items-center gap-4">
             <CtaButton variant="primary" size="lg" location="Knowledge Base Page - Final CTA" />
