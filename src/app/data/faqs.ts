@@ -26,7 +26,7 @@ export const FAQS: Faq[] = [
   {
     question: 'Which marketplaces do you operate on?',
     answer:
-      'Amazon is our main marketplace: we have sold on Amazon since 2015, including Amazon US, CA, EU and other regions. We also run Walmart, eBay, TikTok Shop, Temu, Mercado Libre, Coupang, Shopee, Lazada, Rakuten and Naver, in the regions where they fit your catalog. We prioritize marketplaces based on your brand\'s category fit and regional opportunity. During assessment, we\'ll map which platforms make sense for your catalog. Coming in 2027: Macy\'s, Nordstrom, Lowe\'s and Kohl\'s.',
+      'Amazon is our main marketplace: we have sold on Amazon since 2015, including Amazon US, CA, EU and other regions. We also run Walmart, Target, Kohl's, eBay, TikTok Shop, Temu, Mercado Libre, Coupang, Shopee, Lazada, Rakuten and Naver, in the regions where they fit your catalog. We prioritize marketplaces based on your brand\'s category fit and regional opportunity. During assessment, we\'ll map which platforms make sense for your catalog. Coming in 2027: Macy\'s, Nordstrom and Lowe\'s.',
   },
   {
     question: 'What do you need from us to get started?',
