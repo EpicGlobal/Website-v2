@@ -1,6 +1,6 @@
 ---
 title: "What is Epic Global Inc.?"
-seoTitle: "What Is Epic Global? Amazon Wholesale Trade Partner"
+seoTitle: "What Is Epic Global Inc.? Amazon Wholesale Partner"
 summary: "Epic Global is an Amazon-first wholesale trade partner that purchases brand inventory, operates authorized marketplace sales, and funds advertising, marketplace fees and fulfillment for the products it buys."
 seoDescription: "Learn how Epic Global buys brand inventory at negotiated wholesale prices and manages authorized sales on Amazon, Walmart and international marketplaces."
 category: "Start Here"

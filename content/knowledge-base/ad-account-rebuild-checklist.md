@@ -1,5 +1,6 @@
 ---
 title: "Ad Account Rebuild Checklist"
+seoTitle: "Amazon Ad Account Rebuild Checklist"
 summary: "A four-phase checklist for replacing a messy marketplace ad account with a clean structure without losing sales or keyword history."
 seoDescription: "A step-by-step checklist for rebuilding a marketplace ad account: audit, new campaign structure, phased migration and post-launch testing."
 category: "Templates and Downloads"

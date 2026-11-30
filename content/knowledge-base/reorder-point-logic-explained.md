@@ -1,5 +1,6 @@
 ---
 title: "Reorder Point Logic Explained"
+seoTitle: "Reorder Point Formula, With Example"
 summary: "How to calculate a marketplace reorder point from daily demand, full lead time and safety stock, with a worked example."
 seoDescription: "How to set a marketplace reorder point from daily demand, full lead time and safety stock, with a worked example and the formulas."
 category: "Inventory and Forecasting"

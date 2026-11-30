@@ -1,5 +1,6 @@
 ---
 title: "Inventory Reorder Model Template"
+seoTitle: "Amazon Reorder Spreadsheet Template"
 summary: "A one-row-per-SKU spreadsheet layout with columns and formulas for safety stock, reorder point and order quantity."
 seoDescription: "A spreadsheet template for marketplace reorder planning: columns and formulas for safety stock, reorder point and order quantity per SKU."
 category: "Templates and Downloads"

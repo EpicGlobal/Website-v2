@@ -1,6 +1,6 @@
 ---
 title: "Campaign Structure Playbook: How Should You Structure Amazon Ad Campaigns?"
-seoTitle: "Campaign Structure Playbook"
+seoTitle: "How to Structure Amazon Ad Campaigns"
 summary: "How to build a baseline Amazon ads structure with campaigns by objective, match type and SKU priority, plus naming rules and weekly checks."
 seoDescription: "How to build a baseline Amazon ads structure: campaigns by objective, match type and SKU priority, with naming rules and weekly checks."
 category: "Advertising Operations"

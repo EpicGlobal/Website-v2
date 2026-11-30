@@ -1,5 +1,6 @@
 ---
 title: "Amazon and Marketplace Glossary"
+seoTitle: "Amazon Seller Glossary: Key Terms Explained"
 summary: "Plain-English definitions of the Amazon, Walmart, TikTok Shop and wholesale terms brand owners run into, and how a wholesale trade partner differs from other models."
 seoDescription: "Plain-English definitions of Amazon, Walmart, TikTok Shop and wholesale terms brand owners need, from 1P and FBA to MAP and landed cost."
 category: "Glossary"

@@ -1,5 +1,6 @@
 ---
 title: "Catalog QA Checklist"
+seoTitle: "Amazon Catalog Audit Checklist"
 summary: "A catalog-level audit checklist for finding suppressed listings, broken variations, bad data and price conflicts that cost sales."
 seoDescription: "A catalog-wide QA checklist for marketplace brands: suppressed listings, variations, attributes, images, content, pricing and brand control."
 category: "Templates and Downloads"

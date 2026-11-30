@@ -1,6 +1,6 @@
 ---
 title: "The Silent Growth Killer: Mastering Catalog Hygiene"
-seoTitle: "Catalog Hygiene: Why It Matters"
+seoTitle: "Amazon Catalog Hygiene: Why It Matters"
 summary: "Catalog hygiene is the disciplined habit of keeping product data clean, consistent, and current across every SKU and marketplace."
 category: "Marketplace Operations"
 pillar: "Sell"

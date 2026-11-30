@@ -1,6 +1,6 @@
 ---
 title: "Search Term Harvesting Playbook: How Do You Turn Search Term Reports Into Better Campaigns?"
-seoTitle: "Search Term Harvesting Playbook"
+seoTitle: "How to Use the Amazon Search Term Report"
 summary: "How to mine the Amazon search term report: promote converting terms to exact match, negate waste, and keep campaigns from competing."
 seoDescription: "How to mine the Amazon search term report: promote converting terms to exact match, negate waste, and keep campaigns from competing."
 category: "Advertising Operations"

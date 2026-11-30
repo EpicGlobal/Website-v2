@@ -1,5 +1,6 @@
 ---
 title: "Brand Protection Escalation Template"
+seoTitle: "Amazon Brand Protection Escalation Template"
 summary: "A fixed escalation ladder and evidence log for unauthorized sellers, counterfeits, hijacked listings and pricing violations."
 seoDescription: "A template for logging evidence and escalating marketplace brand violations, from test buy to Brand Registry report to legal action."
 category: "Templates and Downloads"

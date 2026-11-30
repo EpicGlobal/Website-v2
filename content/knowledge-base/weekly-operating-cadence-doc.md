@@ -1,5 +1,6 @@
 ---
 title: "Weekly Operating Cadence Template"
+seoTitle: "Weekly Amazon Operating Cadence Template"
 summary: "A day-by-day weekly schedule, meeting agenda and action log for running Amazon and other marketplaces."
 seoDescription: "A weekly operating cadence template for marketplace teams: day-by-day tasks for listings, ads, inventory and brand protection, with owners."
 category: "Templates and Downloads"

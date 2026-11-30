@@ -1,6 +1,6 @@
 ---
 title: "Epic's Operational Process: A Deep Dive"
-seoTitle: "Epic Global Marketplace Operations: Assess, Build, Execute, Scale"
+seoTitle: "Epic's 4-Phase Marketplace Process"
 summary: "A practical guide to Epic Global's four-phase wholesale marketplace process: Assess, Build, Execute and Scale, including what brands provide during onboarding."
 seoDescription: "See how Epic Global assesses, builds, executes and scales Amazon and international marketplace operations, including onboarding, advertising and reporting."
 category: "Library"

@@ -1,6 +1,6 @@
 ---
 title: "Weekly Executive Dashboard: What It Should Show"
-seoTitle: "Weekly Executive Dashboard"
+seoTitle: "Weekly Marketplace Dashboard: What to Track"
 summary: "What belongs on a one-page weekly marketplace dashboard, with a sample layout, display rules and a build process."
 seoDescription: "What a weekly marketplace executive dashboard should show: sales, contribution margin, ads, inventory and brand protection, with a sample layout."
 category: "Data and Reporting"
