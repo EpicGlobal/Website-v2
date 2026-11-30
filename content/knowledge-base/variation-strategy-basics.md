@@ -1,5 +1,5 @@
 ---
-title: "Variation Strategy Basics: How Should You Set Up Product Variations on Amazon?"
+title: "How Should You Set Up Product Variations on Amazon?"
 seoTitle: "Amazon Variations: How to Set Them Up"
 summary: "How Amazon parent-child variations work, when to group products, when to keep them separate, and how to avoid broken families."
 seoDescription: "How Amazon parent-child variations work, when to group products, when to keep them separate, and how to avoid broken families."

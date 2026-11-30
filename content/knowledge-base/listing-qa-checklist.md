@@ -1,5 +1,5 @@
 ---
-title: "Listing QA Checklist: What to Check Before a Listing Goes Live"
+title: "What to Check Before an Amazon Listing Goes Live"
 seoTitle: "Amazon Listing QA Checklist Before Launch"
 summary: "A pre-launch checklist for Amazon and Walmart listings covering titles, images, attributes, variations, compliance and day 1 and day 7 checks."
 seoDescription: "A pre-launch listing QA checklist for Amazon and Walmart: titles, images, attributes, variations, compliance and post-launch checks."

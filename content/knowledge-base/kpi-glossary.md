@@ -1,5 +1,5 @@
 ---
-title: "The Marketplace KPI Glossary: Definitions, Calculations, and Tactical Interpretation"
+title: "Marketplace KPI Glossary: Definitions and Formulas"
 seoTitle: "Marketplace KPI Glossary and Formulas"
 summary: "Definitions and calculation methods for key marketplace performance metrics."
 seoDescription: "Plain definitions, formulas and how to read the marketplace KPIs that matter: CTR, CPC, ACoS, ROAS, TACoS, conversion rate, organic sales share and more."

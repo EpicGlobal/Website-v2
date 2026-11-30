@@ -1,5 +1,5 @@
 ---
-title: "Catalog Integrity Controls and Evidence Collection: How Do You Keep Listings Accurate and Prove It?"
+title: "How Do You Keep Amazon Listings Accurate and Prove It?"
 seoTitle: "Stop Unwanted Amazon Listing Changes"
 summary: "The records and routines that keep Amazon listings correct, plus the evidence to collect and the steps to correct an unwanted change."
 seoDescription: "How to protect Amazon listings from unwanted edits: a source of truth, change logs, weekly audits, and evidence that supports corrections."
