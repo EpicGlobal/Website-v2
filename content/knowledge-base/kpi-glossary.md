@@ -7,7 +7,7 @@ category: "Data and Reporting"
 pillar: "Sell"
 type: "Glossary"
 difficulty: "Intro"
-updated: 2026-11-05
+updated: 2026-11-30
 published: 2026-01-23
 publishOn:
 tags: ["kpi", "metrics", "glossary", "definitions"]
@@ -20,14 +20,16 @@ status: live-unreviewed
 
 ::tagline[Definitions, calculations, and tactical interpretation]
 
+The key marketplace advertising KPIs are click-through rate (CTR), cost per click (CPC), advertising cost of sale (ACoS), return on ad spend (ROAS) and total advertising cost of sales (TACoS). Together with conversion rate (CVR), they show whether ad spend buys relevant traffic and whether that traffic turns into profitable sales.
+
 KPIs are only useful if the whole team is using the same math to make decisions. This glossary covers the core metrics of marketplace operations, how to calculate them, and—more importantly—what they're trying to tell you. For the Amazon and wholesale terms behind these numbers (ASIN, Buy Box, 1P and 3P), see the [Amazon and Marketplace Glossary](/knowledge-base/amazon-marketplace-glossary).
 
-## 1) Traffic & advertising efficiency
+## 1) Which advertising KPIs matter most?
 
 These metrics tell you how well you're "buying" attention and whether that attention is relevant.
 
 ::::card
-### CTR (Click-Through Rate)
+### What is CTR (click-through rate)?
 
 :accent[Calculation:] Clicks ÷ Impressions × 100
 
@@ -38,7 +40,7 @@ These metrics tell you how well you're "buying" attention and whether that atten
 ::::
 
 :::card
-### CPC (Cost Per Click)
+### What is CPC (cost per click)?
 
 :accent[Calculation:] Ad Spend ÷ Clicks
 
@@ -48,7 +50,7 @@ These metrics tell you how well you're "buying" attention and whether that atten
 :::
 
 :::card
-### ACoS (Advertising Cost of Sale)
+### What is ACoS (advertising cost of sale)?
 
 :accent[Calculation:] Ad Spend ÷ Ad-attributed Sales × 100
 
@@ -58,7 +60,7 @@ These metrics tell you how well you're "buying" attention and whether that atten
 :::
 
 :::card
-### ROAS (Return on Ad Spend)
+### What is ROAS (return on ad spend)?
 
 :accent[Calculation:] Ad-attributed Sales ÷ Ad Spend
 
@@ -68,7 +70,7 @@ These metrics tell you how well you're "buying" attention and whether that atten
 :::
 
 ::::card
-### TACoS (Total Advertising Cost of Sales)
+### What is TACoS (total advertising cost of sales)?
 
 :accent[Calculation:] Ad Spend ÷ Total Sales × 100
 
@@ -139,7 +141,7 @@ Once a shopper lands on the page, these metrics track your ability to close the 
 :::
 
 ::::card
-### CVR (Conversion Rate)
+### What is CVR (conversion rate)?
 
 :accent[Calculation:] Orders ÷ Sessions × 100
 
