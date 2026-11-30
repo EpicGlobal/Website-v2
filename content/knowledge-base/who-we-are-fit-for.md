@@ -25,7 +25,7 @@ Epic's operator model is built for brands that are past the early guessing phase
 
 As a rule of thumb, we're typically a fit once a brand is doing $1M+ a year in sales and the marketplace channel starts behaving less like a side project and more like an operating discipline.
 
-## The simplest way to know if you're ready
+## How do you know if your brand is ready?
 
 :::callout
 If you're still trying to figure out whether the product is going to sell, you're early.
@@ -35,7 +35,7 @@ If you know it sells — but performance feels expensive, fragile, or constantly
 
 That's the point where an operator model stops being a nice idea and becomes a strategic advantage.
 
-## Brands that benefit most from Epic
+## Which brands benefit most from Epic?
 
 :::card
 ### You're done funding uncertainty
@@ -89,7 +89,7 @@ If your current setup includes a listing person, an ad agency, a 3PL, a "brand p
 Brands that benefit most from Epic are usually tired of that. They want one operator running the whole machine, with one set of incentives and one line of accountability.
 :::
 
-## Common "we should talk" signals
+## What are the signs it's time to talk?
 
 You don't need to check every box, but these tend to show up when the operator model clicks:
 
@@ -107,7 +107,7 @@ You don't need to check every box, but these tend to show up when the operator m
 
 If any of those sound familiar, you're not alone. They're normal problems at scale — and they're exactly why an operator model exists.
 
-## When Epic is probably not the right fit
+## When is Epic not the right fit?
 
 Not every brand should use this structure.
 
@@ -115,7 +115,7 @@ If you're a newer or smaller brand, we can still talk: building a brand up takes
 
 Epic works best when the goal is simple: build a controlled, scalable marketplace system and run it consistently.
 
-## The point
+## Summary
 
 Epic is for brands that already have demand — and now want the channel to behave like a system instead of a gamble.
 

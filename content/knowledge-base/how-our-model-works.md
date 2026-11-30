@@ -24,7 +24,7 @@ Most marketplace models work the other way: the brand funds the inventory, fees 
 
 Epic uses the same operating framework in every marketplace and region where we sell. Whether you need stronger U.S. results or are planning international expansion, you get one partner that owns the inventory and runs the work.
 
-## The Problem: Brands Carry All the Downside
+## What problem does the wholesale model solve?
 
 Many brands assume their hardest problems begin internationally. In reality, the same structural issues are already punishing them at home.
 
@@ -38,7 +38,7 @@ Across both domestic and international environments, the traditional expectation
 
 That structure creates a second problem: fragmented accountability. One partner touches listings. Another touches ads. Another touches fulfillment. Another handles "brand protection" — sometimes only when something goes wrong. Each vendor can report success within their scope while overall profitability stalls. Growth can look positive on the surface and still be fragile underneath.
 
-## What Epic Global Is
+## What is Epic Global?
 
 Epic Global is a wholesale trade partner, not a retainer-based agency. We buy and own the inventory, pay the advertising and selling costs for it, and work with the brand on approvals, product information and brand standards.
 
@@ -86,7 +86,7 @@ Marketplace growth brings exposure: unauthorized sellers, counterfeits, catalog 
 
 *This is the core difference between "growth services" and a true commerce operator. Services improve parts of the machine. Operators control the machine.*
 
-## The Financial Reality: 1P vs Epic's 3P Structure
+## How do 1P and Epic's 3P compare financially?
 
 For many brands, the U.S. marketplace problem isn't demand. It's economics.
 
@@ -156,7 +156,7 @@ Epic Global is best suited for brands that:
 
 Epic is designed for durable growth, not short-term experimentation. The goal is not to run more activity. The goal is to run a more controlled system.
 
-## The Bottom Line
+## Summary
 
 Epic Global applies a single operating model to grow brands in the United States and across global marketplaces. By assuming risk and aligning incentives, we enable brands to scale with confidence, clarity, and control.
 

@@ -128,7 +128,7 @@ Launch/expansion: ~15–20%]
 :accent[What it tells you:] Whether ads are acquiring new customers or recycling existing demand.
 :::
 
-## 2) Conversion & listing performance
+## 2) Which conversion KPIs matter?
 
 Once a shopper lands on the page, these metrics track your ability to close the deal. Weak conversion often starts with messy product data; [catalog hygiene](/knowledge-base/catalog-hygiene-what-it-is-why-it-matters) covers how to fix it.
 
@@ -206,7 +206,7 @@ Once a shopper lands on the page, these metrics track your ability to close the 
 :accent[Operator note:] The goal is a weekly cadence where health scores don't drift.
 :::
 
-## 3) Profitability (the bottom line)
+## 3) Which profitability KPIs matter?
 
 Revenue is vanity; margin keeps the lights on.
 
@@ -298,7 +298,7 @@ Revenue − (COGS + Marketplace Fees + Fulfillment/Shipping + Ad Spend + Returns
 :accent[Operator note:] High returns often mean the listing is overselling, unclear, or the variation structure is confusing.
 :::
 
-## 4) Inventory health & risk
+## 4) Which inventory KPIs matter?
 
 These metrics protect you from stockouts, overstock, and cash drag.
 

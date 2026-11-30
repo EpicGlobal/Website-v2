@@ -15,17 +15,17 @@ order: 1
 status: live-unreviewed
 ---
 
-## Definition
+## What does Epic Global do?
 
 Epic Global Inc. is an Amazon-first wholesale trade partner, founded in 2014 and selling on Amazon since 2015. We buy a brand's inventory at a negotiated wholesale price and sell it on Amazon, Walmart and international marketplaces. We pay the advertising, marketplace fees and fulfillment for the products we buy, and the brand keeps its business, trademarks and Brand Registry.
 
-## Why It Matters
+## Why does the wholesale model matter for brands?
 
 Brands can work with an agency, a distributor or an in-house team, and each splits inventory ownership and the day-to-day work differently. Epic does both: we buy the inventory and run the marketplace work ourselves, and we pay the selling costs on the stock we own.
 
 That ties Epic's income to how well your products sell, and saves you from coordinating separate providers for ads, listings, fulfillment and reporting.
 
-## How Epic Approaches It: Buy, Sell, Advertise, Protect
+## How does Epic work? Buy, Sell, Advertise, Protect
 
 :::card
 ### 1. Buy
@@ -51,7 +51,7 @@ We fund and manage marketplace advertising for the inventory we purchase, and pa
 On the marketplaces we operate, we monitor unauthorized offers, document potential violations and pursue platform-approved enforcement where eligible. We monitor advertised prices against brand policies, manage Epic's own pricing under the agreement and watch the Buy Box and your catalog. The [Amazon and Marketplace Glossary](/knowledge-base/amazon-marketplace-glossary) explains these terms in plain English.
 :::
 
-## Common Pitfalls (What We're Not)
+## What Epic is not
 
 :::warnings
 - We're not a retainer-based marketing agency: we buy the inventory and do the selling ourselves

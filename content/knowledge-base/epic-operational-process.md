@@ -21,7 +21,7 @@ Epic Global Inc. is a wholesale trade partner. We buy your inventory at a negoti
 
 ::tagline[We buy it. You profit.™]
 
-## The Four-Phase Operational Model
+## What are Epic's four phases?
 
 Our process follows four phases: Assess → Build → Execute → Scale. Each one gives us a consistent way to evaluate the opportunity, set up listings and workflows, run the marketplaces and expand where the numbers support it.
 
@@ -84,7 +84,7 @@ Once a market is working, we bring the same framework to new marketplaces and re
 :::
 ::::
 
-## What We Need From You
+## What does Epic need from a brand?
 
 To get started, we typically ask for four kinds of information. The exact documents and access depend on your marketplaces and products:
 

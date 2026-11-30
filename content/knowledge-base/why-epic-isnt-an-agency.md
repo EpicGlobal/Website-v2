@@ -22,7 +22,7 @@ The fastest way to cut through the noise is to stop comparing tactics and start 
 
 **Because the model determines the incentives. And the incentives shape the results.**
 
-## The marketplace partner landscape
+## What types of Amazon partners are there?
 
 Most partners fall into a few business models. Each one can be the right fit for a different brand; the differences are who owns the stock, who pays the costs, and how the partner gets paid.
 
@@ -157,7 +157,7 @@ The answers show the real model fast.
 :::
 ::::
 
-## The bottom line
+## What's the difference, in short?
 
 Choosing a marketplace partner isn't just hiring help. It's choosing an incentive structure.
 

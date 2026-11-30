@@ -16,7 +16,7 @@ order: 8
 status: live-unreviewed
 ---
 
-## What is catalog hygiene
+## What is catalog hygiene?
 
 Catalog hygiene is the disciplined habit of keeping product data clean, consistent, and current across every SKU and marketplace. When it's done well, listings stay stable, ads behave predictably, and growth becomes repeatable instead of a never-ending cycle of reactive fixes.
 
@@ -56,7 +56,7 @@ Variation structures are correct and resilient — no orphaned children, broken 
 Edits are documented, versioned, and reversible. Catalogs don't fail because someone made one bad change — they fail because nobody can track what changed, why it changed, and how to roll it back.
 :::
 
-## Why hygiene is a high-leverage task in 2026
+## Why does catalog hygiene matter?
 
 The "boring stuff" drives outsized results because everything else depends on it.
 
@@ -162,7 +162,7 @@ Fix patterns category-wide using bulk operations and repeatable rules, not one-o
 :::
 ::::
 
-## Common pitfalls to avoid in 2026
+## What are the most common catalog hygiene mistakes?
 
 ::::warning
 :::warnings
@@ -173,7 +173,7 @@ Fix patterns category-wide using bulk operations and repeatable rules, not one-o
 :::
 ::::
 
-## Bottom line
+## Summary
 
 Catalog hygiene is not glamorous, but it's one of the few levers that improves search, conversion, advertising efficiency, and account stability at the same time. In 2026, the brands that scale cleanly aren't doing "more hacks" — they're running tighter systems.
 
