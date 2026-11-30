@@ -28,10 +28,11 @@ export const generatedArticles: KnowledgeArticle[] = [
     "title": "How Our Model Works: Buy, Sell, Advertise, Protect",
     "seoTitle": "How Epic Global's Wholesale Marketplace Model Works",
     "summary": "How Epic Global buys brand inventory at negotiated wholesale prices, manages Amazon and other authorized marketplace sales, funds selling costs and supports brand protection.",
+    "seoDescription": "How a wholesale trade partner works: Epic buys your inventory at a negotiated wholesale price, then pays the ads, fees and fulfillment to sell it on Amazon.",
     "category": "Model and Process",
     "type": "Answer Page",
     "difficulty": "Intro",
-    "lastUpdated": "November 17, 2026",
+    "lastUpdated": "November 30, 2026",
     "published": "2026-01-22",
     "tags": [
       "wholesale trade partner",
@@ -42,7 +43,13 @@ export const generatedArticles: KnowledgeArticle[] = [
     ],
     "featured": true,
     "status": "live-unreviewed",
-    "hasContent": true
+    "hasContent": true,
+    "related": [
+      "why-epic-isnt-an-agency",
+      "amazon-1p-vs-3p",
+      "epic-operational-process",
+      "who-we-are-fit-for"
+    ]
   },
   {
     "slug": "who-we-are-fit-for",
@@ -743,8 +750,8 @@ export const generatedArticles: KnowledgeArticle[] = [
     ],
     "type": "Answer Page",
     "difficulty": "Intro",
-    "lastUpdated": "November 16, 2026",
-    "published": "2026-11-16",
+    "lastUpdated": "November 30, 2026",
+    "published": "2026-11-30",
     "tags": [
       "1P",
       "3P",
@@ -756,6 +763,8 @@ export const generatedArticles: KnowledgeArticle[] = [
     "status": "draft",
     "hasContent": true,
     "related": [
+      "how-our-model-works",
+      "why-epic-isnt-an-agency",
       "unauthorized-seller-monitoring-workflow"
     ]
   },

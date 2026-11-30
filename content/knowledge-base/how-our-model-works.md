@@ -2,165 +2,110 @@
 title: "How Our Model Works: Buy, Sell, Advertise, Protect"
 seoTitle: "How Epic Global's Wholesale Marketplace Model Works"
 summary: "How Epic Global buys brand inventory at negotiated wholesale prices, manages Amazon and other authorized marketplace sales, funds selling costs and supports brand protection."
+seoDescription: "How a wholesale trade partner works: Epic buys your inventory at a negotiated wholesale price, then pays the ads, fees and fulfillment to sell it on Amazon."
 category: "Model and Process"
 type: "Answer Page"
 difficulty: "Intro"
-updated: 2026-11-17
+updated: 2026-11-30
 published: 2026-01-22
 publishOn:
 tags: ["wholesale trade partner", "amazon wholesale", "marketplace operations", "buy sell advertise protect", "brand protection"]
+related: ["why-epic-isnt-an-agency", "amazon-1p-vs-3p", "epic-operational-process", "who-we-are-fit-for"]
 featured: true
 order: 2
 status: live-unreviewed
 ---
 
-## How Epic's Wholesale Trade Partner Model Works
+## How does Epic's wholesale trade partner model work?
 
-Epic Global Inc. is an Amazon-first wholesale trade partner. We buy a brand's inventory at a negotiated wholesale price, then run the marketplace business in four parts: Buy, Sell, Advertise, Protect. We sell on Amazon first, plus Walmart and international marketplaces, pay the advertising, marketplace fees and fulfillment for the stock we own. Where applicable, Epic prices its own offers at or above your MAP.
+Epic Global Inc. is an Amazon-first wholesale trade partner. We buy a brand's inventory at a negotiated wholesale price, then run the marketplace business in four parts: Buy, Sell, Advertise, Protect. We sell on Amazon first, plus Walmart and international marketplaces, and we pay the advertising, marketplace fees and fulfillment for the stock we own. Where applicable, Epic prices its own offers at or above the brand's MAP.
 
-Our model works because we own the inventory we buy, so the cost and risk of selling it at retail sit with us. The brand keeps its business, trademarks and Brand Registry, and is paid on the wholesale terms in its contract.
+The brand keeps its business, trademarks and Brand Registry, and is paid on the wholesale terms in its contract. This article explains the economics behind the model: who pays which costs, why that changes incentives, and what to check when you compare partners. For a short overview, see [our model](/our-model).
 
-Most marketplace models work the other way: the brand funds the inventory, fees and ads, and carries the downside whether performance improves or not. Growth should not require brands to gamble capital or coordinate a patchwork of agencies and vendors who each optimize only their slice of the problem. The work, the risk and the incentives are interconnected.
+## Who pays which costs in a wholesale model?
 
-Epic uses the same operating framework in every marketplace and region where we sell. Whether you need stronger U.S. results or are planning international expansion, you get one partner that owns the inventory and runs the work.
+In a wholesale model, the partner that buys the inventory pays the costs of selling it at retail. That is the main difference from running a marketplace business yourself or paying a service provider to run it.
+
+| Cost or risk | Brand selling on its own | Brand working with Epic |
+|---|---|---|
+| Inventory on the marketplace | The brand funds it | Epic buys it at the negotiated wholesale price |
+| Advertising | The brand | Epic, for the stock it owns |
+| Marketplace and fulfillment fees | The brand | Epic, for the stock it owns |
+| Risk of selling the stock at retail | The brand | Epic, for the stock it bought |
+| Trademarks and Brand Registry | The brand | The brand keeps them |
+
+With a negotiated wholesale price, the brand knows what it earns per unit sold to Epic. Total revenue still depends on how much Epic buys and the contract terms.
 
 ## What problem does the wholesale model solve?
 
-Many brands assume their hardest problems begin internationally. In reality, the same structural issues are already punishing them at home.
+Many brands see revenue grow while profit shrinks. Fulfillment fees, advertising costs and price erosion can scale faster than sales, and the brand can't predict what growth will cost next quarter.
 
-In the U.S., brands face rising fulfillment fees, advertising inefficiencies, pricing erosion, and intense competition for branded search demand. It's common to see revenue grow while profitability shrinks, because costs scale faster than performance.
+International expansion adds to the same problems: more inventory risk, more moving parts and longer timelines. In the usual setup, the brand funds the bet and absorbs the loss if it doesn't work.
 
-Even brands with strong products and loyal customers can find themselves trapped: they can't stop spending, but they also can't confidently predict what growth will cost next quarter.
+Accountability is often split too. One vendor touches listings, another runs ads, another handles fulfillment and another handles brand protection. Each can report success in its own slice while overall profit stalls.
 
-International expansion compounds the same problems. Inventory risk increases. Operational complexity multiplies. Marketplaces operate differently. Timelines stretch. The brand is asked to front even more capital, manage even more moving parts, and accept even more uncertainty.
+## Why does it matter who funds the advertising?
 
-Across both domestic and international environments, the traditional expectation is the same: the brand funds the bet and absorbs the loss if it doesn't work.
+When a brand funds the ad spend, campaigns can drift toward "spend to grow," even when efficiency falls. When Epic pays for the advertising on stock it owns, every campaign has to earn its keep, because wasted spend comes out of Epic's own margin.
 
-That structure creates a second problem: fragmented accountability. One partner touches listings. Another touches ads. Another touches fulfillment. Another handles "brand protection" — sometimes only when something goes wrong. Each vendor can report success within their scope while overall profitability stalls. Growth can look positive on the surface and still be fragile underneath.
+That is the core difference from a fee-based agency. Read [why Epic isn't an agency](/knowledge-base/why-epic-isnt-an-agency) for a side-by-side comparison of agencies, distributors and wholesale trade partners.
 
-## What is Epic Global?
+## What happens in each part: Buy, Sell, Advertise, Protect?
 
-Epic Global is a wholesale trade partner, not a retainer-based agency. We buy and own the inventory, pay the advertising and selling costs for it, and work with the brand on approvals, product information and brand standards.
-
-Epic is a wholesale trade partner: we own the inventory, and you keep the brand.
-
-That means we apply one integrated model across the U.S. and global marketplaces:
-
-:::checks
-- We assume inventory ownership through outright purchases.
-- We sell through Epic's own seller accounts on the marketplaces we operate.
-- We fund advertising and manage it for efficiency and profitability.
-- We manage logistics and marketplace execution end-to-end.
-- We protect brand equity: we monitor offers, report violations, price our own offers at or above your MAP where applicable and watch your catalog.
-:::
-
-Epic becomes the brand's marketplace operating system. That structure allows us to drive performance in the U.S. while building the foundation for controlled expansion beyond it.
-
-## The Operating Model: Buy – Sell – Advertise – Protect
-
-Epic operates through a unified framework: Buy – Sell – Advertise – Protect. This governs both U.S. execution and international expansion. It is the reason the model works — not as theory, but as a system.
+Epic uses the same four-part framework in every marketplace and region where it sells.
 
 :::card
 ### Buy: Outright inventory purchase
 
-Epic purchases inventory outright at negotiated wholesale prices. For the brand, this turns inventory into a wholesale sale, paid on agreed payment terms, and moves the inventory risk to Epic. Instead of tying up capital in uncertain outcomes, the brand gets predictable economics at the start of the cycle.
+Epic purchases inventory outright at negotiated wholesale prices. For the brand, this turns inventory into a wholesale sale, paid on agreed payment terms, and moves the inventory risk to Epic.
 :::
 
 :::card
 ### Sell: End-to-end marketplace operation
 
-Epic runs its listings and offers across marketplaces on one operating cadence: pricing our own offers at or above your MAP where applicable, listing optimization, inventory allocation and fulfillment setup, following your approvals and each marketplace's rules.
+Epic runs its listings and offers across marketplaces on one operating cadence: pricing, listing optimization, inventory allocation and fulfillment setup, following the brand's approvals and each marketplace's rules. Where applicable, Epic prices its own offers at or above the brand's MAP.
 :::
 
 :::card
-### Advertise: Epic funds the spend, then optimizes for profitability
+### Advertise: Epic funds the spend
 
-Epic funds and manages advertising across marketplaces. That matters because it changes the incentive structure. When a brand funds ad spend, the system often defaults to "spend to grow," even when efficiency deteriorates. When Epic carries the spend, campaigns must earn their keep. Optimization is tied to profit outcomes, not budget utilization.
+Epic funds and manages advertising for the inventory it owns, and optimizes it for profit rather than budget use.
 :::
 
 :::card
-### Protect: Brand equity is defended while growth is built
+### Protect: Brand protection built into daily work
 
-Marketplace growth brings exposure: unauthorized sellers, counterfeits, catalog changes and competitors bidding on your brand name. Epic builds protection into daily operations. Epic's brand protection team documents violations and reports them through your Brand Registry with your authorization, and watches branded search and your catalog in every region we serve. Where applicable, Epic prices its own offers at or above your MAP.
+Marketplace growth brings exposure: unauthorized sellers, counterfeits, catalog changes and competitors bidding on your brand name. Epic's brand protection team monitors offers, branded search and your catalog, documents violations and reports them through your Brand Registry with your authorization. What a marketplace removes depends on the evidence and its rules, so removal is never guaranteed.
 :::
 
-*This is the core difference between "growth services" and a true commerce operator. Services improve parts of the machine. Operators control the machine.*
+For the steps from first assessment to scaling across regions, see [Epic's operational process](/knowledge-base/epic-operational-process).
 
-## How do 1P and Epic's 3P compare financially?
+## How does Amazon 1P compare with Epic's 3P model?
 
-For many brands, the U.S. marketplace problem isn't demand. It's economics.
+In Amazon 1P (Vendor Central), Amazon buys the inventory, sets the retail price and takes allowances and chargebacks from what it pays the brand. In Epic's 3P model, Epic buys the inventory and pays the Amazon fees, and the brand is paid the agreed wholesale price.
 
-The 1P vs 3P Financial Breakdown case study highlights why. In Amazon Vendor Central (1P), Amazon buys the inventory and sells it to shoppers. Vendor agreements often include allowances, chargebacks and other deductions that cut what the brand actually keeps, and they vary from agreement to agreement.
+Read [Amazon 1P vs 3P](/knowledge-base/amazon-1p-vs-3p) for the full comparison, including the auto parts projection.
 
-In the Auto Parts Brand comparison, Epic offered a 3P deal with an agreed purchase price, with Epic paying the marketplace fees. Under that offer, the brand's projected net revenue per unit was higher than under Amazon 1P. This is a projection from the offer, not an actual result after switching.
+## What does this look like in practice?
 
-That distinction matters most in the U.S., where fulfillment fees, advertising costs, chargebacks, and operational penalties can quietly erode profitability. With a negotiated wholesale price, brands know what they earn per unit sold to Epic, and Epic pays the retail selling costs on the stock it buys. Total revenue still depends on how much Epic buys and the contract terms.
+The [Sutera case study](/case-studies/sutera-amazon-fees-conversion-brand-defense) shows one operator running inventory, listings, advertising and brand protection together. Packaging and inventory changes cut average FBA fulfillment fees by 2.9% across the catalog. Successful listing tests lifted conversion by an average of 21%, which is the average of the successful tests, not a catalog-wide lift. Branded search was won back for all 6 Sutera products. Sutera is owned by members of Epic's leadership. It is not owned by Epic Global Inc. Results for other brands will differ.
 
-## What Execution Looks Like When One Operator Controls the System
+## Does the same model work outside the U.S.?
 
-The Sutera Amazon Case Study shows how Epic runs inventory, listings, advertising and brand protection on one operating cadence. (Disclosure: Sutera is owned by members of Epic's leadership. It is not owned by Epic Global Inc.)
+Yes. Epic extends the same Buy, Sell, Advertise, Protect framework to international marketplaces through its teams and systems, so a brand doesn't rebuild its setup for each new market.
 
-:::callout
-### Fee reduction through operational control
+## Which brands is this model built for?
 
-Packaging and inventory changes cut average FBA fulfillment fees by 2.9% across the catalog, as measured in the case study.
-:::
+Epic fits established brands best, typically those with $1M or more in annual sales; smaller brands are considered case by case. See [which brands are a good fit for Epic](/knowledge-base/who-we-are-fit-for).
 
-:::callout
-### Conversion improvements through disciplined testing
+## What should you check when comparing marketplace partners?
 
-Through A/B testing, better images, video and SEO, the successful listing tests lifted conversion by an average of 21%. That is the average of the successful tests, not a catalog-wide lift.
-:::
-
-:::callout
-### Listing optimization driven by data, not opinion
-
-Epic rebuilt and improved listings to raise visibility and engagement, applying changes only when results justified the update.
-:::
-
-:::callout
-### Brand defense that protects demand
-
-Epic won back branded search: all 6 Sutera products now show when shoppers search for Sutera, plus a Sutera Sponsored Brand ad.
-:::
-
-Those outcomes were possible because the system was unified. When different teams control different levers, improvements collide. When one operator controls the full system, improvements compound.
-
-## Global Expansion Without Rebuilding the Wheel
-
-Epic's global network exists for one reason: to extend the same operating discipline beyond the U.S. without forcing brands to rebuild everything from scratch.
-
-Epic supports marketplace expansion across multiple international markets through its teams, systems and operating infrastructure. Expansion is executed as an extension of the same operating system that drives U.S. performance.
-
-The value isn't simply "international availability." It's the ability to scale without chaos — using one model, one cadence, and one accountability structure.
-
-## Brand Protection and Control Are Not Optional
-
-Growth that destroys pricing integrity is not growth. It's a slow leak.
-
-Epic's brand protection team works across the U.S. and international marketplaces we operate. It monitors offers and your catalog, documents violations and reports them through the right marketplace channels. Where applicable, Epic prices its own offers at or above your MAP. What a marketplace removes depends on the evidence and its rules.
-
-In most models, brand protection is reactive and fragmented. In Epic's model, it's proactive, integrated, and aligned with revenue generation.
-
-## Who This Model Is Built For
-
-Epic Global is best suited for brands that:
-
-:::checks
-- Are established brands, typically generating $1M or more in annual sales (smaller brands considered case by case)
-- Want to improve domestic profitability and control
-- Are preparing for or already pursuing international expansion
-- Value predictable economics and brand protection
-- Want a single accountable operator — not a network of vendors
-:::
-
-Epic is designed for durable growth, not short-term experimentation. The goal is not to run more activity. The goal is to run a more controlled system.
-
-## Summary
-
-Epic Global applies a single operating model to grow brands in the United States and across global marketplaces. By assuming risk and aligning incentives, we enable brands to scale with confidence, clarity, and control.
-
-Marketplace growth should not require brands to gamble. It should require a system.
+1. Who owns the inventory, and who carries the stock if it doesn't sell?
+2. Who pays for advertising, marketplace fees and fulfillment?
+3. How does the partner price its own offers relative to your MAP?
+4. Do you keep your trademarks and Brand Registry?
+5. How are brand protection reports made, and with whose authorization?
+6. How is performance reported to you, and how often?
 
 ::tagline[We buy it. You profit.™]
 
@@ -168,6 +113,7 @@ Marketplace growth should not require brands to gamble. It should require a syst
 
 :::links
 - [What is Epic Global Inc.?](/knowledge-base/what-is-epic-global-inc): Foundational explanation for brand partners
-- [Epic's Operational Process](/knowledge-base/epic-operational-process): The four phases from first assessment to scaling across regions
+- [Why Epic isn't an agency](/knowledge-base/why-epic-isnt-an-agency): How incentives differ between agencies, distributors and wholesale trade partners
+- [Amazon 1P vs 3P](/knowledge-base/amazon-1p-vs-3p): Price control, order volume and fees in each model
 - [Case Studies](/case-studies): Real outcomes from real operations
 :::
