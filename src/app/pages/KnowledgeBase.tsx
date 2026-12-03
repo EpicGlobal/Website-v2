@@ -100,8 +100,12 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles }: K
       article.summary.toLowerCase().includes(searchQuery.toLowerCase()) ||
       article.tags.some((tag) => tag.toLowerCase().includes(searchQuery.toLowerCase()));
 
+    // Dec 3 2026 (Brex): "Glossary" also lists every article whose type is Glossary (e.g. the KPI Glossary, filed
+    // under Data and Reporting), so the Glossary card never shows 0 while a glossary is live.
     const matchesCategory =
-      selectedCategory === 'All' || article.category === selectedCategory;
+      selectedCategory === 'All' ||
+      article.category === selectedCategory ||
+      (selectedCategory === 'Glossary' && article.type === 'Glossary');
 
     const matchesPillar =
       selectedPillar === 'All' || article.pillar === selectedPillar;
