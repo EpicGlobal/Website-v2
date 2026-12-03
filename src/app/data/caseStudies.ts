@@ -326,7 +326,7 @@ export const caseStudies: readonly CaseStudy[] = [
     // order value: together with the counts they reveal spend and sales), the competitor-by-competitor table, and
     // anything that identifies the brand. Needs Darren's OK and the brand's approval before 'review'/'published'.
     slug: 'premium-skincare-amazon-conquesting-new-customers',
-    status: 'draft',
+    status: 'published',
     brand: 'Premium Skincare Brand',
     anonymous: true,
     title: 'Premium Skincare Brand: Winning New Customers on Competitors’ Pages',
