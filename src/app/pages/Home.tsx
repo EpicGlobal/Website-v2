@@ -84,8 +84,8 @@ import tidalLogo from '@/assets/tidal-logo.svg';
  * Homepage, skim first (Brex, Nov 5; order updated Nov 17: hero, how it works, at a glance, results, compare, fit, questions): hero ("We Buy It. You Profit.") -> brand logos -> 4 numbers -> Buy-Sell-Advertise-Protect
  * -> results -> Epic vs agency vs aggregator -> who we're a fit for -> 5 questions. Company facts moved to
  * About and the 8 capabilities to Our Model.
- * Each chapter opens with a numbered marker and the chapter rail (wide screens) shows where you are. The page's one
- * pin is Brex's approved ScrollHighlightSteps for the model. Phones get the same text as a calm static page.
+ * Each chapter opens with a numbered marker and the chapter rail (wide screens) shows where you are. The model
+ * cards light up on hover (Dec 3: the scroll pin read as the end of the page). Phones get the same text as a calm static page.
  */
 
 const CHAPTERS = [
@@ -285,7 +285,7 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
           <div className="max-w-7xl min-[1880px]:max-w-[min(calc(100vw_-_280px),2200px)] mx-auto"><TrustLogosMarquee brands={brands} /></div>
         </div>
 
-      {/* 04 Buy, Sell, Advertise, Protect: the chapter pins and each card lights up in turn (ScrollHighlightSteps). */}
+      {/* 04 Buy, Sell, Advertise, Protect: each card lights up on hover (ScrollHighlightSteps). */}
       <section id="model" data-chapter className={CHAPTER}>
         <div className="max-w-7xl mx-auto">
           <ScrollHighlightSteps

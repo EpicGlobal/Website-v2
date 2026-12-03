@@ -95,44 +95,21 @@ function usePinnedProgress(wrapper: React.RefObject<HTMLElement | null>, content
   return { progress, top: box.top, height: box.height };
 }
 
-/* 1. Scroll highlight: the section pins and each scroll step lights up the next card. */
+/* 1. Hover highlight (Dec 3 2026, Jorgen): the section no longer pins on scroll, which read as the end of the page.
+ * The cards sit in a normal grid; the card under the cursor (or with keyboard focus inside it) lifts with the pop
+ * ring the scroll version used, and the others fade slightly. */
 export function ScrollHighlightSteps({ header, cards, footer }: { header: ReactNode; cards: ReactNode[]; footer?: ReactNode }) {
-  const enabled = useScrollEffectsEnabled();
-  const ref = useRef<HTMLDivElement>(null);
-  const inner = useRef<HTMLDivElement>(null);
-  const { progress: scrollYProgress, top, height } = usePinnedProgress(ref, inner, enabled);
-  const [active, setActive] = useState(0);
-  const bar = useSpring(scrollYProgress, { stiffness: 200, damping: 30 });
-  useMotionValueEvent(scrollYProgress, 'change', (v) => setActive(Math.min(cards.length - 1, Math.floor(v * cards.length * 0.999))));
-
-  if (!enabled) {
-    return (
-      <div>
-        {header}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">{cards}</div>
-        {footer}
-      </div>
-    );
-  }
   return (
-    <div ref={ref} style={{ height: `calc(${height}px + ${cards.length * 45}vh)` }} className="relative">
-      <div ref={inner} style={{ top }} className="sticky flex flex-col">
-        {header}
-        <div className="grid grid-cols-4 gap-6 mb-6">
-          {Children.map(cards, (card, i) => (
-            <div
-              data-active={i === active}
-              className="rounded-2xl transition-all duration-500 ease-out data-[active=true]:-translate-y-2 data-[active=true]:shadow-[0_0_0_2px_var(--pop),0_20px_40px_-20px_var(--pop)] data-[active=false]:opacity-75"
-            >
-              {card}
-            </div>
-          ))}
-        </div>
-        <div className="mx-auto h-1 w-64 overflow-hidden rounded-full bg-black/10 dark:bg-white/10" aria-hidden="true">
-          <motion.div className="h-full origin-left rounded-full bg-gray-500/70" style={{ scaleX: bar }} />
-        </div>
-        {footer ? <div className="mt-8">{footer}</div> : null}
+    <div>
+      {header}
+      <div className="group/steps grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        {Children.map(cards, (card) => (
+          <div className="rounded-2xl transition-all duration-300 ease-out motion-reduce:transition-none lg:group-hover/steps:opacity-75 lg:hover:!opacity-100 lg:hover:-translate-y-2 lg:hover:shadow-[0_0_0_2px_var(--pop),0_20px_40px_-20px_var(--pop)] focus-within:shadow-[0_0_0_2px_var(--pop)]">
+            {card}
+          </div>
+        ))}
       </div>
+      {footer}
     </div>
   );
 }
