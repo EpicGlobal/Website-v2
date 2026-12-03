@@ -21,6 +21,21 @@ interface LeadCaptureFormProps {
   hubspotFormId?: string;
   /** Use the real HubSpot form on the preview too (see HubSpotFormEmbed). */
   hubspotOnPreview?: boolean;
+  /** Dec 3 2026 (Brex): show this site's own form and send it straight to HubSpot (hubspotFormId), on the preview too.
+   * No Copperline gateway, no Turnstile, no calendar. Used by /contact and the assessment page. */
+  hubspotDirect?: boolean;
+}
+
+const HUBSPOT_PORTAL_ID = '244950859';
+/** HubSpot property for the Amazon storefront field. Empty until the property exists in HubSpot; set its internal
+ * name here (e.g. 'amazon_storefront') and the field starts reaching HubSpot. */
+const HUBSPOT_AMAZON_STOREFRONT_PROPERTY = '';
+const HUBSPOT_CONSENT_TEXT =
+  "I acknowledge Epic Global's Privacy Policy and agree that my information may be used to respond to this request.";
+
+function readHubSpotCookie() {
+  const match = document.cookie.match(/(?:^|; )hubspotutk=([^;]+)/);
+  return match ? decodeURIComponent(match[1]) : undefined;
 }
 
 const provider = (() => {
@@ -46,6 +61,7 @@ export function LeadCaptureForm({
   successMessage = 'Our team will review your information and follow up with the right next step.',
   hubspotFormId,
   hubspotOnPreview = false,
+  hubspotDirect = false,
 }: LeadCaptureFormProps) {
   const { trackFormStart, trackFormSubmit } = useAnalytics();
   const submissionRef = useRef<{ eventId: string; submittedAt: string } | null>(null);
@@ -63,7 +79,7 @@ export function LeadCaptureForm({
   const [securityAttempt, setSecurityAttempt] = useState(0);
 
   useEffect(() => {
-    if (isWebsitePreview || provider !== 'copperline') return undefined;
+    if (hubspotDirect || isWebsitePreview || provider !== 'copperline') return undefined;
     if (!turnstileSiteKey) {
       setSecurityStatus('error');
       return undefined;
@@ -140,7 +156,7 @@ export function LeadCaptureForm({
     setSecurityAttempt((current) => current + 1);
   };
 
-  if ((!isWebsitePreview || hubspotOnPreview) && provider !== 'copperline') {
+  if (!hubspotDirect && (!isWebsitePreview || hubspotOnPreview) && provider !== 'copperline') {
     return (
       <div data-lead-capture-provider={provider}>
         <HubSpotFormEmbed
@@ -159,7 +175,7 @@ export function LeadCaptureForm({
     formStartedRef.current = true;
     trackFormStart('Epic Book a Call Form', {
       form_id: formId,
-      form_type: 'copperline_lead_capture',
+      form_type: hubspotDirect ? 'hubspot_api' : 'copperline_lead_capture',
       placement_id: placementId,
     });
   };
@@ -172,8 +188,69 @@ export function LeadCaptureForm({
     }
   };
 
+  const handleHubSpotSubmit = async (form: HTMLFormElement) => {
+    if (isSubmitting || isSubmitted) return;
+    startTracking();
+    const values = new FormData(form);
+    const value = (name: string) => String(values.get(name) || '').trim();
+    setIsSubmitting(true);
+    setError('');
+    try {
+      // Honeypot: bots fill the hidden field; pretend it worked and send nothing.
+      if (!value('websiteFax')) {
+        const fields = [
+          ['firstname', value('firstName')],
+          ['lastname', value('lastName')],
+          ['email', value('email')],
+          ['company', value('company')],
+          ['phone', value('phone')],
+          ['website', value('website')],
+          [HUBSPOT_AMAZON_STOREFRONT_PROPERTY, value('amazonStorefront')],
+        ]
+          .filter(([name, fieldValue]) => name && fieldValue)
+          .map(([name, fieldValue]) => ({ objectTypeId: '0-1', name, value: fieldValue }));
+        const response = await window.fetch(
+          `https://api.hsforms.com/submissions/v3/integration/submit/${HUBSPOT_PORTAL_ID}/${hubspotFormId}`,
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              fields,
+              context: { hutk: readHubSpotCookie(), pageUri: window.location.href, pageName: document.title },
+              legalConsentOptions: { consent: { consentToProcess: true, text: HUBSPOT_CONSENT_TEXT } },
+            }),
+          },
+        );
+        if (!response.ok) throw new Error('Your request could not be sent. Please check the fields and try again.');
+      }
+      setReceiptId('');
+      setIsSubmitted(true);
+      if (!analyticsFiredRef.current) {
+        analyticsFiredRef.current = true;
+        trackFormSubmit('Epic Book a Call Form', {
+          form_id: formId,
+          form_type: 'hubspot_api',
+          placement_id: placementId,
+        });
+        window.gtag_report_conversion?.();
+        window.fbq?.('track', 'Lead', { content_name: formId, content_category: placementId });
+      }
+      form.reset();
+    } catch (submissionError) {
+      setError(submissionError instanceof Error
+        ? submissionError.message
+        : 'Your request could not be sent. Please try again.');
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (hubspotDirect && hubspotFormId) {
+      await handleHubSpotSubmit(event.currentTarget);
+      return;
+    }
     if (isWebsitePreview) {
       setError('Development preview: no information is submitted.');
       return;
@@ -282,12 +359,14 @@ export function LeadCaptureForm({
           <div className="min-w-0 flex-1">
             <h3 className="text-base font-bold sm:text-lg">{successTitle}</h3>
             <p className="mt-0.5 text-xs leading-5 text-slate-200 sm:text-sm">{successMessage}</p>
-            <p className="mt-1 truncate text-[11px] text-teal-200" title={`Confirmation: ${receiptId}`}>
-              Confirmation: {receiptId}
-            </p>
+            {receiptId ? (
+              <p className="mt-1 truncate text-[11px] text-teal-200" title={`Confirmation: ${receiptId}`}>
+                Confirmation: {receiptId}
+              </p>
+            ) : null}
           </div>
         </div>
-        {showScheduler ? <CopperlineScheduler prefill={submittedLead} /> : null}
+        {showScheduler && !hubspotDirect ? <CopperlineScheduler prefill={submittedLead} /> : null}
       </div>
     );
   }
@@ -344,10 +423,6 @@ export function LeadCaptureForm({
           I acknowledge Epic Global&apos;s <a className="font-medium text-cyan-700 underline" href="/privacy" target="_blank" rel="noreferrer">Privacy Policy</a> and agree that my information may be used to respond to this request.
         </span>
       </label>
-      <label className="flex items-start gap-3 text-sm leading-5 text-slate-700">
-        <input className="mt-1 h-4 w-4 rounded border-slate-300" name="marketing" type="checkbox" />
-        <span>I would also like to receive occasional marketing updates. This is optional and can be withdrawn at any time.</span>
-      </label>
       <div ref={turnstileContainerRef} className="w-full" aria-label="Security verification" />
       {securityStatus === 'error' ? (
         <div className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900" role="alert">
@@ -365,10 +440,12 @@ export function LeadCaptureForm({
       <button
         className="flex w-full items-center justify-center gap-2 rounded-lg bg-cyan-700 px-4 py-3 text-sm font-semibold text-white transition hover:bg-cyan-800 disabled:cursor-not-allowed disabled:opacity-70"
         type="submit"
-        disabled={isWebsitePreview || isSubmitting || !turnstileToken}
+        disabled={hubspotDirect ? isSubmitting : isWebsitePreview || isSubmitting || !turnstileToken}
       >
         {isSubmitting ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> : null}
-        {isWebsitePreview
+        {hubspotDirect
+          ? isSubmitting ? 'Sending…' : 'Send message'
+          : isWebsitePreview
           ? 'Preview only — submissions disabled'
           : isSubmitting
           ? 'Saving your request…'

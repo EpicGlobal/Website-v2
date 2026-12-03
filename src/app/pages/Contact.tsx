@@ -60,7 +60,7 @@ export function Contact() {
               <LeadCaptureForm
                 formId="contact"
                 hubspotFormId={ASSESSMENT_HUBSPOT_FORM_ID}
-                hubspotOnPreview
+                hubspotDirect
                 placementId="contact-page"
                 successTitle="Thanks. Your message was sent."
                 successMessage="Our team will review your details and reply by email."

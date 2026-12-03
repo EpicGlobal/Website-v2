@@ -145,7 +145,7 @@ export function CampaignMarketplaceAssessment() {
               <LeadCaptureForm
                 formId="marketplace-assessment"
                 hubspotFormId={ASSESSMENT_HUBSPOT_FORM_ID}
-                hubspotOnPreview
+                hubspotDirect
                 placementId="marketplace-assessment-campaign"
                 successTitle="Thanks. Your assessment request was submitted."
                 successMessage="We will review your marketplace details and follow up with the right next step."
