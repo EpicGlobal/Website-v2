@@ -12,7 +12,7 @@ import { CtaButton } from '@/app/components/CtaButton';
 import { GatedDownloadButton } from '@/app/components/GatedDownloadButton';
 import { ACCENT, BODY, CHAPTER, H1, H2, HEAD, INNER, LEAD, MUTED, PAGE_BG, RULE } from '@/app/components/story/tokens';
 import { ArticleCard } from '@/app/components/reading/ArticleCard';
-import { MEASURE, PILL } from '@/app/components/reading/reading';
+import { PILL } from '@/app/components/reading/reading';
 import '@/app/components/reading/reading.css';
 import { siteConfig } from '@/site/site-config';
 
@@ -23,6 +23,9 @@ import { siteConfig } from '@/site/site-config';
  */
 
 const SECTION = 'px-4 sm:px-6 lg:px-8';
+// Dec 3 2026 (Jorgen): the summary, body and tags fill the same width as the title (max-w-4xl), so the text column
+// no longer looks narrow and off to the left under a wide title. Applies to every Knowledge Base article.
+const ARTICLE_WIDTH = 'max-w-4xl';
 
 type KnowledgeArticleProps = {
   /** The published article (card fields only; the server never passes drafts or the publishing calendar). */
@@ -111,7 +114,7 @@ export function KnowledgeArticle({ article, related: relatedArticles, body }: Kn
           <h1 className={`${H1} max-w-4xl mb-6`}>{article.title}</h1>
 
           {/* Summary */}
-          <p className={`${LEAD} ${MEASURE} mb-8`}>{article.summary}</p>
+          <p className={`${LEAD} ${ARTICLE_WIDTH} mb-8`}>{article.summary}</p>
 
           {/* Article Info Bar */}
           <div className={`flex flex-wrap items-center gap-x-6 gap-y-3 pb-8 border-b text-sm ${RULE} ${MUTED}`}>
@@ -145,14 +148,14 @@ export function KnowledgeArticle({ article, related: relatedArticles, body }: Kn
         </div>
       </header>
 
-      {/* Article Content: one comfortable reading column (about 70 characters a line). */}
+      {/* Article Content: one column, as wide as the title. */}
       <section className={`pt-4 pb-16 ${SECTION}`}>
         <div className={INNER}>
-          <article className={`kb-prose ${MEASURE}`}>
+          <article className={`kb-prose ${ARTICLE_WIDTH}`}>
             {body}
           </article>
 
-          <div className={MEASURE}>
+          <div className={ARTICLE_WIDTH}>
             {/* Tags */}
             {article.tags.length > 0 && (
               <div className={`mt-14 pt-8 border-t ${RULE}`}>
