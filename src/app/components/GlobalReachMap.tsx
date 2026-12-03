@@ -317,6 +317,14 @@ export function GlobalReachMap() {
     setIsDragging(false);
   };
 
+  // Dec 3 2026 (Jorgen): one hover handler for the whole map. It reads the country under the cursor every time the
+  // cursor enters a new shape, so moving straight from Canada or Mexico into the US always shows the US (separate
+  // enter/leave handlers per country could clear the new country after it was set).
+  const handleHover = (event: React.MouseEvent<SVGSVGElement>) => {
+    const code = (event.target as Element).closest('[data-country]')?.getAttribute('data-country') ?? null;
+    setHoveredCountry((prev) => (prev === code ? prev : code));
+  };
+
   // Constrain pan to keep map visible
   const constrainPan = (newPan: { x: number; y: number }, currentZoom: number) => {
     const viewWidth = 900;
@@ -419,7 +427,11 @@ export function GlobalReachMap() {
           onMouseDown={handleMouseDown}
           onMouseMove={handleMouseMove}
           onMouseUp={handleMouseUp}
-          onMouseLeave={handleMouseUp}
+          onMouseOver={handleHover}
+          onMouseLeave={() => {
+            handleMouseUp();
+            setHoveredCountry(null);
+          }}
           style={{ cursor: isDragging ? 'grabbing' : 'grab' }}
         >
           {/* Background */}
@@ -491,8 +503,7 @@ export function GlobalReachMap() {
                       stroke={country ? themeColors.countryStroke : 'rgba(148, 163, 184, 0.4)'}
                       strokeWidth={country ? '1.5' : '0.5'}
                       className={country ? 'cursor-pointer transition-all duration-300' : ''}
-                      onMouseEnter={() => country && setHoveredCountry(countryCodeMap[feature.id])}
-                      onMouseLeave={() => country && setHoveredCountry(null)}
+                      data-country={country ? countryCodeMap[feature.id] : undefined}
                       initial={false}
                       animate={{ opacity: 1 }}
                       transition={{ delay: 0.05 + index * 0.002 }}
@@ -592,8 +603,7 @@ export function GlobalReachMap() {
                     stroke="white"
                     strokeWidth={2 / zoom}
                     className="cursor-pointer"
-                    onMouseEnter={() => setHoveredCountry(country.code)}
-                    onMouseLeave={() => setHoveredCountry(null)}
+                    data-country={country.code}
                     initial={{ scale: 0 }}
                     animate={{ scale: 1 }}
                     transition={{ delay: 0.2 + index * 0.05 }}
