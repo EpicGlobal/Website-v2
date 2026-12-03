@@ -81,7 +81,7 @@ export function About() {
   // Who Epic is, as four even cards from the first paint (Nov 18: founding year added so 2015 isn't read as it; Glen
   // moves to his own chapter and the rating stays on the homepage, so the About page is about identity).
   const facts: { label: string; value: string; icon: LucideIcon; lit?: boolean }[] = [
-    { label: 'Founded', value: '2014', icon: Flag },
+    { label: 'Selling on Amazon since', value: '2015', icon: Flag },
     { label: 'Marketplaces we sell on', value: String(MARKETPLACE_COUNT), icon: Store },
     { label: 'Headquarters', value: 'Lindon, Utah', icon: MapPin },
     { label: 'Countries in our marketplace reach', value: '42', icon: Globe2 },
@@ -115,7 +115,7 @@ export function About() {
             A founder-led wholesale trade partner for global marketplaces
           </p>
           <p className={`text-lg sm:text-xl leading-relaxed max-w-3xl mb-12 ${BODY}`}>
-            Epic Global Inc. is a wholesale trade partner based in Lindon, Utah. Founded in 2014, it purchases inventory outright from established brands and sells it on Amazon, Walmart and international marketplaces. Brand owners keep their businesses.
+            Epic Global Inc. is a wholesale trade partner based in Lindon, Utah, selling on Amazon since 2015. It purchases inventory outright from established brands and sells it on Amazon, Walmart and international marketplaces. Brand owners keep their businesses.
           </p>
           <dl className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {facts.map(({ label, value, icon: Icon, lit }) => (
@@ -175,10 +175,10 @@ export function About() {
 
             <div data-story="bio">
               <h2 className={H2}>Glen Jensen</h2>
-              <p className={`mt-1 mb-8 text-lg ${MUTED}`}>Founder &amp; CEO, Epic Global Inc. &middot; Founded Epic in 2014</p>
+              <p className={`mt-1 mb-8 text-lg ${MUTED}`}>Founder &amp; CEO, Epic Global Inc.</p>
               {/* Nov 18 draft bio (from the CEO's ChatGPT review). Needs Glen's OK before it goes live. */}
               <p data-story="lit-step" className={`leading-relaxed mb-5 ${BODY}`}>
-                {"Glen Jensen founded Epic Global Inc. in 2014 around a simple belief: brands deserve a better way to grow on online marketplaces."}
+                {"Glen Jensen founded Epic Global Inc. around a simple belief: brands deserve a better way to grow on online marketplaces."}
               </p>
               <p data-story="lit-step" className={`leading-relaxed mb-5 ${BODY}`}>
                 {"Rather than build a traditional marketplace agency, Glen developed a wholesale partnership model in which Epic purchases inventory, invests its own capital, and takes responsibility for advertising, fulfillment and day-to-day marketplace operations."}

@@ -1,7 +1,7 @@
 /**
  * Home chapter 03, "At a glance". Nov 17 2026: rebuilt from the ChatGPT mockup Brex picked. "Epic at a Glance" heading
  * and one line under it; four wide cards (icon on the left, big lime number, a bold word and a short line) joined by
- * thin lines to the lime rating ring in the middle; "Founded in 2014. Selling on Amazon since 2015." between two rules
+ * thin lines to the lime rating ring in the middle; "Selling on Amazon since 2015." between two rules
  * at the bottom. Hovering a card lifts it slightly with a thin lime border; card sizes never change.
  * Every number and description is real text in the server HTML.
  *
@@ -197,14 +197,14 @@ function Corners() {
   );
 }
 
-/** "Founded in 2014. Selling on Amazon since 2015." between two thin rules. */
+/** "Selling on Amazon since 2015." between two thin rules (Dec 3 2026, Brex: the founding year is no longer shown). */
 function Founded() {
   return (
     <div className="mt-14 flex items-center justify-center gap-4 sm:gap-6">
       <span aria-hidden="true" className="hidden lg:block h-px w-40 bg-gradient-to-r from-transparent to-white/25 orange:to-[#101828]/25 light:to-gray-300" />
       <p className={`flex items-center justify-center gap-3 text-center text-base sm:text-lg ${HEAD}`}>
         <CalendarDays className={`w-6 h-6 shrink-0 ${ACCENT}`} aria-hidden="true" />
-        Founded in 2014. Selling on Amazon since 2015.
+        Selling on Amazon since 2015.
       </p>
       <span aria-hidden="true" className="hidden lg:block h-px w-40 bg-gradient-to-l from-transparent to-white/25 orange:to-[#101828]/25 light:to-gray-300" />
     </div>
