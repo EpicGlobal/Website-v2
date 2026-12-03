@@ -320,6 +320,105 @@ export const caseStudies: readonly CaseStudy[] = [
       { href: '/our-model', label: 'Epic vs an agency vs an aggregator' },
     ],
   },
+  {
+    // Draft (Dec 2, 2026) from Jorgen's "Case Study 10 - Conquesting" PDF, public-safe version.
+    // Left out on purpose: the brand's Amazon sales in dollars (Epic revenue), every dollar ad figure (CAC, LTV,
+    // order value: together with the counts they reveal spend and sales), the competitor-by-competitor table, and
+    // anything that identifies the brand. Needs Darren's OK and the brand's approval before 'review'/'published'.
+    slug: 'premium-skincare-amazon-conquesting-new-customers',
+    status: 'draft',
+    brand: 'Premium Skincare Brand',
+    anonymous: true,
+    title: 'Premium Skincare Brand: Winning New Customers on Competitors’ Pages',
+    dek: 'How Epic measured what each ad placement really costs to win a new customer, then scaled the one that worked: competing products’ pages on Amazon.',
+    seoTitle: 'Amazon Conquesting Case Study: Premium Skincare Brand',
+    seoDescription:
+      'How Epic Global used Amazon Marketing Cloud to find where new customers come from, then won 2,701 on competitors’ pages at 9.4x first-year LTV/CAC.',
+    industry: 'Beauty & Skincare',
+    marketplaces: ['Amazon US'],
+    region: 'United States',
+    pillars: ['Sell', 'Advertise'],
+    glance: {
+      problem: 'More than 4 in 5 new customers from the brand’s ads were already looking for it, and standard ad reports didn’t show it.',
+      did: 'Measured the cost per new customer for every search term and product page, then scaled ads on competing products’ pages.',
+      result: '2,701 new customers won on competitors’ pages, worth 9.4 times what they cost to win in their first year.',
+    },
+    metrics: [
+      { value: '2,701', label: 'New customers won on competitors’ pages', note: 'New to the brand on Amazon in the past 12 months', basis: 'measured' },
+      { value: '9.4x', label: 'First-year LTV/CAC', note: 'First-year sales per new customer vs. ad cost to win them', basis: 'measured' },
+      { value: '23x', label: 'Lower cost per new customer', note: 'Competitors’ product pages vs. searches for competitors’ brand names', basis: 'measured' },
+      { value: '8.4x', label: 'Growth in new-to-brand customers', note: 'From 3,379 by June 2025 to 28,426 by June 2026', basis: 'measured' },
+    ],
+    challenges: [
+      {
+        title: 'Ads mostly reached people who already knew the brand',
+        text: 'More than 4 in 5 new customers from the brand’s Amazon ads were already searching for it by name.',
+      },
+      {
+        title: 'Reaching everyone else was expensive',
+        text: 'Ads aimed at shoppers who didn’t know the brand cost far more per new customer, and a blended return on ad spend hid it.',
+      },
+      {
+        title: 'Standard reports couldn’t show the difference',
+        text: 'Amazon’s usual ad reports don’t show which placements bring in customers who are new to the brand.',
+      },
+    ],
+    workstreams: [
+      {
+        title: 'Measuring the cost of a new customer by placement',
+        actions: [
+          {
+            label: 'Amazon Marketing Cloud',
+            text: 'Measured the cost per new customer (CAC) and first-year value (LTV) for each of 258,518 search terms and product pages.',
+          },
+          {
+            label: 'What it showed',
+            text: 'Competing products’ pages won new customers at a fraction of the cost of searches for competitors’ names or for the category.',
+          },
+        ],
+        result:
+          'Competitors’ product pages cost more than 23 times less per new customer than bidding on competitors’ brand names in search. Category searches cost about as much as the competitor-name searches.',
+        table: {
+          title: 'Who each placement reached, and what it returned',
+          columns: ['Where the ad appeared', 'Who it reached', 'First-year LTV/CAC'],
+          rows: [
+            ['Searches for the brand by name', 'Existing fans', '14.3x'],
+            ['Competing products’ pages', 'New to the brand', '9.4x'],
+            ['Searches for a competitor’s brand name', 'New to the brand', '0.4x'],
+            ['General category searches', 'New to the brand', '0.4x'],
+          ],
+        },
+      },
+      {
+        title: 'Scaling the right product on the right page',
+        actions: [
+          { label: 'Lash serum', text: 'Shown on the pages of leading lash serums, where shoppers already wanted a lash serum.' },
+          { label: 'Eye cream', text: 'Shown on the pages of department-store and drugstore eye creams.' },
+        ],
+        result:
+          'The lash serum brought the highest-value new customers, so it led the campaigns. Eye cream customers reorder about twice as often, so their first-year value grows to 2.4 times their first order.',
+      },
+    ],
+    results: [
+      '2,701 new customers won on competitors’ product pages.',
+      '9.4x first-year LTV/CAC on those pages; judged on the first order alone, it would have looked like 6.0x.',
+      'Competitors’ pages cost more than 23 times less per new customer than bidding on competitors’ names.',
+      'New-to-brand customers grew from 3,379 to 28,426 in a year.',
+    ],
+    evidence: {
+      source: 'Amazon Marketing Cloud ad data for the brand’s US campaigns and the brand’s Amazon shipment records.',
+      period: 'April 2025 to July 2026',
+      notes: [
+        'New customer: had not bought the brand on Amazon in the previous 12 months. CAC: ad spend divided by new customers. LTV: first-year Amazon sales per new customer (sales, not profit).',
+        'Amazon does not report where every customer came from, so counts by source are minimums.',
+        'Sales and ad-spend amounts are confidential, so only ratios and customer counts are shown.',
+      ],
+    },
+    related: [
+      { href: '/our-model', label: 'Why Epic funds the advertising on inventory it owns' },
+      { href: '/intelligence', label: 'How Epic uses data to decide where ads run' },
+    ],
+  },
 ];
 
 /** Studies the public can see, featured first. */
