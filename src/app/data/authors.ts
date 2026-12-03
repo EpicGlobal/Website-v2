@@ -1,0 +1,19 @@
+/**
+ * Short bios for article authors (Dec 3 2026, Brex). An article whose front matter names one of these authors shows
+ * the name as a small toggle in its byline; clicking it opens the bio. The bio is in the page's HTML from the start
+ * (a <details> element) and in the Article schema (author.jobTitle and author.description), so search engines and AI
+ * assistants can read it. Add an author only with a bio they have approved.
+ */
+export type AuthorBio = {
+  jobTitle: string;
+  bio: string;
+};
+
+export const AUTHOR_BIOS: Record<string, AuthorBio> = {
+  // From Darren's own bio (Drive: 09 Darren Deliveries/Answers, Dec 1 2026). Left out until sourced or confirmed:
+  // "one of the largest third-party sellers on Amazon", the brand count, and whether Univera is "Epic's" (Glen).
+  'Darren Jensen': {
+    jobTitle: 'Chief Operating Officer',
+    bio: 'Darren Jensen is Chief Operating Officer of Epic Global Inc. He has spent more than 30 years as an executive in direct selling, serving as CEO, president, COO and chief sales officer. At Epic he oversees supply chain, warehousing, brand protection and international operations across North America, Europe and Asia Pacific, and he leads Univera Brands.',
+  },
+};
