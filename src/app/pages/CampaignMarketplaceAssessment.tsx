@@ -11,7 +11,7 @@ import { HUBSPOT_FORM_ID } from '@/app/components/HubSpotFormEmbed';
 
 /** Dec 3 2026 (Brex): the assessment form is HubSpot's, also on the preview so the team can test the flow. Today it is
  * the existing strategy-call form; swap in the new form's ID here once it is created in HubSpot. */
-const ASSESSMENT_HUBSPOT_FORM_ID = HUBSPOT_FORM_ID;
+export const ASSESSMENT_HUBSPOT_FORM_ID = HUBSPOT_FORM_ID; // also used by the Contact page
 
 /*
  * Marketplace Assessment campaign (Tier 2 proof page, no site navbar). Three numbered chapters in the story-kit

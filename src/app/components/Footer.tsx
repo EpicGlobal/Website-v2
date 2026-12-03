@@ -85,6 +85,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/contact" className="text-sm text-gray-200 hover:text-[var(--pop)] leaf:text-gray-100 leaf:hover:text-sky-200 transition-colors">
+                  Contact
+                </Link>
+              </li>
+              <li>
                 <Link href="/privacy" className="text-sm text-gray-200 hover:text-[var(--pop)] leaf:text-gray-100 leaf:hover:text-sky-200 transition-colors">
                   Privacy Policy
                 </Link>

@@ -224,7 +224,12 @@ export function Navbar() {
                   }}
                 />
               </Link>
-            ) : null}
+            ) : (
+              // Dec 3 2026 (Brex): with booking off, the navbar's one button goes to the Contact page form.
+              <Link href="/contact" data-primary-cta="true" className={`px-5 py-2 bg-[var(--pop)] text-[var(--on-pop)] text-sm font-semibold rounded-lg hover:bg-[var(--pop-hover)] shadow-lg shadow-black/20 transition-colors`}>
+                Contact us
+              </Link>
+            )}
           </div>
 
           {/* Mobile menu button */}
@@ -266,7 +271,11 @@ export function Navbar() {
                 >
                   {ctaButtonText}
                 </Link>
-              ) : null}
+              ) : (
+                <Link href="/contact" data-primary-cta="true" className={`block px-5 py-2.5 text-center bg-[var(--pop)] text-[var(--on-pop)] text-sm font-semibold rounded-lg hover:bg-[var(--pop-hover)] shadow-lg shadow-black/20 transition-colors`}>
+                  Contact us
+                </Link>
+              )}
             </div>
           </div>
         </div>

@@ -1,15 +1,30 @@
 'use client';
 
-import { CheckCircle2, Clock3, Globe2 } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowRight, CheckCircle2, Mail } from 'lucide-react';
 import { StructuredData, contactPageSchema, getBreadcrumbSchema } from '@/app/components/StructuredData';
 import { LeadCaptureForm } from '@/app/components/LeadCaptureForm';
+import { ChapterMarker } from '@/app/components/story/StoryKit';
+import { BODY, H1, H2, HEAD, INNER, LEAD, MUTED, PAGE_BG, QUIET_BUTTON, RULE } from '@/app/components/story/tokens';
+import '@/app/components/story/story.css';
+import { ASSESSMENT_HUBSPOT_FORM_ID } from '@/app/pages/CampaignMarketplaceAssessment';
 import { siteConfig } from '@/site/site-config';
 
-export function Contact() {
-  const showBookACall = siteConfig.bookACallEnabled;
+/*
+ * Contact page (Dec 3 2026, Brex): the one place on the site to reach Epic, linked from the navbar button and the
+ * footer. Leads come in through the HubSpot form (the same form as the assessment page) and the team replies by
+ * email. No calendar booking: Shane's Aug 14 request to drop "Book a Call" still stands.
+ */
 
+const nextSteps = [
+  'Our team reviews your brand, your catalog and how it sells on marketplaces today.',
+  'If there is a fit, we reply by email with the next step.',
+  'Nothing is booked on a calendar, and there is no obligation.',
+];
+
+export function Contact() {
   return (
-    <div className="min-h-screen bg-gradient-to-br text-white dark:from-cyan-950 dark:via-slate-900 dark:to-black dark:text-white soft-dark:from-lime-400 soft-dark:via-lime-100 soft-dark:to-white soft-dark:text-gray-900 light:text-gray-900 leaf:from-[#00A8EA] leaf:via-cyan-100 leaf:to-white leaf:text-gray-900 water:from-lime-500 water:via-lime-100 water:to-white water:text-gray-900 orange:from-[#F68932] orange:via-orange-100 orange:to-white orange:text-gray-900">
+    <div className={PAGE_BG}>
       <StructuredData data={contactPageSchema} />
       <StructuredData
         data={getBreadcrumbSchema([
@@ -18,69 +33,65 @@ export function Contact() {
         ])}
       />
 
-      <section className="bg-transparent px-4 pb-6 pt-24 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-5xl text-center">
-          <h1 className="text-4xl font-bold leading-tight text-black drop-shadow-[0_4px_20px_rgba(15,23,42,0.18)] dark:text-white sm:text-5xl lg:text-6xl">
-            Contact
-          </h1>
-        </div>
-      </section>
-
-      <section
-        id="request-assessment"
-        className="scroll-mt-32 bg-transparent px-4 pb-10 sm:px-6 lg:px-8 lg:pb-8"
-      >
-        <div className="mx-auto grid max-w-7xl gap-6 lg:grid-cols-5 lg:items-start">
-          <div className="lg:col-span-3">
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-white/5 to-white/[0.02] p-6 backdrop-blur-xl dark:border-white/10 dark:from-white/5 dark:to-white/[0.02] soft-dark:border-white/20 soft-dark:from-white/70 soft-dark:to-white/60 light:border-gray-200 light:bg-white orange:border-white/20 orange:from-white/70 orange:to-white/60 leaf:border-white/20 leaf:from-white/70 leaf:to-white/60 water:border-white/20 water:from-white/70 water:to-white/60 lg:flex lg:flex-col">
-              <h2 className="mb-3 text-2xl font-semibold text-white dark:text-white soft-dark:text-gray-900 light:text-gray-900 orange:text-[#101828] leaf:text-gray-900 water:text-[#101828]">
-                {showBookACall ? 'Book a Call' : 'Get in touch'}
-              </h2>
-              <p className="mb-4 text-sm leading-relaxed text-gray-300 dark:text-gray-300 soft-dark:text-gray-700 light:text-gray-700 orange:text-[#101828] leaf:text-gray-700 water:text-[#101828] sm:text-base">
-                {showBookACall
-                  ? 'Share your details, then choose an available meeting time right on this page.'
-                  : 'Share your details and our team will follow up with the right next step.'}
+      <section id="contact" className="px-4 pb-24 pt-32 sm:px-6 lg:px-8">
+        <div className={INNER}>
+          <ChapterMarker n={1} label="Contact" />
+          <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
+            <div className="lg:sticky lg:top-28">
+              <h1 className={H1}>Contact Epic Global Inc.</h1>
+              <p className={`${LEAD} mt-6`}>
+                Tell us about your brand and our team will follow up by email. Epic Global Inc. is a
+                wholesale trade partner: we buy inventory outright at a negotiated wholesale price and
+                sell it on Amazon, Walmart and other marketplaces.
               </p>
 
-              <LeadCaptureForm
-                className="lg:flex lg:flex-col"
-                formId="contact"
-                placementId="contact-page"
-                showScheduler={showBookACall}
-              />
-            </div>
-          </div>
+              <h2 className={`${H2} mt-10 !text-2xl`}>What happens after you send the form?</h2>
+              <ul className="mt-4 space-y-4">
+                {nextSteps.map((step) => (
+                  <li key={step} className={`flex items-start gap-3 border-t pt-4 ${RULE}`}>
+                    <CheckCircle2 className={`mt-0.5 h-5 w-5 flex-shrink-0 ${HEAD}`} aria-hidden="true" />
+                    <p className={`text-base leading-7 ${BODY}`}>{step}</p>
+                  </li>
+                ))}
+              </ul>
 
-          <div className="lg:col-span-2">
-            <div className="sticky top-24 rounded-2xl border border-white/10 bg-gradient-to-br from-white/5 to-white/[0.02] p-5 backdrop-blur-xl dark:border-white/10 dark:from-white/5 dark:to-white/[0.02] soft-dark:border-white/20 soft-dark:from-white/70 soft-dark:to-white/60 light:border-gray-200 light:bg-white orange:border-white/20 orange:from-white/70 orange:to-white/60 leaf:border-white/20 leaf:from-white/70 leaf:to-white/60 water:border-white/20 water:from-white/70 water:to-white/60 lg:max-h-[calc(100vh-15rem)] lg:overflow-y-auto">
-              <h3 className="mb-4 text-lg font-semibold text-white dark:text-white soft-dark:text-gray-900 light:text-gray-900 orange:text-[#101828] leaf:text-gray-900 water:text-[#101828]">
-                What to expect
-              </h3>
+              <p className={`mt-8 flex flex-wrap items-center gap-2 text-sm ${MUTED}`}>
+                <Mail className="h-4 w-4" aria-hidden="true" />
+                Prefer email?
+                <a href={`mailto:${siteConfig.contactEmail}`} className={`underline underline-offset-4 ${HEAD}`}>
+                  {siteConfig.contactEmail}
+                </a>
+              </p>
 
-              <div className="space-y-3">
-                <div className="flex items-start gap-3">
-                  <CheckCircle2 className="mt-0.5 h-5 w-5 flex-shrink-0 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 leaf:text-cyan-700 water:text-emerald-800" />
-                  <p className="text-sm leading-relaxed text-gray-300 dark:text-gray-300 soft-dark:text-gray-700 light:text-gray-700 orange:text-[#101828] leaf:text-gray-700 water:text-[#101828]">
-                    We assess marketplace fit, inventory readiness, channel health, and international expansion potential.
-                  </p>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <Clock3 className="mt-0.5 h-5 w-5 flex-shrink-0 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 leaf:text-cyan-700 water:text-emerald-800" />
-                  <p className="text-sm leading-relaxed text-gray-300 dark:text-gray-300 soft-dark:text-gray-700 light:text-gray-700 orange:text-[#101828] leaf:text-gray-700 water:text-[#101828]">
-                    {showBookACall
-                      ? 'After submitting, select a live Google Calendar time without leaving the page.'
-                      : 'Our team will review your request and follow up with the right next step.'}
-                  </p>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <Globe2 className="mt-0.5 h-5 w-5 flex-shrink-0 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 leaf:text-cyan-700 water:text-emerald-800" />
-                  <p className="text-sm leading-relaxed text-gray-300 dark:text-gray-300 soft-dark:text-gray-700 light:text-gray-700 orange:text-[#101828] leaf:text-gray-700 water:text-[#101828]">
-                    Epic operates a buy, sell, advertise, protect model across Amazon, Walmart, eBay, and select international marketplaces.
-                  </p>
-                </div>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <Link href="/our-model" className={QUIET_BUTTON}>
+                  How the wholesale model works
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+                <Link href="/case-studies" className={QUIET_BUTTON}>
+                  Read the case studies
+                </Link>
               </div>
+            </div>
+
+            <div
+              id="contact-form"
+              className="scroll-mt-28 rounded-2xl border border-slate-200 bg-white p-5 text-[#101828] shadow-[0_18px_40px_-18px_rgba(0,0,0,0.35)] sm:p-6"
+            >
+              <div className="mb-5">
+                <h2 className="text-2xl font-semibold text-slate-950">Tell us about your brand</h2>
+                <p className="mt-2 text-sm leading-6 text-slate-600">
+                  A few details are enough. We read every request.
+                </p>
+              </div>
+              <LeadCaptureForm
+                formId="contact"
+                hubspotFormId={ASSESSMENT_HUBSPOT_FORM_ID}
+                hubspotOnPreview
+                placementId="contact-page"
+                successTitle="Thanks. Your message was sent."
+                successMessage="Our team will review your details and reply by email."
+              />
             </div>
           </div>
         </div>

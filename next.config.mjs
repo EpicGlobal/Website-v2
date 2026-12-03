@@ -54,12 +54,7 @@ const nextConfig = {
         destination: '/our-model',
         permanent: true,
       },
-      // Removed contact page that Google still crawls (404 in Search Console, Oct 26 2026).
-      {
-        source: '/contact',
-        destination: '/campaigns/marketplace-assessment',
-        permanent: true,
-      },
+      // Dec 3 2026: /contact is a real page again (the HubSpot form), so its old redirect to the assessment page is gone.
       // The Epic-vs-agencies article had an unrelated URL; its old address and the duplicate stub point to it now.
       {
         source: '/knowledge-base/marketplace-operating-cadence',
