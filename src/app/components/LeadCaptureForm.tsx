@@ -33,6 +33,14 @@ const HUBSPOT_AMAZON_STOREFRONT_PROPERTY = '';
 const HUBSPOT_CONSENT_TEXT =
   "I acknowledge Epic Global's Privacy Policy and agree that my information may be used to respond to this request.";
 
+/** Dec 3 2026 (Brex): web addresses may be typed as domain.com or www.domain.com; add https:// when it's missing. */
+const WEB_ADDRESS_PATTERN = String.raw`\s*(https?://)?([A-Za-z0-9\-]+\.)+[A-Za-z]{2,}(/\S*)?\s*`;
+function normalizeWebAddress(value: string) {
+  const trimmed = value.trim();
+  if (!trimmed) return '';
+  return /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
+}
+
 function readHubSpotCookie() {
   const match = document.cookie.match(/(?:^|; )hubspotutk=([^;]+)/);
   return match ? decodeURIComponent(match[1]) : undefined;
@@ -204,8 +212,8 @@ export function LeadCaptureForm({
           ['email', value('email')],
           ['company', value('company')],
           ['phone', value('phone')],
-          ['website', value('website')],
-          [HUBSPOT_AMAZON_STOREFRONT_PROPERTY, value('amazonStorefront')],
+          ['website', normalizeWebAddress(value('website'))],
+          [HUBSPOT_AMAZON_STOREFRONT_PROPERTY, normalizeWebAddress(value('amazonStorefront'))],
         ]
           .filter(([name, fieldValue]) => name && fieldValue)
           .map(([name, fieldValue]) => ({ objectTypeId: '0-1', name, value: fieldValue }));
@@ -282,9 +290,9 @@ export function LeadCaptureForm({
             lastName: String(values.get('lastName') || ''),
             email: String(values.get('email') || ''),
             company: String(values.get('company') || ''),
-            website: String(values.get('website') || ''),
+            website: normalizeWebAddress(String(values.get('website') || '')),
             phone: String(values.get('phone') || ''),
-            amazonStorefront: String(values.get('amazonStorefront') || ''),
+            amazonStorefront: normalizeWebAddress(String(values.get('amazonStorefront') || '')),
           },
           consent: {
             privacyAcknowledged: values.get('privacyAcknowledged') === 'on',
@@ -405,11 +413,11 @@ export function LeadCaptureForm({
       </div>
       <label className="block text-sm font-medium">
         Company website <span aria-hidden="true">*</span>
-        <input className={fieldClass()} name="website" type="url" inputMode="url" placeholder="https://example.com" maxLength={2048} required />
+        <input className={fieldClass()} name="website" type="text" inputMode="url" autoCapitalize="none" spellCheck={false} pattern={WEB_ADDRESS_PATTERN} title="A web address, like example.com" placeholder="example.com" maxLength={2048} required />
       </label>
       <label className="block text-sm font-medium">
         Amazon storefront <span className="font-normal text-slate-500">(optional)</span>
-        <input className={fieldClass()} name="amazonStorefront" type="url" inputMode="url" placeholder="https://www.amazon.com/..." maxLength={2048} />
+        <input className={fieldClass()} name="amazonStorefront" type="text" inputMode="url" autoCapitalize="none" spellCheck={false} pattern={WEB_ADDRESS_PATTERN} title="A web address, like amazon.com/stores/yourbrand" placeholder="amazon.com/stores/..." maxLength={2048} />
       </label>
       <div className="absolute -left-[10000px] top-auto h-px w-px overflow-hidden" aria-hidden="true">
         <label>
