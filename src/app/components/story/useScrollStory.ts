@@ -8,7 +8,7 @@
  *   [data-story="fade-up"] reveals.
  * - GSAP ScrollTrigger (here), driven by data attributes so pages need no animation code:
  *     section[data-chapter][id]        rail link for that chapter gets aria-current while you're in it
- *     [data-story-pin]                 chapter pins briefly (+=60%) while its [data-story="step"] items step in,
+ *     [data-story-pin]                 chapter pins briefly (+=25%; Dec 3: shortened, Jorgen) while its [data-story="step"] items step in,
  *                                      [data-story="steps-meter"] fills and any [data-story="strike"] draws through
  *     [data-story="lit-step"]          the paragraph you're reading is lit, the others rest dimmed (story.css)
  *     [data-story="words"]             its [data-story="word"] spans fill in word by word
@@ -95,7 +95,7 @@ function buildShared(gsap: Gsap, ScrollTrigger: ScrollTriggerType, root: HTMLEle
     const steps = all('[data-story="step"]', chapter);
     const tl = gsap.timeline({
       defaults: { ease: 'power1.out' },
-      scrollTrigger: { trigger: chapter, start: 'center center', end: '+=60%', pin: true, scrub: 0.6 },
+      scrollTrigger: { trigger: chapter, start: 'center center', end: '+=25%', pin: true, scrub: 0.4 },
     });
     const strike = all('[data-story="strike"]', chapter);
     if (strike.length) tl.from(strike, { scaleX: 0, transformOrigin: 'left center', duration: 1, ease: 'none' }).addLabel('steps', '+=0.2');
@@ -105,7 +105,7 @@ function buildShared(gsap: Gsap, ScrollTrigger: ScrollTriggerType, root: HTMLEle
       const meter = all('[data-story="steps-meter"]', chapter);
       if (meter.length) tl.from(meter, { scaleY: 0, transformOrigin: 'top center', ease: 'none', duration: steps.length }, 'steps');
     }
-    tl.to({}, { duration: 0.3 }); // a short hold on the finished state before the pin releases
+    tl.to({}, { duration: 0.1 }); // a brief hold on the finished state before the pin releases
   });
 
   // Paragraph you're reading is lit.
