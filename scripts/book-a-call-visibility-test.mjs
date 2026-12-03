@@ -66,15 +66,18 @@ assert.match(
   siteShell,
   /showBookingPrompts = !isCampaignLandingPage && siteConfig\.bookACallEnabled/,
 );
-assert.match(contact, /showScheduler=\{showBookACall\}/);
+// Dec 3 2026 (Brex): /contact is back as a lead form with no calendar (Shane's Aug 14 request was about booking).
+// It must never offer the scheduler, and the navbar links to it only while booking is off.
+assert.equal(contactRouteExists, true, 'The /contact page exists.');
+assert.doesNotMatch(contact, /showScheduler/);
+assert.match(contact, /hubspotDirect/);
 assert.match(
   leadCaptureForm,
-  /showScheduler \? <CopperlineScheduler prefill=\{submittedLead\} \/> : null/,
+  /showScheduler && !hubspotDirect \? <CopperlineScheduler prefill=\{submittedLead\} \/> : null/,
 );
-assert.equal(contactRouteExists, false, 'The public /contact route should not exist.');
-assert.doesNotMatch(navbar, /to:\s*['"]\/contact['"]/);
-assert.doesNotMatch(footer, /href=['"]\/contact['"]/);
-assert.doesNotMatch(sitemap, /path:\s*['"]\/contact['"]/);
+assert.match(navbar, /\) : \(\s*\/\/.*\s*<Link href="\/contact"/);
+assert.match(footer, /href="\/contact"/);
+assert.match(sitemap, /path:\s*'\/contact'/);
 assert.doesNotMatch(privacy, /siteConfig\.contactPath|epicglobalinc\.com\/contact|contact form/i);
 assert.doesNotMatch(articleContent, /href=['"]\/contact['"]|\]\(\/contact\)/);
 assert.doesNotMatch(knowledgeIndex, /href=['"]\/contact['"]/);
@@ -86,5 +89,5 @@ assert.doesNotMatch(
 assert.doesNotMatch(structuredData, /book a call/i);
 
 console.log(
-  'Public contact removal tests passed: booking prompts remain gated, /contact is absent, and navigation, sitemap, policy, article, and crawler references no longer link to it.',
+  'Booking tests passed: booking prompts remain gated, /contact is a lead form with no scheduler, and the navbar links to it only while booking is off.',
 );

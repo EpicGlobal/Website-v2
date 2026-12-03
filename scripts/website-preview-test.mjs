@@ -95,7 +95,8 @@ try {
     assert.equal(page.status, 200, route);
     assert.equal(page.headers.get('x-robots-tag'), 'noindex, nofollow, noarchive');
     const policy = page.headers.get('content-security-policy');
-    assert.match(policy, /connect-src 'self';/);
+    // Dec 3 2026 (Brex): the only outside host allowed is HubSpot's form-submit API (Contact and assessment forms).
+    assert.match(policy, /connect-src 'self' https:\/\/api\.hsforms\.com;/);
     assert.match(policy, /frame-src 'none'/);
     const html = await page.text();
     assert.match(html, /Development preview/);
@@ -104,8 +105,10 @@ try {
     assert.doesNotMatch(html, /<iframe\b/);
   }
   const contact = await (await fetch(`${origin}/campaigns/marketplace-assessment`)).text();
-  assert.ok(/<button[^>]*disabled[^>]*>Preview only/.test(contact), 'Rendered campaign form submit button must be disabled.');
-  console.log('Preview safety passed: saved consent cannot enable tracking; submissions stop before parsing/forwarding; pages retain content with disabled forms, no external scripts/iframes, CSP, and no-index directives. All requests used local fixtures.');
+  // Dec 3 2026 (Brex): the assessment form sends to HubSpot on the preview so the team can test it end to end.
+  assert.ok(/<button[^>]*>Send message/.test(contact), 'The assessment form sends straight to HubSpot.');
+  assert.ok(!/<button[^>]*\sdisabled=""[^>]*>Send message/.test(contact), 'The assessment form submit button is enabled.');
+  console.log('Preview safety passed: saved consent cannot enable tracking; submissions stop before parsing/forwarding; pages retain content, lead forms send only to HubSpot, no external scripts/iframes, CSP, and no-index directives. All requests used local fixtures.');
 } finally {
   site.kill('SIGTERM');
   await new Promise((resolve) => {

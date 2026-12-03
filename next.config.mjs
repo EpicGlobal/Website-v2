@@ -8,7 +8,9 @@ const nextConfig = {
   // only read the head (many AI bots) see them on dynamic pages like /knowledge-base.
   htmlLimitedBots: /.*/,
   async headers() {
-    const HUBSPOT_FORM_HOSTS = '*.hsforms.net *.hsforms.com *.hubspot.com *.hs-scripts.com *.hscollectedforms.net *.hsappstatic.net';
+    // Dec 3 2026 (Brex): the Contact and assessment forms send straight to HubSpot's form API, on the preview too, so
+    // the team can test real submissions. That one address is the only outside host the preview may contact.
+    const HUBSPOT_SUBMIT = 'https://api.hsforms.com';
     const common = [
       { key: 'X-Content-Type-Options', value: 'nosniff' },
       { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
@@ -25,9 +27,8 @@ const nextConfig = {
     return [{ source: '/:path*', headers: [
       ...common,
       { key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' },
-      // Dec 3 2026: the assessment page shows HubSpot's form on the preview for testing, so HubSpot's form hosts are
-      // allowed here; everything else outside the site stays blocked.
-      { key: 'Content-Security-Policy', value: `connect-src 'self' ${HUBSPOT_FORM_HOSTS}; script-src 'self' 'unsafe-inline' ${HUBSPOT_FORM_HOSTS}; frame-src ${HUBSPOT_FORM_HOSTS}; form-action 'self' ${HUBSPOT_FORM_HOSTS}; img-src 'self' data: blob: ${HUBSPOT_FORM_HOSTS}; object-src 'none'; base-uri 'self'` },
+      // Dec 3 2026: HubSpot's form-submit API is the one outside host (see HUBSPOT_SUBMIT); everything else stays blocked.
+      { key: 'Content-Security-Policy', value: `connect-src 'self' ${HUBSPOT_SUBMIT}; script-src 'self' 'unsafe-inline'; frame-src 'none'; form-action 'self'; img-src 'self' data: blob:; object-src 'none'; base-uri 'self'` },
     ] }];
   },
   // Escape hatch if Amplify's image optimization fails on the preview: set NEXT_IMAGE_UNOPTIMIZED=true
