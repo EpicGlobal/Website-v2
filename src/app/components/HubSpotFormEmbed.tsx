@@ -9,10 +9,15 @@ interface HubSpotFormEmbedProps {
   className?: string;
   successTitle?: string;
   successMessage?: string;
+  /** HubSpot form to show. Defaults to the strategy-call form. */
+  formId?: string;
+  /** Show the real HubSpot form on the password-protected preview too (Dec 3 2026: assessment page only, so the
+   * team can test the whole flow; test submissions land in HubSpot). */
+  allowOnPreview?: boolean;
 }
 
 const HUBSPOT_FORM_SCRIPT_URL = 'https://js-na2.hsforms.net/forms/embed/244950859.js';
-const HUBSPOT_FORM_ID = '113833da-c5e2-4a8e-8147-a7c6bb394c60';
+export const HUBSPOT_FORM_ID = '113833da-c5e2-4a8e-8147-a7c6bb394c60';
 const HUBSPOT_PORTAL_ID = '244950859';
 const HUBSPOT_REGION = 'na2';
 
@@ -87,7 +92,7 @@ function ensureHubSpotFormScript() {
 }
 
 export function HubSpotFormEmbed(props: HubSpotFormEmbedProps) {
-  return isWebsitePreview
+  return isWebsitePreview && !props.allowOnPreview
     ? <p role="status">Development preview: contact submissions are disabled.</p>
     : <LiveHubSpotFormEmbed {...props} />;
 }
@@ -96,6 +101,7 @@ function LiveHubSpotFormEmbed({
   className = '',
   successTitle = 'Thanks. Your request was submitted.',
   successMessage = 'Our team will review your information and follow up with the right next step.',
+  formId = HUBSPOT_FORM_ID,
 }: HubSpotFormEmbedProps) {
   const { trackFormStart, trackFormSubmit } = useAnalytics();
   const reactId = useId().replace(/:/g, '');
@@ -206,7 +212,7 @@ function LiveHubSpotFormEmbed({
     const handleSubmissionSuccess = (event: Event) => {
       const detail = (event as CustomEvent<{ formId?: string; instanceId?: string }>).detail;
 
-      if (detail?.formId !== HUBSPOT_FORM_ID || detail?.instanceId !== instanceId) {
+      if (detail?.formId !== formId || detail?.instanceId !== instanceId) {
         return;
       }
 
@@ -219,12 +225,12 @@ function LiveHubSpotFormEmbed({
         hasTrackedSubmissionRef.current = true;
         trackFormSubmit('HubSpot Book a Call Form', {
           form_destination: HUBSPOT_FORM_SCRIPT_URL,
-          form_id: HUBSPOT_FORM_ID,
+          form_id: formId,
           form_type: 'hubspot_form',
         });
         window.gtag_report_conversion?.();
         window.fbq?.('track', 'Lead', {
-          content_name: HUBSPOT_FORM_ID,
+          content_name: formId,
           content_category: 'hubspot_form',
         });
       }
@@ -235,7 +241,7 @@ function LiveHubSpotFormEmbed({
     return () => {
       window.removeEventListener('hs-form-event:on-submission:success', handleSubmissionSuccess);
     };
-  }, [instanceId, trackFormSubmit]);
+  }, [formId, instanceId, trackFormSubmit]);
 
   useEffect(() => {
     const frame = frameRef.current;
@@ -253,7 +259,7 @@ function LiveHubSpotFormEmbed({
 
       trackFormStart('HubSpot Book a Call Form', {
         form_destination: HUBSPOT_FORM_SCRIPT_URL,
-        form_id: HUBSPOT_FORM_ID,
+        form_id: formId,
         form_type: 'hubspot_form',
       });
 
@@ -280,7 +286,7 @@ function LiveHubSpotFormEmbed({
       frame.removeEventListener('focusin', handleFocusIn);
       window.removeEventListener('blur', handleWindowBlur);
     };
-  }, [embedError, isEmbedLoading, trackFormStart]);
+  }, [embedError, formId, isEmbedLoading, trackFormStart]);
 
   return (
     <div className={`hubspot-form-container ${className}`}>
@@ -309,7 +315,7 @@ function LiveHubSpotFormEmbed({
           ref={frameRef}
           className="hs-form-frame min-h-[420px] w-full overflow-hidden rounded-xl bg-white"
           data-region={HUBSPOT_REGION}
-          data-form-id={HUBSPOT_FORM_ID}
+          data-form-id={formId}
           data-portal-id={HUBSPOT_PORTAL_ID}
           data-instance-id={instanceId}
         />

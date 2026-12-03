@@ -7,10 +7,15 @@ import { ChapterMarker, PopLink } from '@/app/components/story/StoryKit';
 import { BODY, CHAPTER, H1, H2, HEAD, INNER, LEAD, MUTED, PAGE_BG, QUIET_BUTTON, RULE } from '@/app/components/story/tokens';
 import '@/app/components/story/story.css';
 import { CARD } from '@/app/components/proof/proofTokens';
+import { HUBSPOT_FORM_ID } from '@/app/components/HubSpotFormEmbed';
+
+/** Dec 3 2026 (Brex): the assessment form is HubSpot's, also on the preview so the team can test the flow. Today it is
+ * the existing strategy-call form; swap in the new form's ID here once it is created in HubSpot. */
+const ASSESSMENT_HUBSPOT_FORM_ID = HUBSPOT_FORM_ID;
 
 /*
  * Marketplace Assessment campaign (Tier 2 proof page, no site navbar). Three numbered chapters in the story-kit
- * layout: the offer, what we assess, and the request form. The form itself (LeadCaptureForm) is unchanged; it sits
+ * layout: the offer, what we assess, and the request form. The form (LeadCaptureForm, HubSpot's embed) sits
  * on a white card in every theme because its fields are styled for a light surface. No pins, no rail, no GSAP.
  */
 
@@ -139,6 +144,8 @@ export function CampaignMarketplaceAssessment() {
               </div>
               <LeadCaptureForm
                 formId="marketplace-assessment"
+                hubspotFormId={ASSESSMENT_HUBSPOT_FORM_ID}
+                hubspotOnPreview
                 placementId="marketplace-assessment-campaign"
                 successTitle="Thanks. Your assessment request was submitted."
                 successMessage="We will review your marketplace details and follow up with the right next step."

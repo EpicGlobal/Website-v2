@@ -17,6 +17,10 @@ interface LeadCaptureFormProps {
   showScheduler?: boolean;
   successTitle?: string;
   successMessage?: string;
+  /** HubSpot form ID for this placement (defaults to the strategy-call form). */
+  hubspotFormId?: string;
+  /** Use the real HubSpot form on the preview too (see HubSpotFormEmbed). */
+  hubspotOnPreview?: boolean;
 }
 
 const provider = (() => {
@@ -40,6 +44,8 @@ export function LeadCaptureForm({
   showScheduler = true,
   successTitle = 'Thanks. Your request was submitted.',
   successMessage = 'Our team will review your information and follow up with the right next step.',
+  hubspotFormId,
+  hubspotOnPreview = false,
 }: LeadCaptureFormProps) {
   const { trackFormStart, trackFormSubmit } = useAnalytics();
   const submissionRef = useRef<{ eventId: string; submittedAt: string } | null>(null);
@@ -134,11 +140,13 @@ export function LeadCaptureForm({
     setSecurityAttempt((current) => current + 1);
   };
 
-  if (!isWebsitePreview && provider !== 'copperline') {
+  if ((!isWebsitePreview || hubspotOnPreview) && provider !== 'copperline') {
     return (
       <div data-lead-capture-provider={provider}>
         <HubSpotFormEmbed
           className={className}
+          formId={hubspotFormId}
+          allowOnPreview={hubspotOnPreview}
           successTitle={successTitle}
           successMessage={successMessage}
         />
