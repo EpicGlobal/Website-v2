@@ -178,7 +178,7 @@ export function About() {
               <p className={`mt-1 mb-8 text-lg ${MUTED}`}>Founder &amp; CEO, Epic Global Inc.</p>
               {/* Nov 18 draft bio (from the CEO's ChatGPT review). Needs Glen's OK before it goes live. */}
               <p data-story="lit-step" className={`leading-relaxed mb-5 ${BODY}`}>
-                {"Glen Jensen founded Epic Global Inc. around a simple belief: brands deserve a better way to grow on online marketplaces."}
+                {"Glen Jensen founded Epic Global Inc. in 2014 around a simple belief: brands deserve a better way to grow on online marketplaces."}
               </p>
               <p data-story="lit-step" className={`leading-relaxed mb-5 ${BODY}`}>
                 {"Rather than build a traditional marketplace agency, Glen developed a wholesale partnership model in which Epic purchases inventory, invests its own capital, and takes responsibility for advertising, fulfillment and day-to-day marketplace operations."}

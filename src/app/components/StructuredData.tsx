@@ -152,6 +152,7 @@ export const organizationSchema = {
   logo: `${siteConfig.url}${siteConfig.logo}`,
   image: `${siteConfig.url}${siteConfig.logo}`,
   description: siteConfig.description,
+  foundingDate: siteConfig.foundingDate,
   foundingLocation: {
     '@type': 'Place',
     name: siteConfig.headquarters,

@@ -16,6 +16,7 @@ import { normalize } from './content-rules.mjs';
 /** Public facts already on the live site. A finding is skipped when its match overlaps one of these. */
 export const APPROVED = [
   /\b50\+ brands\b/i,
+  /\bfounded in 2014\b/i,
   /\bselling on Amazon since 2015\b|\bsince 2015\b/i,
   /\bwholesale trade partner\b/i,
   /\bBuy[- ]Sell[- ]Advertise[- ]Protect\b/i,
