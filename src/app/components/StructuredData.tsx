@@ -1,4 +1,5 @@
 import { siteConfig } from '@/site/site-config';
+import { AUTHOR_BIOS } from '@/app/data/authors';
 import { MARKETPLACE_PLATFORMS } from '@/app/data/markets';
 
 interface StructuredDataProps {
@@ -97,7 +98,9 @@ export const organizationRef = organizationReference;
 
 /** Article author: the named writer when the front matter has one, otherwise Epic Global Inc. (matches the Byline). */
 export function articleAuthor(name?: string) {
-  return name ? { '@type': 'Person', name, worksFor: organizationReference } : organizationReference;
+  if (!name) return organizationReference;
+  const bio = AUTHOR_BIOS[name];
+  return { '@type': 'Person', name, ...(bio ? { jobTitle: bio.jobTitle, description: bio.bio } : {}), worksFor: organizationReference };
 }
 
 /**
