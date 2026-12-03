@@ -58,9 +58,9 @@ export function Contact() {
 
             <div
               id="contact-form"
-              className="scroll-mt-28 rounded-2xl border border-slate-200 bg-white p-5 text-[#101828] shadow-[0_18px_40px_-18px_rgba(0,0,0,0.35)] sm:p-6"
+              className="scroll-mt-28 rounded-2xl border border-white/10 bg-white/[0.04] p-5 text-slate-100 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.6)] backdrop-blur sm:p-6"
             >
-              <h2 className="mb-5 text-2xl font-semibold text-slate-950">Send us a message</h2>
+              <h2 className="mb-5 text-2xl font-semibold text-white">Send us a message</h2>
               <LeadCaptureForm
                 formId="contact"
                 hubspotFormId={ASSESSMENT_HUBSPOT_FORM_ID}

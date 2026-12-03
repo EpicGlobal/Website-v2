@@ -56,8 +56,12 @@ const provider = (() => {
 const leadGatewayUrl = String(process.env.NEXT_PUBLIC_LEAD_GATEWAY_URL ?? '/api/lead-capture').trim();
 const turnstileSiteKey = String(process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? '').trim();
 
-function fieldClass() {
-  return 'mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-950 outline-none transition focus:border-cyan-600 focus:ring-2 focus:ring-cyan-200';
+/** Dec 3 2026 (Brex): the HubSpot-direct form (Contact, assessment) sits on the dark site theme, so its fields are dark
+ * glass with the Epic green focus ring; the other placements keep the light form. */
+function fieldClass(dark = false) {
+  return dark
+    ? 'mt-1.5 w-full rounded-lg border border-white/15 bg-white/[0.06] px-3 py-2.5 text-sm text-white placeholder:text-slate-500 outline-none transition focus:border-[var(--pop)] focus:ring-2 focus:ring-[var(--pop)]/30'
+    : 'mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-950 outline-none transition focus:border-cyan-600 focus:ring-2 focus:ring-cyan-200';
 }
 
 export function LeadCaptureForm({
@@ -71,6 +75,7 @@ export function LeadCaptureForm({
   hubspotOnPreview = false,
   hubspotDirect = false,
 }: LeadCaptureFormProps) {
+  const dark = hubspotDirect;
   const { trackFormStart, trackFormSubmit } = useAnalytics();
   const submissionRef = useRef<{ eventId: string; submittedAt: string } | null>(null);
   const analyticsFiredRef = useRef(false);
@@ -383,7 +388,7 @@ export function LeadCaptureForm({
 
   return (
     <form
-      className={`space-y-4 rounded-xl bg-white p-1 text-slate-950 ${className}`}
+      className={`space-y-4 ${dark ? 'text-slate-100' : 'rounded-xl bg-white p-1 text-slate-950'} ${className}`}
       onChange={handleChangeAfterFailure}
       onFocusCapture={startTracking}
       onSubmit={handleSubmit}
@@ -392,34 +397,34 @@ export function LeadCaptureForm({
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="text-sm font-medium">
           First name <span aria-hidden="true">*</span>
-          <input className={fieldClass()} name="firstName" autoComplete="given-name" maxLength={120} required />
+          <input className={fieldClass(dark)} name="firstName" autoComplete="given-name" maxLength={120} required />
         </label>
         <label className="text-sm font-medium">
           Last name <span aria-hidden="true">*</span>
-          <input className={fieldClass()} name="lastName" autoComplete="family-name" maxLength={120} required />
+          <input className={fieldClass(dark)} name="lastName" autoComplete="family-name" maxLength={120} required />
         </label>
       </div>
       <label className="block text-sm font-medium">
         Work email <span aria-hidden="true">*</span>
-        <input className={fieldClass()} name="email" type="email" autoComplete="email" maxLength={320} required />
+        <input className={fieldClass(dark)} name="email" type="email" autoComplete="email" maxLength={320} required />
       </label>
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="text-sm font-medium">
           Company <span aria-hidden="true">*</span>
-          <input className={fieldClass()} name="company" autoComplete="organization" maxLength={240} required />
+          <input className={fieldClass(dark)} name="company" autoComplete="organization" maxLength={240} required />
         </label>
         <label className="text-sm font-medium">
-          Phone <span className="font-normal text-slate-500">(optional)</span>
-          <input className={fieldClass()} name="phone" type="tel" autoComplete="tel" maxLength={80} />
+          Phone <span className={`font-normal ${dark ? 'text-slate-400' : 'text-slate-500'}`}>(optional)</span>
+          <input className={fieldClass(dark)} name="phone" type="tel" autoComplete="tel" maxLength={80} />
         </label>
       </div>
       <label className="block text-sm font-medium">
         Company website <span aria-hidden="true">*</span>
-        <input className={fieldClass()} name="website" type="text" inputMode="url" autoCapitalize="none" spellCheck={false} pattern={WEB_ADDRESS_PATTERN} title="A web address, like example.com" placeholder="example.com" maxLength={2048} required />
+        <input className={fieldClass(dark)} name="website" type="text" inputMode="url" autoCapitalize="none" spellCheck={false} pattern={WEB_ADDRESS_PATTERN} title="A web address, like example.com" placeholder="example.com" maxLength={2048} required />
       </label>
       <label className="block text-sm font-medium">
-        Amazon storefront <span className="font-normal text-slate-500">(optional)</span>
-        <input className={fieldClass()} name="amazonStorefront" type="text" inputMode="url" autoCapitalize="none" spellCheck={false} pattern={WEB_ADDRESS_PATTERN} title="A web address, like amazon.com/stores/yourbrand" placeholder="amazon.com/stores/..." maxLength={2048} />
+        Amazon storefront <span className={`font-normal ${dark ? 'text-slate-400' : 'text-slate-500'}`}>(optional)</span>
+        <input className={fieldClass(dark)} name="amazonStorefront" type="text" inputMode="url" autoCapitalize="none" spellCheck={false} pattern={WEB_ADDRESS_PATTERN} title="A web address, like amazon.com/stores/yourbrand" placeholder="amazon.com/stores/..." maxLength={2048} />
       </label>
       <div className="absolute -left-[10000px] top-auto h-px w-px overflow-hidden" aria-hidden="true">
         <label>
@@ -427,10 +432,10 @@ export function LeadCaptureForm({
           <input name="websiteFax" tabIndex={-1} autoComplete="off" />
         </label>
       </div>
-      <label className="flex items-start gap-3 text-sm leading-5 text-slate-700">
-        <input className="mt-1 h-4 w-4 rounded border-slate-300" name="privacyAcknowledged" type="checkbox" required />
+      <label className={`flex items-start gap-3 text-sm leading-5 ${dark ? 'text-slate-300' : 'text-slate-700'}`}>
+        <input className="mt-1 h-4 w-4 rounded border-slate-300 accent-[var(--pop)]" name="privacyAcknowledged" type="checkbox" required />
         <span>
-          I acknowledge Epic Global&apos;s <a className="font-medium text-cyan-700 underline" href="/privacy" target="_blank" rel="noreferrer">Privacy Policy</a> and agree that my information may be used to respond to this request.
+          I acknowledge Epic Global&apos;s <a className={`font-medium underline ${dark ? 'text-[var(--pop)]' : 'text-cyan-700'}`} href="/privacy" target="_blank" rel="noreferrer">Privacy Policy</a> and agree that my information may be used to respond to this request.
         </span>
       </label>
       <div ref={turnstileContainerRef} className="w-full" aria-label="Security verification" />
@@ -443,12 +448,12 @@ export function LeadCaptureForm({
         </div>
       ) : null}
       {error ? (
-        <div className="rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-800" role="alert">
+        <div className={`rounded-lg border p-3 text-sm ${dark ? 'border-red-400/40 bg-red-500/10 text-red-200' : 'border-red-200 bg-red-50 text-red-800'}`} role="alert">
           {error}
         </div>
       ) : null}
       <button
-        className="flex w-full items-center justify-center gap-2 rounded-lg bg-cyan-700 px-4 py-3 text-sm font-semibold text-white transition hover:bg-cyan-800 disabled:cursor-not-allowed disabled:opacity-70"
+        className={`flex w-full items-center justify-center gap-2 rounded-lg px-4 py-3 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-70 ${dark ? 'bg-[var(--pop)] text-[var(--on-pop)] hover:bg-[var(--pop-hover)]' : 'bg-cyan-700 text-white hover:bg-cyan-800'}`}
         type="submit"
         disabled={hubspotDirect ? isSubmitting : isWebsitePreview || isSubmitting || !turnstileToken}
       >

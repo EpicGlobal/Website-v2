@@ -134,11 +134,11 @@ export function CampaignMarketplaceAssessment() {
             <div
               id="assessment-form"
               data-story="fade-up"
-              className="scroll-mt-8 rounded-2xl border border-slate-200 bg-white p-5 text-[#101828] shadow-[0_18px_40px_-18px_rgba(0,0,0,0.35)] sm:p-6"
+              className="scroll-mt-8 rounded-2xl border border-white/10 bg-white/[0.04] p-5 text-slate-100 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.6)] backdrop-blur sm:p-6"
             >
               <div className="mb-5">
-                <h2 className="text-2xl font-semibold text-slate-950">Request the assessment</h2>
-                <p className="mt-2 text-sm leading-6 text-slate-600">
+                <h2 className="text-2xl font-semibold text-white">Request the assessment</h2>
+                <p className="mt-2 text-sm leading-6 text-slate-400">
                   Share a few details and our team will follow up with the right next step.
                 </p>
               </div>
