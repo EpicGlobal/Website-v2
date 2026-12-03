@@ -30,7 +30,7 @@ const CHAPTERS = [
 ] as const;
 
 const QUOTE =
-  "A company that doesn't just advise brands on how to grow, but invests alongside them and takes responsibility for making that growth happen.";
+  "Epic doesn't just advise brands on how to grow, but invests alongside them and takes responsibility for making that growth happen.";
 
 function ChapterMarker({ n, accent }: { n: number; accent?: string }) {
   return <KitChapterMarker n={n} label={CHAPTERS[n - 1].label} accent={accent} />;
