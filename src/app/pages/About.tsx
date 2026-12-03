@@ -10,7 +10,7 @@ import { StructuredData, founderSchema, getWebPageSchema, organizationSchema, or
 import { GlobalReachMap } from '@/app/components/GlobalReachMap';
 import { useScrollStory, type StoryExtra } from '@/app/components/story/useScrollStory';
 import { ChapterMarker as KitChapterMarker, ChapterRail, PopLink, StepList, WordFill } from '@/app/components/story/StoryKit';
-import { ACCENT, ACCENT_BG, BODY, CHAPTER, H2, HEAD, INNER, MUTED, PAGE_BG } from '@/app/components/story/tokens';
+import { ACCENT, ACCENT_BG, BODY, CHAPTER, H2, HEAD, INNER, MUTED, PAGE_BG, RULE } from '@/app/components/story/tokens';
 import '@/app/components/story/story.css';
 import { siteConfig } from '@/site/site-config';
 
@@ -23,7 +23,7 @@ import { siteConfig } from '@/site/site-config';
 
 const CHAPTERS = [
   { id: 'who-we-are', label: 'Who we are' },
-  { id: 'founder', label: 'Our founder' },
+  { id: 'founder', label: 'Leadership' },
   { id: 'global-reach', label: 'Where we operate' },
   { id: 'how-we-work', label: 'Why Epic' },
   { id: 'next', label: 'See the work' },
@@ -196,6 +196,20 @@ export function About() {
                 </p>
               </blockquote>
             </div>
+          </div>
+
+          {/* Dec 3 2026 (Brex): Darren's bio, from his Dec 1 delivery in Drive (09 Darren Deliveries/Answers). Left out until
+              sourced or confirmed: "one of the largest third-party sellers on Amazon" (no public source yet), the
+              brand count, and whether Univera is "Epic's" (ownership wording waits for Glen, like the Sutera line). */}
+          <div id="darren-jensen" className={`mt-16 border-t pt-10 ${RULE} md:ml-[calc(15rem+3.5rem)]`}>
+            <h2 className={H2}>Darren Jensen</h2>
+            <p className={`mt-1 mb-6 text-lg ${MUTED}`}>Chief Operating Officer, Epic Global Inc.</p>
+            <p className={`leading-relaxed mb-5 ${BODY}`}>
+              {"Darren Jensen has spent more than 30 years as an executive in direct selling, serving as CEO, president, COO and chief sales officer."}
+            </p>
+            <p className={`leading-relaxed ${BODY}`}>
+              {"As COO of Epic Global Inc., he oversees supply chain, warehousing, brand protection and international operations across North America, Europe and Asia Pacific. He also leads Univera Brands."}
+            </p>
           </div>
         </div>
       </section>
