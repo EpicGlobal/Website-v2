@@ -8,7 +8,7 @@
  *   [data-story="fade-up"] reveals.
  * - GSAP ScrollTrigger (here), driven by data attributes so pages need no animation code:
  *     section[data-chapter][id]        rail link for that chapter gets aria-current while you're in it
- *     [data-story-pin]                 chapter pins briefly (+=25%; Dec 3: shortened, Jorgen) while its [data-story="step"] items step in,
+ *     [data-story-pin]                 no pin (Dec 3, Brex): as the chapter scrolls in, its [data-story="step"] items step in,
  *                                      [data-story="steps-meter"] fills and any [data-story="strike"] draws through
  *     [data-story="lit-step"]          the paragraph you're reading is lit, the others rest dimmed (story.css)
  *     [data-story="words"]             its [data-story="word"] spans fill in word by word
@@ -90,12 +90,12 @@ export function useScrollStory(rootRef: RefObject<HTMLElement | null>, extra?: S
 function buildShared(gsap: Gsap, ScrollTrigger: ScrollTriggerType, root: HTMLElement) {
   const all = <T extends HTMLElement = HTMLElement>(sel: string, scope: ParentNode = root) => Array.from(scope.querySelectorAll<T>(sel));
 
-  // Short pinned step lists. Created in page order before the rail triggers so pin spacing is measured first.
+  // Step lists that play as the chapter scrolls into view (no pin: the page never stops; Dec 3 2026, Brex).
   all('[data-story-pin]').forEach((chapter) => {
     const steps = all('[data-story="step"]', chapter);
     const tl = gsap.timeline({
       defaults: { ease: 'power1.out' },
-      scrollTrigger: { trigger: chapter, start: 'center center', end: '+=25%', pin: true, scrub: 0.4 },
+      scrollTrigger: { trigger: chapter, start: 'top 80%', end: 'center 50%', scrub: 0.4 },
     });
     const strike = all('[data-story="strike"]', chapter);
     if (strike.length) tl.from(strike, { scaleX: 0, transformOrigin: 'left center', duration: 1, ease: 'none' }).addLabel('steps', '+=0.2');
@@ -105,7 +105,7 @@ function buildShared(gsap: Gsap, ScrollTrigger: ScrollTriggerType, root: HTMLEle
       const meter = all('[data-story="steps-meter"]', chapter);
       if (meter.length) tl.from(meter, { scaleY: 0, transformOrigin: 'top center', ease: 'none', duration: steps.length }, 'steps');
     }
-    tl.to({}, { duration: 0.1 }); // a brief hold on the finished state before the pin releases
+    tl.to({}, { duration: 0.1 });
   });
 
   // Paragraph you're reading is lit.

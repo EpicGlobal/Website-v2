@@ -16,8 +16,8 @@ import { siteConfig } from '@/site/site-config';
 
 /*
  * About page as one scroll story in five chapters. Each chapter opens with a numbered marker whose rule draws in
- * as it arrives, and a chapter rail on the right (wide screens) shows where you are. On desktop the hero and the
- * "Why Epic" chapter pin while their beats play; the founder chapter keeps the portrait in place while the
+ * as it arrives, and a chapter rail on the right (wide screens) shows where you are. On desktop the "Why Epic"
+ * chapter steps in as you scroll past it (no pin, Dec 3); the founder chapter keeps the portrait in place while the
  * bio scrolls past it. Phones get the same text as a calm static page.
  */
 
