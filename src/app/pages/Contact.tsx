@@ -16,6 +16,10 @@ import { siteConfig } from '@/site/site-config';
  * email. No calendar booking: Shane's Aug 14 request to drop "Book a Call" still stands.
  */
 
+// Dec 3 2026 (Brex): the two buttons turn Epic green on hover.
+const GREEN_HOVER =
+  'transition-colors hover:!border-[var(--pop)] hover:!bg-[var(--pop)] hover:!text-[var(--on-pop)] focus-visible:!border-[var(--pop)]';
+
 export function Contact() {
   return (
     <div className={PAGE_BG}>
@@ -30,8 +34,8 @@ export function Contact() {
       <section id="contact" className="px-4 pb-24 pt-32 sm:px-6 lg:px-8">
         <div className={INNER}>
           <ChapterMarker n={1} label="Contact" />
-          <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
-            <div className="lg:sticky lg:top-28">
+          <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+            <div>
               <h1 className={H1}>Contact Epic Global Inc.</h1>
               <p className={`${LEAD} mt-6`}>
                 Tell us about your brand and we&apos;ll reply by email. No calls to book.
@@ -42,11 +46,11 @@ export function Contact() {
               </p>
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <Link href="/our-model" className={QUIET_BUTTON}>
+                <Link href="/our-model" className={`${QUIET_BUTTON} ${GREEN_HOVER}`}>
                   How the wholesale model works
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
-                <Link href="/case-studies" className={QUIET_BUTTON}>
+                <Link href="/case-studies" className={`${QUIET_BUTTON} ${GREEN_HOVER}`}>
                   Read the case studies
                 </Link>
               </div>
