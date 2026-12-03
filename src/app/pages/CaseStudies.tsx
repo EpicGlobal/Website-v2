@@ -131,81 +131,52 @@ export function CaseStudies() {
         {
           title: 'Model Transition Analysis',
           items: [
-            { label: 'Financial Comparison Framework', text: 'Conducted comprehensive analysis comparing 1P vs 3P structures. Under 1P, Amazon purchases inventory and the brand absorbs nearly all fees. Under Epic\'s 3P model, Epic Global purchases inventory at ~40% of MSRP and assumes all Amazon costs.' },
-            { label: 'Net PPM Evaluation', text: 'Determined that the brand\'s Net PPM (Profit Per Margin) in 1P arrangement ranged from 15-30% of retail, which could be directly compared to Epic\'s 40% purchase price offer under 3P.' }
+            { label: 'Financial Comparison Framework', text: 'Conducted comprehensive analysis comparing 1P vs 3P structures. Under 1P, Amazon purchases inventory and the brand absorbs nearly all fees. Under Epic\'s 3P model, Epic Global purchases inventory upfront and assumes all Amazon costs.' },
+            { label: 'Net PPM Evaluation', text: 'Compared the brand\'s actual net revenue per unit under 1P with its projected net revenue per unit under Epic\'s 3P offer.' }
           ],
-          results: 'The fundamental difference lies in fee responsibility. Under 1P, the brand absorbs nearly all Amazon-imposed fees. Under Epic\'s 3P model, Epic Global assumes those costs. Our model typically offers ~40% of MSRP - effectively the same outcome as a 40% Net PPM from Amazon, but with operational simplicity and predictability.',
+          results: 'The fundamental difference lies in fee responsibility. Under 1P, the brand absorbs nearly all Amazon-imposed fees. Under Epic\'s 3P model, Epic Global assumes those costs, giving the brand a predictable payment per unit.',
         },
         {
-          title: '3P Model Implementation',
+          title: '3P Offer Comparison',
           items: [
-            { label: 'Product 1: Brake Kit (Escalade, Silverado, Suburban, Sierra, Yukon 2015-2020)', text: 'MSRP $877.88. Under 1P: Amazon paid $489.85 (56% of MSRP), brand paid $354.13 in fees, netting only $135.72 (15.46% Net PPM). Under Epic 3P: Epic purchases at $351.15 (40% of MSRP), brand pays $0 in fees, netting full $351.15.' },
-            { label: 'Product 2: Front and Rear Brake Kit (Honda Civic 2016-2021)', text: 'MSRP $425.10. Under 1P: Amazon paid $230.23 (54% of MSRP), brand paid $118.77 in fees, netting only $111.46 (26.22% Net PPM). Under Epic 3P: Epic purchases at $170.04 (40% of MSRP), brand pays $0 in fees, netting full $170.04.' }
+            { label: 'Product 1: Brake Kit (Escalade, Silverado, Suburban, Sierra, Yukon 2015-2020)', text: 'Under 1P, the brand paid $354.13 per unit in Amazon fees. Epic\'s 3P offer covers those fees and projects 159% higher net revenue per unit.' },
+            { label: 'Product 2: Front and Rear Brake Kit (Honda Civic 2016-2021)', text: 'Under 1P, the brand paid $118.77 per unit in Amazon fees. Epic\'s 3P offer covers those fees and projects 53% higher net revenue per unit.' }
           ],
           chartData: [
-            { 
-              product: 'Escalade Brake Kit',
-              msrp: 877.88,
-              model1P_purchase: 489.85,
-              model1P_fees: 354.13,
-              model1P_net: 135.72,
-              model3P_purchase: 351.15,
-              model3P_fees: 0,
-              model3P_net: 351.15,
-              gain_percent: 156,
-              gain_dollars: 215.43
-            },
-            {
-              product: 'Civic Brake Kit',
-              msrp: 425.10,
-              model1P_purchase: 230.23,
-              model1P_fees: 118.77,
-              model1P_net: 111.46,
-              model3P_purchase: 170.04,
-              model3P_fees: 0,
-              model3P_net: 170.04,
-              gain_percent: 53,
-              gain_dollars: 58.58
-            }
+            { product: 'Escalade Brake Kit', amazonRevenueIndex: 100, epicOfferRevenueIndex: 259 },
+            { product: 'Civic Brake Kit', amazonRevenueIndex: 100, epicOfferRevenueIndex: 153 }
           ]
         }
       ],
       results: [
-        'Product 1 (Escalade Brake Kit): Brand net revenue increased 156% from $135.72 to $351.15 per unit (+$215.43)',
-        'Product 2 (Civic Brake Kit): Brand net revenue increased 53% from $111.46 to $170.04 per unit (+$58.58)',
-        'Brand eliminates 100% of Amazon fees, chargebacks, and co-op costs',
-        '40% of MSRP purchase price provides meaningful profitability vs 15-30% net under 1P',
+        'Product 1 (Escalade Brake Kit): Epic\'s offer projects 159% higher net revenue per unit',
+        'Product 2 (Civic Brake Kit): Epic\'s offer projects 53% higher net revenue per unit',
+        'Epic\'s offer covers all Amazon fees, chargebacks, and co-op costs',
         'Operational simplicity and financial predictability with zero fee burden'
       ],
       keyMetrics: [
-        { label: 'Escalade Kit Gain', value: '+156%', subtext: '+$215.43/unit' },
-        { label: 'Civic Kit Gain', value: '+53%', subtext: '+$58.58/unit' },
-        { label: 'Fee Elimination', value: '100%', subtext: 'Zero brand fees' },
-        { label: 'Purchase Price', value: '40%', subtext: 'of MSRP' }
+        { label: 'Escalade Kit Gain', value: '+159%', subtext: 'Projected net revenue per unit' },
+        { label: 'Civic Kit Gain', value: '+53%', subtext: 'Projected net revenue per unit' },
+        { label: 'Fee Elimination', value: '100%', subtext: 'Zero brand fees' }
       ],
       comparisonTables: [
         {
           title: 'Brake Kit (2015-2020 Escalade, Silverado, Suburban, Sierra, Yukon)',
           data: [
             { metric: 'MSRP', model1P: '$877.88', model3P: '$877.88' },
-            { metric: 'Purchase Price Paid to Brand', model1P: '$489.85 (56% of MSRP)', model3P: '$351.15 (40% of MSRP)' },
             { metric: 'Fees Paid by Brand', model1P: '$354.13 (Amazon fees, chargebacks, etc.)', model3P: '$0 (Epic Global covers all fees)' },
-            { metric: 'Brand Net Revenue (Actual)', model1P: '$135.72 (15.46% Net PPM)', model3P: '$351.15' },
-            { metric: 'Brand Net Gain in 3P', model1P: 'N/A', model3P: '+156% (+$215.43 per unit)' }
+            { metric: 'Net Revenue per Unit', model1P: 'Baseline', model3P: '+159% projected' }
           ]
         },
         {
           title: 'Front and Rear Brake Kit For 2016-2021 Honda Civic',
           data: [
             { metric: 'MSRP', model1P: '$425.10', model3P: '$425.10' },
-            { metric: 'Purchase Price Paid to Brand', model1P: '$230.23 (54% of MSRP)', model3P: '$170.04 (40% of MSRP)' },
             { metric: 'Fees Paid by Brand', model1P: '$118.77 (Amazon fees, chargebacks, etc.)', model3P: '$0 (Epic Global covers all fees)' },
-            { metric: 'Brand Net Revenue (Actual)', model1P: '$111.46 (26.22% Net PPM)', model3P: '$170.04' },
-            { metric: 'Brand Net Gain in 3P', model1P: 'N/A', model3P: '+53% (+$58.58/unit)' }
+            { metric: 'Net Revenue per Unit', model1P: 'Baseline', model3P: '+53% projected' }
           ]
         }
-      ],
-      googleDriveUrl: 'https://drive.google.com/file/d/1-XB77sxeO_5BYNGKf9CwjxXhhYPWjRzH/view?usp=sharing'
+      ]
     }
   ];
 
@@ -292,7 +263,10 @@ export function CaseStudies() {
 
               {/* Key Metrics */}
               {study.keyMetrics && (
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+                <div className={
+                  'grid gap-4 mb-8 ' +
+                  (study.keyMetrics.length === 3 ? 'grid-cols-1 sm:grid-cols-3' : 'grid-cols-2 lg:grid-cols-4')
+                }>
                   {study.keyMetrics.map((metric, idx) => (
                     <div
                       key={idx}
@@ -409,16 +383,16 @@ export function CaseStudies() {
                                   </Bar>
                                 </BarChart>
                               </ResponsiveContainer>
-                            ) : section.title === '3P Model Implementation' ? (
+                            ) : section.title === '3P Offer Comparison' ? (
                               <ResponsiveContainer width="100%" height={400}>
                                 <BarChart data={section.chartData} layout="vertical">
                                   <CartesianGrid strokeDasharray="3 3" />
-                                  <XAxis type="number" label={{ value: 'Amount ($)', position: 'bottom' }} />
+                                  <XAxis type="number" label={{ value: 'Net Revenue per Unit (Amazon 1P = 100)', position: 'bottom' }} />
                                   <YAxis type="category" dataKey="product" width={150} />
                                   <Tooltip />
                                   <Legend />
-                                  <Bar dataKey="model1P_net" fill="#ef4444" name="1P Net Revenue" />
-                                  <Bar dataKey="model3P_net" fill="#22c55e" name="3P Net Revenue" />
+                                  <Bar dataKey="amazonRevenueIndex" fill="#ef4444" name="Amazon 1P" />
+                                  <Bar dataKey="epicOfferRevenueIndex" fill="#22c55e" name="Epic 3P Offer" />
                                 </BarChart>
                               </ResponsiveContainer>
                             ) : null}
@@ -445,7 +419,7 @@ export function CaseStudies() {
                             <tr className="border-b-2 border-gray-700 dark:border-gray-700 soft-dark:border-gray-300 light:border-gray-300 orange:border-gray-300 leaf:border-gray-300 water:border-gray-300">
                               <th className="py-3 px-4 font-semibold text-gray-300 dark:text-gray-300 soft-dark:text-gray-900 light:text-gray-900 orange:text-[#101828] leaf:text-gray-900 water:text-gray-900">Metric</th>
                               <th className="py-3 px-4 font-semibold text-gray-300 dark:text-gray-300 soft-dark:text-gray-900 light:text-gray-900 orange:text-[#101828] leaf:text-gray-900 water:text-gray-900">1P Model (Amazon Retailer)</th>
-                              <th className="py-3 px-4 font-semibold text-gray-300 dark:text-gray-300 soft-dark:text-gray-900 light:text-gray-900 orange:text-[#101828] leaf:text-gray-900 water:text-gray-900">3P Model (Epic Global Seller)</th>
+                              <th className="py-3 px-4 font-semibold text-gray-300 dark:text-gray-300 soft-dark:text-gray-900 light:text-gray-900 orange:text-[#101828] leaf:text-gray-900 water:text-gray-900">Epic 3P Offer</th>
                             </tr>
                           </thead>
                           <tbody>
