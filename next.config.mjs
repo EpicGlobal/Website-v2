@@ -10,7 +10,7 @@ const nextConfig = {
   async headers() {
     // Dec 3 2026 (Brex): the Contact and assessment forms send straight to HubSpot's form API, on the preview too, so
     // the team can test real submissions. That one address is the only outside host the preview may contact.
-    const HUBSPOT_SUBMIT = 'https://api.hsforms.com';
+    const HUBSPOT_SUBMIT = 'https://api-na2.hsforms.com';
     const common = [
       { key: 'X-Content-Type-Options', value: 'nosniff' },
       { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },

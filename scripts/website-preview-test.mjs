@@ -96,7 +96,7 @@ try {
     assert.equal(page.headers.get('x-robots-tag'), 'noindex, nofollow, noarchive');
     const policy = page.headers.get('content-security-policy');
     // Dec 3 2026 (Brex): the only outside host allowed is HubSpot's form-submit API (Contact and assessment forms).
-    assert.match(policy, /connect-src 'self' https:\/\/api\.hsforms\.com;/);
+    assert.match(policy, /connect-src 'self' https:\/\/api-na2\.hsforms\.com;/);
     assert.match(policy, /frame-src 'none'/);
     const html = await page.text();
     assert.match(html, /Development preview/);

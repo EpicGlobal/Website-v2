@@ -224,7 +224,9 @@ export function LeadCaptureForm({
           .filter(([name, fieldValue]) => name && fieldValue)
           .map(([name, fieldValue]) => ({ objectTypeId: '0-1', name, value: fieldValue }));
         const response = await window.fetch(
-          `https://api.hsforms.com/submissions/v3/integration/submit/${HUBSPOT_PORTAL_ID}/${hubspotFormId}`,
+          // Dec 3 2026: the portal lives in HubSpot's na2 region. The global api.hsforms.com answered 200 but the
+          // entries never appeared in HubSpot, so submissions go to the region's own host.
+          `https://api-na2.hsforms.com/submissions/v3/integration/submit/${HUBSPOT_PORTAL_ID}/${hubspotFormId}`,
           {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
