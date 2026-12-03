@@ -204,8 +204,9 @@ export function LeadCaptureForm({
     setIsSubmitting(true);
     setError('');
     try {
-      // Honeypot: bots fill the hidden field; pretend it worked and send nothing.
-      if (!value('websiteFax')) {
+      // Always sent: browser autofill can fill the hidden honeypot field, which used to make a real person's entry show
+      // "sent" while nothing reached HubSpot. HubSpot filters spam itself.
+      {
         const fields = [
           ['firstname', value('firstName')],
           ['lastname', value('lastName')],
@@ -231,7 +232,8 @@ export function LeadCaptureForm({
         );
         if (!response.ok) throw new Error('Your request could not be sent. Please check the fields and try again.');
       }
-      setReceiptId('');
+      // Shown under the thank-you so a tester can see HubSpot accepted it, and when.
+      setReceiptId(`received by HubSpot at ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`);
       setIsSubmitted(true);
       if (!analyticsFiredRef.current) {
         analyticsFiredRef.current = true;
