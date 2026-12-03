@@ -99,32 +99,26 @@ function FlowArrow() {
 }
 
 /**
- * One beat for this page (desktop only, via useScrollStory): "How it works" pins while your scroll lights the flow up
- * in order (signals, then Epic's three systems, then actions), then releases. Everything is fully visible in the
- * HTML and on phones; GSAP only starts from a dimmed state after it loads.
+ * One beat for this page (desktop only, via useScrollStory): when "How it works" scrolls into view, the flow lights
+ * up once in order (signals, then Epic's three systems, then actions) in about 1.5 seconds. Dec 3 2026 (Jorgen): no
+ * pin any more; holding the page here read as the end of the site. Everything is fully visible in the HTML and on
+ * phones; GSAP only starts from a dimmed state after it loads.
  */
 const intelBeats: StoryExtra = (gsap, _ScrollTrigger, root) => {
   const flow = root.querySelector<HTMLElement>('[data-story="flow"]');
   if (!flow) return;
   const q = (sel: string) => Array.from(flow.querySelectorAll<HTMLElement>(sel));
   const [toCore, toActions] = q('[data-flow="arrow"]');
-  // Hold the whole chapter (heading + flow) when it fits under the header; on short laptops hold just the flow.
-  const HEADER = 96;
-  const chapter = flow.closest<HTMLElement>('[data-chapter] > div');
-  const pin = chapter && chapter.offsetHeight + HEADER + 16 <= window.innerHeight
-    ? { trigger: chapter, start: `top ${HEADER}px`, end: '+=90%', pin: true, scrub: 0.6 }
-    : { trigger: flow, start: 'center 55%', end: '+=90%', pin: true, scrub: 0.6 };
   gsap
     .timeline({
       defaults: { ease: 'power1.out' },
-      scrollTrigger: pin,
+      scrollTrigger: { trigger: flow, start: 'top 75%', once: true },
     })
-    .from(q('[data-flow="in"]'), { opacity: 0.7, x: -24, duration: 1, stagger: 0.25 })
-    .from(toCore, { opacity: 0, x: -10, duration: 0.5 })
-    .from(q('[data-flow="core"]'), { opacity: 0.7, scale: 0.95, duration: 1.4 })
-    .from(toActions, { opacity: 0, x: -10, duration: 0.5 })
-    .from(q('[data-flow="out"]'), { opacity: 0.7, x: -24, duration: 1, stagger: 0.25 })
-    .to({}, { duration: 0.6 }); // short hold on the finished flow before the pin releases
+    .from(q('[data-flow="in"]'), { opacity: 0.7, x: -24, duration: 0.35, stagger: 0.08 })
+    .from(toCore, { opacity: 0, x: -10, duration: 0.2 })
+    .from(q('[data-flow="core"]'), { opacity: 0.7, scale: 0.95, duration: 0.4 })
+    .from(toActions, { opacity: 0, x: -10, duration: 0.2 })
+    .from(q('[data-flow="out"]'), { opacity: 0.7, x: -24, duration: 0.35, stagger: 0.08 });
 };
 
 export function Intelligence() {
