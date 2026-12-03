@@ -11,6 +11,8 @@ import { ZoomIn, ZoomOut, Maximize2 } from 'lucide-react';
 
 export function GlobalReachMap() {
   const [hoveredCountry, setHoveredCountry] = useState<string | null>(null);
+  // Which corner the country card opens in: away from the cursor (see handleHover).
+  const [tooltipSide, setTooltipSide] = useState<'left' | 'right'>('left');
   const [worldMapData, setWorldMapData] = useState<any>(null);
   const [allCountries, setAllCountries] = useState<any[]>([]);
   const [zoom, setZoom] = useState(1);
@@ -317,12 +319,19 @@ export function GlobalReachMap() {
     setIsDragging(false);
   };
 
-  // Dec 3 2026 (Jorgen): one hover handler for the whole map. It reads the country under the cursor every time the
-  // cursor enters a new shape, so moving straight from Canada or Mexico into the US always shows the US (separate
-  // enter/leave handlers per country could clear the new country after it was set).
+  // Dec 3 2026: one hover handler for the whole map; it reads the country under the cursor every time the cursor
+  // enters a new shape. North America used to flicker: the country card opened in the top-left corner, right over
+  // Alaska, Canada and the western US, so it landed under the cursor, the map lost the hover, the card closed, the
+  // map got the hover back, and so on. Now the card ignores the mouse (pointer-events-none) and opens in the corner
+  // away from the cursor: bottom-right when the cursor is on the left half of the map, top-left otherwise.
   const handleHover = (event: React.MouseEvent<SVGSVGElement>) => {
     const code = (event.target as Element).closest('[data-country]')?.getAttribute('data-country') ?? null;
     setHoveredCountry((prev) => (prev === code ? prev : code));
+    const box = containerRef.current?.getBoundingClientRect();
+    if (code && box) {
+      const side = event.clientX - box.left < box.width / 2 ? 'right' : 'left';
+      setTooltipSide((prev) => (prev === side ? prev : side));
+    }
   };
 
   // Constrain pan to keep map visible
@@ -636,7 +645,7 @@ export function GlobalReachMap() {
           <motion.div
             initial={{ y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="absolute top-4 left-4 z-50 bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-slate-900/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-cyan-500/30 water:border-emerald-600/30 rounded-lg p-4 shadow-xl shadow-cyan-500/20 soft-dark:shadow-lime-500/20 water:shadow-emerald-500/20 leaf:bg-white/95 leaf:border-sky-600/30"
+            className={`pointer-events-none absolute ${tooltipSide === 'right' ? 'bottom-4 right-4' : 'top-4 left-4'} z-50 bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-slate-900/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-cyan-500/30 water:border-emerald-600/30 rounded-lg p-4 shadow-xl shadow-cyan-500/20 soft-dark:shadow-lime-500/20 water:shadow-emerald-500/20 leaf:bg-white/95 leaf:border-sky-600/30`}
           >
             {countryData
               .filter((c) => c.code === hoveredCountry)
