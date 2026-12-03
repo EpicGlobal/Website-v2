@@ -168,7 +168,6 @@ export function WhatWeAre() {
                         <span aria-hidden="true" className={`absolute -left-7 top-0 bottom-0 w-0.5 bg-current shadow-[0_0_14px_currentColor] ${ACCENT}`} />
                       ) : null}
                       <span className={`flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] mb-1 ${epic ? ACCENT : MUTED}`}>
-                        {epic ? <Image src={epicMark} alt="" className="w-4 h-4 object-contain" /> : null}
                         {line.who}
                       </span>
                       <p className={`text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-[1.05] ${HEAD} ${epic ? '' : 'opacity-75'}`}>
