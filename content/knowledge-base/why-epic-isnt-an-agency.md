@@ -176,7 +176,7 @@ Choosing a marketplace partner isn't just hiring help. It's choosing an incentiv
 ### Epic is:
 
 :::checks
-- an Amazon-first [wholesale trade partner](/knowledge-base/what-is-epic-global-inc) that buys your inventory and also sells on Walmart and international marketplaces
+- a top-tier Amazon [wholesale trade partner](/knowledge-base/what-is-epic-global-inc) that buys your inventory and also sells on Walmart and international marketplaces
 - we buy the inventory, run the channel, pay for the ads and fees, and earn when your products sell
 :::
 ::::
