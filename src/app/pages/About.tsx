@@ -81,7 +81,7 @@ export function About() {
   // Who Epic is, as four even cards from the first paint (Nov 18: founding year added so 2015 isn't read as it; Glen
   // moves to his own chapter and the rating stays on the homepage, so the About page is about identity).
   const facts: { label: string; value: string; icon: LucideIcon; lit?: boolean }[] = [
-    { label: 'Selling on Amazon since', value: '2015', icon: Flag },
+    { label: 'Building partnerships on Amazon since', value: '2015', icon: Flag },
     { label: 'Marketplaces we sell on', value: String(MARKETPLACE_COUNT), icon: Store },
     { label: 'Headquarters', value: 'Lindon, Utah', icon: MapPin },
     { label: 'Countries in our marketplace reach', value: '42', icon: Globe2 },
@@ -115,7 +115,7 @@ export function About() {
             A founder-led wholesale trade partner for global marketplaces
           </p>
           <p className={`text-lg sm:text-xl leading-relaxed max-w-3xl mb-12 ${BODY}`}>
-            Epic Global Inc. is a wholesale trade partner based in Lindon, Utah, selling on Amazon since 2015. It purchases inventory outright from established brands and sells it on Amazon, Walmart and international marketplaces. Brand owners keep their businesses.
+            Epic Global Inc. is a wholesale trade partner based in Lindon, Utah, building partnerships on Amazon since 2015. It purchases inventory outright from established brands and sells it on Amazon, Walmart and international marketplaces. Brand owners keep their businesses.
           </p>
           <dl className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {facts.map(({ label, value, icon: Icon, lit }) => (

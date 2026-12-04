@@ -254,7 +254,7 @@ export const HOME_FAQ: { q: string; a: string; learnMore?: string }[] = [
   },
   {
     q: 'Which marketplaces do you run?',
-    a: 'Amazon is our main marketplace: we have sold on Amazon since 2015. We also run Walmart, eBay and select international marketplaces in 42 countries.',
+    a: 'Amazon is our main marketplace: we have been building partnerships on Amazon since 2015. We also run Walmart, eBay and select international marketplaces in 42 countries.',
   },
   {
     q: 'Do you sell 1P or 3P on Amazon?',
