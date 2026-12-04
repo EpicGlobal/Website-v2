@@ -7,11 +7,9 @@ import { ChapterMarker, PopLink } from '@/app/components/story/StoryKit';
 import { BODY, CHAPTER, H1, H2, HEAD, INNER, LEAD, MUTED, PAGE_BG, QUIET_BUTTON, RULE } from '@/app/components/story/tokens';
 import '@/app/components/story/story.css';
 import { CARD } from '@/app/components/proof/proofTokens';
-import { HUBSPOT_FORM_ID } from '@/app/components/HubSpotFormEmbed';
 
-/** Dec 3 2026 (Brex): the assessment form is HubSpot's, also on the preview so the team can test the flow. Today it is
- * the existing strategy-call form; swap in the new form's ID here once it is created in HubSpot. */
-export const ASSESSMENT_HUBSPOT_FORM_ID = HUBSPOT_FORM_ID; // also used by the Contact page
+/** Dedicated inquiry form: creates contacts and shows a thank-you message without calendar routing. */
+export const ASSESSMENT_HUBSPOT_FORM_ID = '7b7fc461-520c-4ce7-bbc6-ca701117fd65'; // also used by Contact
 
 /*
  * Marketplace Assessment campaign (Tier 2 proof page, no site navbar). Three numbered chapters in the story-kit
