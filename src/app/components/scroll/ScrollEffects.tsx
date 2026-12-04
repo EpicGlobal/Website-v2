@@ -131,6 +131,7 @@ export function WordReveal({ lines, className }: { lines: string[]; className?: 
     <h2 ref={ref} className={className}>
       {words.map((line, li) => (
         <span key={li} className="block">
+          {li > 0 ? ' ' : null}
           {line.map((w, wi) => {
             const i = n++;
             const text = wi < line.length - 1 ? `${w} ` : w;

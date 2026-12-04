@@ -155,26 +155,26 @@ function StatCard({ s, className = '' }: { s: Stat; className?: string }) {
       <span aria-hidden="true" className={`shrink-0 w-14 h-14 rounded-xl flex items-center justify-center bg-white/10 orange:bg-[#101828]/[0.06] light:bg-gray-100 soft-dark:bg-gray-100 leaf:bg-white water:bg-white ${HEAD}`}>
         <Icon className="w-7 h-7" strokeWidth={1.75} />
       </span>
-      <div className="flex min-w-0 flex-col">
-        {/* dt first in the HTML (valid list), shown under the number */}
+      {/* Each card is its own small list (dt first in the HTML, shown under the number): valid markup for screen readers. */}
+      <dl className="flex min-w-0 flex-col">
         <dt className="order-2 mt-2">
           <span className={`block text-lg sm:text-xl font-bold leading-tight ${HEAD}`}>{s.word}</span>{' '}
           <span className={`block mt-1 text-sm sm:text-base leading-snug ${BODY}`}>{s.line}</span>
         </dt>
         <dd className={`order-1 text-4xl sm:text-5xl font-bold tracking-tight leading-none tabular-nums ${ACCENT}`}>{s.value}</dd>
-      </div>
+      </dl>
     </div>
   );
 }
 
 function RingItem() {
   return (
-    <>
+    <dl>
       <dt className="sr-only">Amazon seller rating across all Epic stores</dt>
       <dd>
         <RatingRing />
       </dd>
-    </>
+    </dl>
   );
 }
 
@@ -183,7 +183,7 @@ function Corners() {
   const [a, b, c, d] = STATS;
   return (
     <div className="relative">
-      <dl className="relative grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,21rem)_minmax(0,1fr)] lg:grid-rows-2 lg:gap-x-20 lg:gap-y-10 lg:items-stretch">
+      <div className="relative grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,21rem)_minmax(0,1fr)] lg:grid-rows-2 lg:gap-x-20 lg:gap-y-10 lg:items-stretch">
         <div className="isolate mb-6 sm:col-span-2 lg:mb-0 lg:col-span-1 lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:self-center">
           <RingItem />
         </div>
@@ -191,7 +191,7 @@ function Corners() {
         <StatCard s={b} className="lg:col-start-3 lg:row-start-1" />
         <StatCard s={c} className="lg:col-start-1 lg:row-start-2" />
         <StatCard s={d} className="lg:col-start-3 lg:row-start-2" />
-      </dl>
+      </div>
     </div>
   );
 }
