@@ -2,16 +2,10 @@
 
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from '@/app/components/ui/accordion';
+import { FaqAccordion } from '@/app/components/FaqAccordion';
 import { StructuredData, getFAQPageSchema } from '@/app/components/StructuredData';
 import { CtaButton } from '@/app/components/CtaButton';
-import { BODY, H1, H2, HEAD, INNER, LEAD, PAGE_BG, POP_BUTTON, QUIET_BUTTON, RULE } from '@/app/components/story/tokens';
-import { MEASURE } from '@/app/components/reading/reading';
+import { BODY, H1, H2, INNER, LEAD, PAGE_BG, POP_BUTTON, QUIET_BUTTON } from '@/app/components/story/tokens';
 import { siteConfig } from '@/site/site-config';
 import { FAQS, faqSlug, type FaqLink } from '@/app/data/faqs';
 
@@ -52,27 +46,7 @@ export function FAQ({ links = {} }: { links?: Record<string, FaqLink> }) {
       <section className={`pb-16 ${SECTION}`}>
         <div className={INNER}>
           <h2 className="sr-only">Wholesale trade partner FAQ</h2>
-          <Accordion type="multiple" value={open} onValueChange={setOpen} className={`border-t ${RULE}`}>
-            {faqs.map((faq, index) => (
-              <AccordionItem key={index} id={faqSlug(faq.question)} value={faqSlug(faq.question)} className={`scroll-mt-28 border-b last:border-b ${RULE}`}>
-                <AccordionTrigger
-                  className={`py-6 text-lg sm:text-xl font-semibold leading-snug hover:no-underline underline-offset-4 decoration-1 focus-visible:ring-0 focus-visible:underline [&:hover>span]:underline ${HEAD} [&>svg]:size-5 [&>svg]:translate-y-1 [&>svg]:text-[var(--pop)] orange:[&>svg]:text-orange-800`}
-                >
-                  <span>{faq.question}</span>
-                </AccordionTrigger>
-                <AccordionContent forceMount className={`${MEASURE} text-base sm:text-[1.0625rem] leading-relaxed pb-6 ${BODY}`}>
-                  {faq.answer}
-                  {faq.learnMore && links[faq.learnMore] && (
-                    <span className="block mt-3">
-                      <Link href={links[faq.learnMore].href} className="font-medium underline underline-offset-4">
-                        Learn more: {links[faq.learnMore].title}
-                      </Link>
-                    </span>
-                  )}
-                </AccordionContent>
-              </AccordionItem>
-            ))}
-          </Accordion>
+          <FaqAccordion faqs={faqs} links={links} open={open} onOpenChange={setOpen} />
         </div>
       </section>
 

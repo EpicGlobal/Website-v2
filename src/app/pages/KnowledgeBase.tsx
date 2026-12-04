@@ -3,13 +3,15 @@
 import { usePathname, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
-import { Search, Book, Lightbulb, CheckSquare, BookOpen, FileText, Sparkles } from 'lucide-react';
+import { Search, Book, Lightbulb, CheckSquare, BookOpen, HelpCircle, Sparkles } from 'lucide-react';
 import { StructuredData, websiteReference } from '@/app/components/StructuredData';
 import { CtaButton } from '@/app/components/CtaButton';
-import { ACCENT, BODY, CHAPTER, H1, H2, HEAD, INNER, LEAD, MUTED, PAGE_BG, POP_BUTTON, QUIET_BUTTON, RULE } from '@/app/components/story/tokens';
+import { ACCENT, BODY, CHAPTER, H1, H2, HEAD, INNER, LEAD, MUTED, PAGE_BG, QUIET_BUTTON, RULE } from '@/app/components/story/tokens';
 import { ArticleCard } from '@/app/components/reading/ArticleCard';
 import { CARD_LINK, FIELD } from '@/app/components/reading/reading';
 import { ThemedSelect } from '@/app/components/reading/ThemedSelect';
+import { FaqAccordion } from '@/app/components/FaqAccordion';
+import { FAQS, type FaqLink } from '@/app/data/faqs';
 
 // This will be replaced with actual articles from a data file
 import type { KnowledgeArticle } from '@/app/data/knowledgeArticles';
@@ -43,15 +45,19 @@ export type KnowledgeBaseFilters = {
   category: string;
   pillar: string;
   marketplace: string;
+  /** 'faq' shows every FAQ in the list area instead of the articles (the FAQs card, or ?view=faq). */
+  view?: 'articles' | 'faq';
 };
 
 type KnowledgeBaseProps = {
   initialFilters: KnowledgeBaseFilters;
   /** All articles as the public sees them today (from articlesAsOf on the server). */
   articles: KnowledgeArticle[];
+  /** FAQ Learn more links worked out on the server (faqLearnMore), keyed by slug. */
+  faqLinks?: Record<string, FaqLink>;
 };
 
-export function KnowledgeBase({ initialFilters, articles: knowledgeArticles }: KnowledgeBaseProps) {
+export function KnowledgeBase({ initialFilters, articles: knowledgeArticles, faqLinks = {} }: KnowledgeBaseProps) {
   const router = useRouter();
   const pathname = usePathname();
   const [searchQuery, setSearchQuery] = useState('');
@@ -64,14 +70,18 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles }: K
   const [selectedMarketplace, setSelectedMarketplace] = useState(() =>
     normalizeFilter(initialFilters.marketplace, marketplaces)
   );
+  const [view, setView] = useState<'articles' | 'faq'>(initialFilters.view ?? 'articles');
+  const [openFaqs, setOpenFaqs] = useState<string[]>([]);
 
   useEffect(() => {
     setSelectedCategory(normalizeFilter(initialFilters.category, categories));
     setSelectedPillar(normalizeFilter(initialFilters.pillar, pillars));
     setSelectedMarketplace(normalizeFilter(initialFilters.marketplace, marketplaces));
-  }, [initialFilters.category, initialFilters.marketplace, initialFilters.pillar]);
+    setView(initialFilters.view ?? 'articles');
+  }, [initialFilters.category, initialFilters.marketplace, initialFilters.pillar, initialFilters.view]);
 
-  const updateFilterUrl = (nextFilters: KnowledgeBaseFilters) => {
+  const updateFilterUrl = (nextFilters: Omit<KnowledgeBaseFilters, 'view'>) => {
+    setView('articles');
     const params = new URLSearchParams();
 
     if (nextFilters.category !== 'All') {
@@ -116,6 +126,20 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles }: K
     return matchesSearch && matchesCategory && matchesPillar && matchesMarketplace;
   });
 
+  // Dec 4 2026 (Brex): the FAQs card shows every FAQ here, in the list area, instead of sending readers to /faq.
+  // The search box filters the questions too.
+  const q = searchQuery.toLowerCase();
+  const filteredFaqs = FAQS.filter((f) => q === '' || f.question.toLowerCase().includes(q) || f.answer.toLowerCase().includes(q));
+  const showFaqs = () => {
+    setView('faq');
+    router.replace(`${pathname}?view=faq`, { scroll: false });
+    requestAnimationFrame(() => document.getElementById('kb-list')?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+  };
+  const showArticles = () => {
+    setView('articles');
+    router.replace(pathname, { scroll: false });
+  };
+
   // Popular articles
   const popularArticles = publishedArticles.filter((a) => a.featured).slice(0, 6);
 
@@ -150,12 +174,6 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles }: K
       title: 'Glossary',
       description: 'Definitions and marketplace terminology.',
       link: '/knowledge-base?category=Glossary',
-    },
-    {
-      icon: FileText,
-      title: 'Browse All Articles',
-      description: 'Explore the complete knowledge library.',
-      link: '/knowledge-base?category=All',
     },
   ];
 
@@ -270,12 +288,25 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles }: K
                 </Link>
               );
             })}
+            <button
+              type="button"
+              onClick={showFaqs}
+              aria-pressed={view === 'faq'}
+              aria-controls="kb-list"
+              className={`${CARD_LINK} flex gap-4 items-start text-left w-full`}
+            >
+              <HelpCircle className={`w-5 h-5 mt-1 shrink-0 ${ACCENT}`} aria-hidden="true" />
+              <div>
+                <h3 className={`text-lg font-semibold mb-1 ${HEAD} group-hover:underline underline-offset-4 decoration-1`}>FAQs</h3>
+                <p className={`text-sm leading-relaxed ${MUTED}`}>Every common question about how we work, answered here.</p>
+              </div>
+            </button>
           </div>
         </div>
       </section>
 
       {/* Popular Articles (only when nothing is filtered) */}
-      {!filtersActive && publishedArticles.length > 12 && (
+      {view === 'articles' && !filtersActive && publishedArticles.length > 12 && (
         <section className={`py-10 ${SECTION}`}>
           <div className={INNER}>
             <h2 className={`${H2} mb-8`}>Popular Articles</h2>
@@ -288,9 +319,28 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles }: K
         </section>
       )}
 
-      {/* All Articles / Search Results */}
-      <section className={`py-10 ${SECTION}`}>
+      {/* All Articles / Search Results, or every FAQ when the FAQs card is chosen */}
+      <section id="kb-list" className={`py-10 scroll-mt-24 ${SECTION}`}>
         <div className={INNER}>
+          {view === 'faq' ? (
+            <>
+              <div className="flex flex-wrap items-baseline justify-between gap-4 mb-8">
+                <h2 className={H2}>Frequently Asked Questions</h2>
+                <div className="flex items-baseline gap-4">
+                  <p className={`text-sm shrink-0 ${MUTED}`}>{filteredFaqs.length} questions</p>
+                  <button type="button" onClick={showArticles} className={`text-sm font-medium underline underline-offset-4 ${HEAD}`}>
+                    Back to all articles
+                  </button>
+                </div>
+              </div>
+              {filteredFaqs.length === 0 ? (
+                <p className={`py-12 ${BODY}`}>No questions match your search.</p>
+              ) : (
+                <FaqAccordion faqs={filteredFaqs} links={faqLinks} open={openFaqs} onOpenChange={setOpenFaqs} />
+              )}
+            </>
+          ) : (
+          <>
           <div className="flex items-baseline justify-between gap-4 mb-8">
             <h2 className={H2}>{filtersActive ? 'Search Results' : 'All Articles'}</h2>
             <p className={`text-sm shrink-0 ${MUTED}`}>{filteredArticles.length} articles</p>
@@ -323,6 +373,8 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles }: K
               ))}
             </div>
           )}
+          </>
+          )}
         </div>
       </section>
 
@@ -334,11 +386,8 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles }: K
             Let&apos;s talk through your specific situation and map the right approach.
           </p>
           <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+            {/* Dec 4 2026 (Brex): the "View FAQ" button is gone; the FAQs card above shows them on this page. */}
             <CtaButton variant="primary" size="lg" location="Knowledge Base Page - Final CTA" />
-            {/* With booking switched off, the FAQ link is the page's one main action. */}
-            <Link href="/faq" className={`${siteConfig.bookACallEnabled ? QUIET_BUTTON : POP_BUTTON} self-start sm:self-auto`}>
-              View FAQ
-            </Link>
           </div>
         </div>
       </section>
