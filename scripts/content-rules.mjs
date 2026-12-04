@@ -23,6 +23,8 @@ export const COMPETITOR_NAMES = [
   'Razor Group', 'Branded Group', 'Boosted Commerce', 'Elevate Brands', 'Berlin Brands', 'SellerX',
   'Canopy Management', 'SalesDuo', 'Brand Propello', 'Platinum Commerce', 'Buy Box Experts', 'Avenue7Media',
   'Podean', 'D1 Brands',
+  // Dec 4 2026 (Glen's SEO review): brands named in a case study draft slipped past the checker.
+  'Purple', 'Casper',
 ];
 
 /** A percentage or range: "40%", "40-50%", "40 to 50 percent". */

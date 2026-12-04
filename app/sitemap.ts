@@ -14,6 +14,7 @@ const staticRoutes = [
   { path: '/our-model', priority: 0.9, updated: NOV19 },
   { path: '/intelligence', priority: 0.8, updated: NOV19 },
   { path: '/case-studies', priority: 0.8, updated: NOV17 },
+  // /knowledge-base gets the newest published article's date in sitemap() below.
   { path: '/knowledge-base', priority: 0.8, updated: RELEASE },
   { path: '/faq', priority: 0.7, updated: NOV19 },
   { path: '/contact', priority: 0.6, updated: '2026-12-03' }, // new Contact page with the HubSpot form
@@ -26,9 +27,13 @@ const staticRoutes = [
 export const dynamic = 'force-dynamic';
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const newestArticle = publishedArticles()
+    .map((article) => isoDate(article.lastUpdated))
+    .sort()
+    .pop();
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: `${siteConfig.url}${route.path}`,
-    lastModified: route.updated,
+    lastModified: route.path === '/knowledge-base' && newestArticle && newestArticle > route.updated ? newestArticle : route.updated,
     changeFrequency: route.path === '/' ? 'weekly' : 'monthly',
     priority: route.priority,
   }));

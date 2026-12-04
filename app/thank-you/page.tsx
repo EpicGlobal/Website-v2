@@ -3,7 +3,7 @@ import { ThankYouRedirect } from './ThankYouRedirect';
 
 export const metadata: Metadata = {
   title: 'Thank You',
-  description: 'Your Epic Global strategy call has been booked.',
+  description: 'Thanks for contacting Epic Global. We reply by email.',
   robots: {
     index: false,
     follow: false,

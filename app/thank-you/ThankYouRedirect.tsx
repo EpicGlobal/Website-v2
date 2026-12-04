@@ -32,11 +32,11 @@ export function ThankYouRedirect() {
           </div>
 
           <h1 className={UTIL_H1}>
-            Your strategy call is booked
+            Thanks, we got your message
           </h1>
 
           <p className={`mt-5 max-w-2xl ${LEAD}`}>
-            A calendar invitation is on its way with the meeting details. We will send you back to Epic Global in a few seconds.
+            We reply by email within 2 to 4 business days. We will send you back to Epic Global in a few seconds.
           </p>
 
           <div className="mt-8 h-1.5 max-w-sm overflow-hidden rounded-full bg-black/10 dark:bg-white/15">
