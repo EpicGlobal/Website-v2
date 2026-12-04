@@ -117,7 +117,7 @@ export const FAQS: Faq[] = [
   {
     question: 'How long is a typical contract?',
     answer:
-      'Contract length is set agreement by agreement. A longer term gives Epic room to invest in your listings, advertising and inventory, and to expand your brand to new marketplaces over time.',
+      'Epic enters into multi-year agreements with the brands it represents. A longer term gives Epic room to invest in your listings, advertising and inventory, and to expand your brand to new marketplaces over time.',
   },
   {
     question: 'Who handles fulfillment?',
