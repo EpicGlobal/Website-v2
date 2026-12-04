@@ -5,7 +5,8 @@ import { CheckCircle2, Loader2 } from 'lucide-react';
 import { useAnalytics } from '@/hooks/useAnalytics';
 import { HubSpotFormEmbed } from '@/app/components/HubSpotFormEmbed';
 import { CopperlineScheduler } from '@/app/components/CopperlineScheduler';
-import { leadSubmissionAttribution } from '@/site/lead-attribution';
+import { currentVisitAttribution, hubspotAttributionFields, leadSubmissionAttribution } from '@/site/lead-attribution';
+import { allowsNonEssentialTracking } from '@/site/privacy-preferences';
 import { isWebsitePreview } from '@/site/preview-mode';
 
 type LeadCaptureProvider = 'hubspot' | 'copperline' | 'shadow';
@@ -27,9 +28,23 @@ interface LeadCaptureFormProps {
 }
 
 const HUBSPOT_PORTAL_ID = '244950859';
-/** HubSpot property for the Amazon storefront field. Empty until the property exists in HubSpot; set its internal
- * name here (e.g. 'amazon_storefront') and the field starts reaching HubSpot. */
-const HUBSPOT_AMAZON_STOREFRONT_PROPERTY = '';
+/** HubSpot property for the Amazon storefront field (created by Jorgen, Dec 4 2026). */
+const HUBSPOT_AMAZON_STOREFRONT_PROPERTY = 'amazon_storefront';
+
+/** Dec 4 2026: dropdowns on the website inquiry form. Labels, order and stored values match the HubSpot properties
+ * contact_role and yearly_sales_range exactly; change them in HubSpot too if they ever change here. */
+const CONTACT_ROLES = [
+  { value: 'owner', label: 'I own or run the brand' },
+  { value: 'team', label: "I work on a brand's team" },
+  { value: 'other', label: 'Something else (agency, press, partner or job question)' },
+];
+const YEARLY_SALES_RANGES = [
+  { value: 'under_1m', label: 'Under $1M' },
+  { value: '1m_to_5m', label: '$1M to $5M' },
+  { value: '5m_to_20m', label: '$5M to $20M' },
+  { value: '20m_plus', label: '$20M+' },
+  { value: 'prefer_not_to_say', label: 'Prefer not to say' },
+];
 const HUBSPOT_CONSENT_TEXT =
   "I acknowledge Epic Global's Privacy Policy and agree that my information may be used to respond to this request.";
 
@@ -86,6 +101,7 @@ export function LeadCaptureForm({
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [error, setError] = useState('');
   const [receiptId, setReceiptId] = useState('');
+  const [contactRole, setContactRole] = useState('');
   const [submittedLead, setSubmittedLead] = useState({ name: '', email: '', company: '' });
   const [turnstileToken, setTurnstileToken] = useState('');
   const [securityStatus, setSecurityStatus] = useState<'loading' | 'challenge' | 'ready' | 'error'>('loading');
@@ -220,6 +236,11 @@ export function LeadCaptureForm({
           ['phone', value('phone')],
           ['website', normalizeWebAddress(value('website'))],
           [HUBSPOT_AMAZON_STOREFRONT_PROPERTY, normalizeWebAddress(value('amazonStorefront'))],
+          ['contact_role', value('contactRole')],
+          // "Something else" skips the sales question, so the property stays empty for those contacts.
+          ['yearly_sales_range', value('contactRole') === 'other' ? '' : value('yearlySalesRange')],
+          // Where the visitor came from. Without consent to optional tracking, only this visit is used (nothing stored).
+          ...hubspotAttributionFields(allowsNonEssentialTracking() ? leadSubmissionAttribution() : currentVisitAttribution()),
         ]
           .filter(([name, fieldValue]) => name && fieldValue)
           .map(([name, fieldValue]) => ({ objectTypeId: '0-1', name, value: fieldValue }));
@@ -253,6 +274,7 @@ export function LeadCaptureForm({
         window.fbq?.('track', 'Lead', { content_name: formId, content_category: placementId });
       }
       form.reset();
+      setContactRole('');
     } catch (submissionError) {
       setError(submissionError instanceof Error
         ? submissionError.message
@@ -396,6 +418,36 @@ export function LeadCaptureForm({
       onSubmit={handleSubmit}
       noValidate={false}
     >
+      {hubspotDirect ? (
+        <div className="grid gap-4 sm:grid-cols-2">
+          <label className="text-sm font-medium">
+            Which best describes you? <span aria-hidden="true">*</span>
+            <select
+              className={fieldClass(dark)}
+              name="contactRole"
+              required
+              value={contactRole}
+              onChange={(event) => setContactRole(event.target.value)}
+            >
+              <option className="bg-slate-900 text-white" value="" disabled>Choose one</option>
+              {CONTACT_ROLES.map((role) => (
+                <option className="bg-slate-900 text-white" key={role.value} value={role.value}>{role.label}</option>
+              ))}
+            </select>
+          </label>
+          {contactRole !== 'other' ? (
+            <label className="text-sm font-medium">
+              Approximate yearly sales <span aria-hidden="true">*</span>
+              <select className={fieldClass(dark)} name="yearlySalesRange" required defaultValue="">
+                <option className="bg-slate-900 text-white" value="" disabled>Choose a range</option>
+                {YEARLY_SALES_RANGES.map((range) => (
+                  <option className="bg-slate-900 text-white" key={range.value} value={range.value}>{range.label}</option>
+                ))}
+              </select>
+            </label>
+          ) : null}
+        </div>
+      ) : null}
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="text-sm font-medium">
           First name <span aria-hidden="true">*</span>
