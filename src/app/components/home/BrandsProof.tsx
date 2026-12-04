@@ -1,14 +1,13 @@
 /**
  * Home chapter 03, "At a glance". Nov 17 2026: rebuilt from the ChatGPT mockup Brex picked. "Epic at a Glance" heading
  * and one line under it; four wide cards (icon on the left, big lime number, a bold word and a short line) joined by
- * thin lines to the lime rating ring in the middle; "Building partnerships on Amazon since 2015." between two rules
- * at the bottom. Hovering a card lifts it slightly with a thin lime border; card sizes never change.
+ * thin lines to the lime rating ring in the middle. Dec 4 2026: the "since 2015" line became the fourth card. Hovering a card lifts it slightly with a thin lime border; card sizes never change.
  * Every number and description is real text in the server HTML.
  *
  * Earlier: design R1 (Nov 13), option A of three (Nov 16): cards in the four corners around the ring.
  */
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { Boxes, CalendarDays, Globe2, Layers, ShieldCheck, Star, type LucideIcon } from 'lucide-react';
+import { Boxes, CalendarDays, Globe2, Layers, Star, type LucideIcon } from 'lucide-react';
 import { CountUp } from '@/app/components/scroll/ScrollEffects';
 import { TrustLogosMarquee, type MarqueeBrand } from '@/app/components/TrustLogosMarquee';
 import { ACCENT, BODY, H2, HEAD, LEAD } from '@/app/components/story/tokens';
@@ -42,11 +41,13 @@ const STATS: Stat[] = [
     line: 'your brand can reach through us',
     icon: Globe2,
   },
+  // Dec 4 2026 (Glen's review, item 2): was "8–20 weeks we typically take to clear unauthorized sellers", which read
+  // as a promise next to the ratings. The timeframe stays only in the FAQs, with its caveat.
   {
-    value: '8–20',
-    word: 'Weeks',
-    line: 'we typically take to clear unauthorized sellers',
-    icon: ShieldCheck,
+    value: '2015',
+    word: 'Year',
+    line: 'we started building partnerships on Amazon',
+    icon: CalendarDays,
   },
 ];
 
@@ -195,20 +196,6 @@ function Corners() {
   );
 }
 
-/** "Building partnerships on Amazon since 2015." between two thin rules (Dec 4 2026, Brex; was "Selling on Amazon"). */
-function Founded() {
-  return (
-    <div className="mt-14 flex items-center justify-center gap-4 sm:gap-6">
-      <span aria-hidden="true" className="hidden lg:block h-px w-40 bg-gradient-to-r from-transparent to-white/25 orange:to-[#101828]/25 light:to-gray-300" />
-      <p className={`flex items-center justify-center gap-3 text-center text-base sm:text-lg ${HEAD}`}>
-        <CalendarDays className={`w-6 h-6 shrink-0 ${ACCENT}`} aria-hidden="true" />
-        Building partnerships on Amazon since 2015.
-      </p>
-      <span aria-hidden="true" className="hidden lg:block h-px w-40 bg-gradient-to-l from-transparent to-white/25 orange:to-[#101828]/25 light:to-gray-300" />
-    </div>
-  );
-}
-
 export function BrandsProof({
   brands,
   marker,
@@ -231,7 +218,6 @@ export function BrandsProof({
         </div>
       ) : null}
       <Corners />
-      <Founded />
     </div>
   );
 }
