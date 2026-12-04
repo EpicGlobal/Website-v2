@@ -26,7 +26,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "how-our-model-works",
     "title": "How Our Model Works: Buy, Sell, Advertise, Protect",
-    "seoTitle": "How Epic Global's Wholesale Marketplace Model Works",
+    "seoTitle": "Who Pays Ads and Fees in a Wholesale Model?",
     "summary": "How Epic Global buys brand inventory at negotiated wholesale prices, manages Amazon and other authorized marketplace sales, funds selling costs and supports brand protection.",
     "seoDescription": "How a wholesale trade partner works: Epic buys your inventory at a negotiated wholesale price, then pays the ads, fees and fulfillment to sell it on Amazon.",
     "category": "Model and Process",
@@ -56,7 +56,7 @@ export const generatedArticles: KnowledgeArticle[] = [
     "title": "What Brands Are a Good Fit for Epic Global?",
     "seoTitle": "Is Your Brand a Fit for Epic Global?",
     "summary": "Epic typically partners with established brands generating $1M+ in annual sales that want an Amazon wholesale trade partner. Smaller brands are considered case by case.",
-    "seoDescription": "Epic Global typically works with established brands doing $1M+ a year in sales. See who fits our Amazon wholesale trade partner model.",
+    "seoDescription": "Epic Global typically works with established brands doing $1M+ a year in sales. See the signs your brand fits our Amazon wholesale trade partner model.",
     "category": "Model and Process",
     "type": "Answer Page",
     "difficulty": "Intro",
@@ -76,6 +76,7 @@ export const generatedArticles: KnowledgeArticle[] = [
     "title": "The Incentive Trap: Why Epic Isn't an \"Agency\"",
     "seoTitle": "Wholesale Trade Partner vs Amazon Agency",
     "summary": "Compare Amazon agencies, distributors, Vendor Central and wholesale trade partners by inventory ownership, advertising costs and marketplace accountability.",
+    "seoDescription": "Amazon agency or wholesale trade partner? Compare who owns the inventory, who pays for ads and fees, and who is accountable for marketplace results.",
     "category": "Model and Process",
     "type": "Answer Page",
     "difficulty": "Operator",
@@ -157,6 +158,7 @@ export const generatedArticles: KnowledgeArticle[] = [
     "title": "What Is Amazon Catalog Hygiene and Why Does It Matter?",
     "seoTitle": "Amazon Catalog Hygiene: Why It Matters",
     "summary": "Catalog hygiene is the disciplined habit of keeping product data clean, consistent, and current across every SKU and marketplace.",
+    "seoDescription": "Catalog hygiene means keeping product data clean, consistent and current on every SKU and marketplace. Here is why it protects Amazon sales and how to keep it.",
     "category": "Marketplace Operations",
     "pillar": "Sell",
     "marketplace": [
