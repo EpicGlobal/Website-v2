@@ -246,7 +246,7 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
                 We Buy It. You Profit.&trade;
               </h1>
               <p className={`${LEAD} max-w-3xl mb-10`}>
-                Epic Global Inc. is an Amazon-first wholesale trade partner. We buy your inventory at negotiated wholesale prices, then take on the advertising, marketplace fees, fulfillment and day-to-day selling across Amazon, Walmart and international markets&mdash;all at our expense.
+                Epic Global Inc. is a top-tier Amazon wholesale trade partner. We buy your inventory at negotiated wholesale prices, then take on the advertising, marketplace fees, fulfillment and day-to-day selling across Amazon, Walmart and international markets&mdash;all at our expense.
                 <strong className={`block mt-3 text-xl sm:text-2xl font-semibold ${HEAD}`}>You keep the brand.</strong>
               </p>
               {/* Phones: the button at its natural width, centered, with "How it works" centered under it. */}
