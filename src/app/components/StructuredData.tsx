@@ -1,6 +1,10 @@
 import { siteConfig } from '@/site/site-config';
 import { AUTHOR_BIOS } from '@/app/data/authors';
 import { MARKETPLACE_PLATFORMS } from '@/app/data/markets';
+import { countryData } from '@/app/data/markets';
+
+/** The countries on the About map (src/app/data/markets.ts). */
+const AREA_SERVED = countryData.map((c) => c.country);
 
 interface StructuredDataProps {
   data: unknown;
@@ -137,7 +141,7 @@ export const serviceSchemas = serviceDefinitions.map((service) => ({
   serviceType: service.serviceType,
   description: service.description,
   provider: organizationReference,
-  areaServed: siteConfig.areaServed,
+  areaServed: AREA_SERVED,
   audience: {
     '@type': 'BusinessAudience',
     audienceType: 'Brands selling on ecommerce marketplaces',
@@ -179,7 +183,7 @@ export const organizationSchema = {
       '@type': 'ContactPoint',
       contactType: 'Sales',
       telephone: siteConfig.telephone,
-      areaServed: siteConfig.areaServed,
+      areaServed: AREA_SERVED,
       availableLanguage: ['English'],
     },
     {
@@ -195,7 +199,7 @@ export const organizationSchema = {
       availableLanguage: ['English'],
     },
   ],
-  areaServed: siteConfig.areaServed,
+  areaServed: AREA_SERVED,
   knowsAbout: [...siteConfig.knowsAbout, ...MARKETPLACE_PLATFORMS.map((name) => (name === 'Walmart' ? 'Walmart Marketplace' : name))],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',

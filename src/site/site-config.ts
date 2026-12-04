@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { countryData } from '@/app/data/markets';
 
 // The site serves every page from www (the bare domain redirects there), so canonical tags and the sitemap use www too.
 const defaultSiteUrl = 'https://www.epicglobalinc.com';
@@ -55,9 +54,8 @@ export const siteConfig = {
   contactEmail: 'info@epicglobalinc.com',
   legalEmail: 'info@epicglobalinc.com',
   privacyEmail: 'privacy@epicglobalinc.com',
-  // Dec 4 2026 (Glen's SEO review): the same countries as the About map (src/app/data/markets.ts), so the schema can't
-  // claim markets the site doesn't list.
-  areaServed: countryData.map((c) => c.country),
+  // areaServed (schema) comes from src/app/data/markets.ts in StructuredData.tsx: the same countries as the About map
+  // (Dec 4 2026, Glen's SEO review), so the schema can't claim markets the site doesn't list.
   knowsAbout: [
     'Marketplace operations',
     'Cross-border ecommerce',
