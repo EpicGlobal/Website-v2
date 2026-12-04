@@ -125,9 +125,8 @@ export const caseStudies: readonly CaseStudy[] = [
     marketplaces: ['Amazon US'],
     region: 'United States',
     pillars: ['Sell', 'Advertise', 'Protect'],
-    featured: true,
     glance: {
-      problem: 'High FBA fees, untested listings, and competitors like Purple and Casper taking its branded search.',
+      problem: 'High FBA fees, untested listings, and larger mattress and bedding brands taking its branded search.',
       did: 'Cut fulfillment fees, rebuilt and A/B tested the listings, and ran branded-search ads.',
       result: 'Lower FBA fees on 18 of 21 products, +21% conversion in successful A/B tests, and branded search won back.',
     },
@@ -148,7 +147,7 @@ export const caseStudies: readonly CaseStudy[] = [
       },
       {
         title: 'Competitors owned Sutera’s own name',
-        text: 'Purple and Casper ranked high on searches for Sutera, taking sales from shoppers already looking for the brand.',
+        text: 'Larger bedding brands ranked high on searches for Sutera, taking sales from shoppers already looking for the brand.',
       },
     ],
     workstreams: [
@@ -211,7 +210,7 @@ export const caseStudies: readonly CaseStudy[] = [
         actions: [
           {
             label: 'Branded-search ads',
-            text: 'Ran targeted campaigns on Sutera’s own search terms, where Purple and Casper had been showing up.',
+            text: 'Ran targeted campaigns on Sutera’s own search terms, where competing brands had been showing up.',
           },
           { label: 'Marketing budget', text: 'Epic funds the marketing: advertising, promotions, Subscribe & Save, coupons and deals.' },
         ],
@@ -301,8 +300,8 @@ export const caseStudies: readonly CaseStudy[] = [
       },
     ],
     results: [
-      'Escalade brake kit: under Epic’s offer, brand net revenue per unit is 159% higher than under 1P.',
-      'Civic brake kit: under Epic’s offer, brand net revenue per unit is 53% higher than under 1P.',
+      'Escalade brake kit: under Epic’s offer, brand net revenue per unit is projected to be 159% higher than under 1P.',
+      'Civic brake kit: under Epic’s offer, brand net revenue per unit is projected to be 53% higher than under 1P.',
       'The brand pays no Amazon fees, chargebacks or co-op costs on what Epic buys.',
       'A predictable price per unit instead of fees that change month to month.',
     ],
@@ -338,6 +337,7 @@ export const caseStudies: readonly CaseStudy[] = [
     marketplaces: ['Amazon US'],
     region: 'United States',
     pillars: ['Sell', 'Advertise'],
+    featured: true,
     glance: {
       problem: 'More than 4 in 5 new customers from the brand’s ads were already looking for it, and standard ad reports didn’t show it.',
       did: 'Measured the cost per new customer for every search term and product page, then scaled ads on competing products’ pages.',

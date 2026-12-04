@@ -186,26 +186,28 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
     { name: 'Mett Wellness', logo: mettWellnessLogo, tone: 'light' },
   ];
 
+  // Dec 4 2026 (Glen's review, item 14): the arm's-length skincare study leads; Sutera (owned by members of Epic's
+  // leadership, disclosed on its page) comes second.
   const featuredCases = [
+    {
+      pillar: 'Sell · Advertise',
+      title: 'Premium Skincare Brand: Winning New Customers on Competitors’ Pages',
+      marketplace: 'Amazon US',
+      region: 'North America',
+      objective: 'Measure what each ad placement really costs to win a new customer, then scale the one that worked: competing products’ pages',
+      metric: '9.4x',
+      metricLabel: 'first-year LTV/CAC on new customers won on competitors’ pages',
+      link: '/case-studies/premium-skincare-amazon-conquesting-new-customers',
+    },
     {
       pillar: 'Sell · Advertise · Protect',
       title: 'Sutera: Lower Fees, Higher Conversion, Branded Search Won Back',
       marketplace: 'Amazon US',
       region: 'North America',
-      objective: 'Cut FBA fees on 18 of 21 products, lift conversion 21% in A/B tests and win back branded search from competitors',
+      objective: 'Cut FBA fees on 18 of 21 products, lift conversion 21% on average in the winning A/B tests and win back branded search from competitors',
       metric: '+21%',
-      metricLabel: 'conversion in A/B tests',
+      metricLabel: 'average lift in the 6 winning A/B tests',
       link: '/case-studies/sutera-amazon-fees-conversion-brand-defense',
-    },
-    {
-      pillar: 'Buy · Sell',
-      title: 'Auto Parts Brand: Amazon 1P vs Epic 3P',
-      marketplace: 'Amazon US',
-      region: 'North America',
-      objective: 'Compare Amazon 1P with Epic’s 3P offer: the brand pays no Amazon fees and nets more per unit',
-      metric: '+159%',
-      metricLabel: 'projected net revenue per unit on one brake kit under Epic’s offer (not actual sales)',
-      link: '/case-studies/auto-parts-amazon-1p-vs-epic-3p',
     },
   ];
 
