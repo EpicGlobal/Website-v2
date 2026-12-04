@@ -59,7 +59,7 @@ If any of those sound familiar, they're normal problems at scale, and they're th
 
 Not every brand should use this structure.
 
-If you're a newer or smaller brand, we can still talk: building a brand up takes more investment and extensive testing, so we look at it case by case. If you want to keep all operations in-house, an operator model will feel too integrated. And if you're looking for à la carte help — a one-time listing rewrite or a short ad project — that's not what we're built for.
+If you're a newer or smaller brand, we can still talk: building a brand up takes more investment and extensive testing, so we look at it case by case. If you want to keep all operations in-house, an operator model will feel too integrated. And if you want an agency on a retainer, that's not how we work: under our standard model, Epic buys the inventory and earns its margin when it sells.
 
 Epic works best when the goal is simple: build a controlled, scalable marketplace system and run it consistently.
 

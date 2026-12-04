@@ -6,13 +6,13 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "what-is-epic-global-inc",
     "title": "What is Epic Global Inc.?",
-    "seoTitle": "What Is Epic Global Inc.? Amazon Wholesale Partner",
+    "seoTitle": "What Is Epic Global Inc.? Amazon Wholesale Trade Partner",
     "summary": "Epic Global is a top-tier Amazon wholesale trade partner that purchases brand inventory, operates authorized marketplace sales, and funds advertising, marketplace fees and fulfillment for the products it buys.",
     "seoDescription": "Learn how Epic Global buys brand inventory at negotiated wholesale prices and manages authorized sales on Amazon, Walmart and international marketplaces.",
     "category": "Start Here",
     "type": "Answer Page",
     "difficulty": "Intro",
-    "lastUpdated": "November 19, 2026",
+    "lastUpdated": "December 4, 2026",
     "published": "2026-01-22",
     "tags": [
       "overview",

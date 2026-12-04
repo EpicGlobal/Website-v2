@@ -84,7 +84,7 @@ export function About() {
     { label: 'Building partnerships on Amazon since', value: '2015', icon: Flag },
     { label: 'Marketplaces we sell on', value: String(MARKETPLACE_COUNT), icon: Store },
     { label: 'Headquarters', value: 'Lindon, Utah', icon: MapPin },
-    { label: 'Countries in our marketplace reach', value: '42', icon: Globe2 },
+    { label: 'Countries in our marketplace reach', value: '~40', icon: Globe2 },
   ];
 
   const aboutPageSchema = getWebPageSchema({

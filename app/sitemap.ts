@@ -9,14 +9,14 @@ const RELEASE = '2026-11-10';
 const NOV17 = '2026-11-17'; // wording, rating and 1P/3P updates
 const NOV19 = '2026-11-19'; // Our Model copy, negotiated price, audit fixes
 const staticRoutes = [
-  { path: '/', priority: 1, updated: NOV19 },
+  { path: '/', priority: 1, updated: '2026-12-04' },
   { path: '/about', priority: 0.9, updated: NOV19 },
-  { path: '/our-model', priority: 0.9, updated: NOV19 },
+  { path: '/our-model', priority: 0.9, updated: '2026-12-04' },
   { path: '/intelligence', priority: 0.8, updated: NOV19 },
-  { path: '/case-studies', priority: 0.8, updated: NOV17 },
+  { path: '/case-studies', priority: 0.8, updated: '2026-12-04' },
   // /knowledge-base gets the newest published article's date in sitemap() below.
   { path: '/knowledge-base', priority: 0.8, updated: RELEASE },
-  { path: '/faq', priority: 0.7, updated: NOV19 },
+  { path: '/faq', priority: 0.7, updated: '2026-12-04' },
   { path: '/contact', priority: 0.6, updated: '2026-12-03' }, // new Contact page with the HubSpot form
   { path: '/privacy', priority: 0.4, updated: RELEASE },
   { path: '/privacy-choices', priority: 0.4, updated: RELEASE },

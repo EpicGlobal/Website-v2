@@ -12,12 +12,12 @@ import { CountUp } from '@/app/components/scroll/ScrollEffects';
 import { TrustLogosMarquee, type MarqueeBrand } from '@/app/components/TrustLogosMarquee';
 import { ACCENT, BODY, H2, HEAD, LEAD } from '@/app/components/story/tokens';
 import { CARD } from './homeStyles';
-import { COUNTRY_COUNT, MARKETPLACE_COUNT } from '@/app/data/markets';
+import { MARKETPLACE_COUNT } from '@/app/data/markets';
 
 type Brand = MarqueeBrand;
 
-const RATING = 4.8;
-// Nov 17 2026 (Brex, from Jake's Seller Central sheet): every Epic Amazon seller account, Univera included.
+const RATING = 4.9;
+// Dec 4 2026 (Brex): every Epic Amazon seller account, Univera included. Same number in faqs.ts and llms.txt.
 const RATING_COUNT = '265,000+';
 
 /** word + line read together as the label: "Brands we buy from and sell for". */
@@ -36,7 +36,7 @@ const STATS: Stat[] = [
     icon: Layers,
   },
   {
-    value: <CountUp value={COUNTRY_COUNT} />,
+    value: <CountUp value={40} prefix="~" />, // Darren Q5: "about 40 countries"
     word: 'Countries',
     line: 'your brand can reach through us',
     icon: Globe2,

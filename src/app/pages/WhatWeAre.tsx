@@ -30,7 +30,7 @@ import { siteConfig } from '@/site/site-config';
 const CAP_HAIR = 'border-white/10 orange:border-[#101828]/15 light:border-gray-200';
 
 const CAPABILITIES: { icon: typeof ShoppingCart; title: string; description: string; strong?: string }[] = [
-  { icon: ShoppingCart, title: 'Marketplace Operations', description: 'Selling on Amazon first, plus Walmart, Target, Kohl’s, eBay, TikTok Shop, Temu and select international marketplaces.' },
+  { icon: ShoppingCart, title: 'Marketplace Operations', description: 'Selling on Amazon first, plus Walmart, TikTok Shop, Facebook Marketplace and the leading marketplaces in about 40 countries.' },
   { icon: Globe2, title: 'International Marketplace Expansion', description: 'Marketplace launches, regional catalog adaptation and local execution.' },
   { icon: Search, title: 'Product Listings & Brand Content', description: 'Keyword research, product titles, images, A+ content and storefronts, tested and improved over time.' },
   { icon: BarChart3, title: 'Marketplace Advertising', description: 'Campaign strategy, bidding, creative and performance optimization funded by Epic.' },

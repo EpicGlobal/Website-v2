@@ -188,7 +188,7 @@ export function FitColumns() {
   ];
   const notFit = [
     'You want to keep every operation in-house',
-    'You only need à la carte help',
+    'You want an agency on a retainer',
     'You’re a reseller, not the brand owner',
   ];
   return (
@@ -244,7 +244,7 @@ export const HOME_FAQ: { q: string; a: string; learnMore?: string }[] = [
   },
   {
     q: 'Do you charge retainers or fees?',
-    a: 'No retainers, hourly rates or project fees. We earn our margin by selling your inventory at retail, and we pay for the advertising, marketplace fees and fulfillment.',
+    a: 'Not under our standard wholesale model: no retainers or monthly fees. We earn our margin by selling your inventory at retail, and we pay for the advertising, marketplace fees and fulfillment.',
     learnMore: 'why-epic-isnt-an-agency',
   },
   {
@@ -254,7 +254,7 @@ export const HOME_FAQ: { q: string; a: string; learnMore?: string }[] = [
   },
   {
     q: 'Which marketplaces do you run?',
-    a: 'Amazon is our main marketplace: we have been building partnerships on Amazon since 2015. We also run Walmart, Target, Kohl’s, eBay, TikTok Shop, Temu and select international marketplaces in 42 countries. Macy’s, Nordstrom and Lowe’s are coming in 2027.',
+    a: 'Amazon is our main marketplace: we have been building partnerships on Amazon since 2015. We sell in about 40 countries on Amazon, Walmart, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, and Shopee and Lazada in Southeast Asia.',
   },
   {
     q: 'Do you sell 1P or 3P on Amazon?',
