@@ -4,7 +4,7 @@ import { createPageMetadata } from '@/site/site-config';
 export const metadata = createPageMetadata({
   title: 'Amazon Marketplace Analytics & Reporting',
   description:
-    "How Epic Global uses marketplace analytics, demand forecasting and reporting to run brands' Amazon and international marketplace sales, with shared dashboards and quarterly reviews.",
+    "How Epic Global uses analytics, demand forecasting and reporting to run brands' Amazon and international marketplace sales, with shared dashboards and reviews.",
   path: '/intelligence',
   keywords: [
     'marketplace ai',

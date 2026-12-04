@@ -1,6 +1,7 @@
 ---
 title: "What Is Amazon Catalog Hygiene and Why Does It Matter?"
 seoTitle: "Amazon Catalog Hygiene: Why It Matters"
+seoDescription: "Catalog hygiene means keeping product data clean, consistent and current on every SKU and marketplace. Here is why it protects Amazon sales and how to keep it."
 summary: "Catalog hygiene is the disciplined habit of keeping product data clean, consistent, and current across every SKU and marketplace."
 category: "Marketplace Operations"
 pillar: "Sell"

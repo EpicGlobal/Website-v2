@@ -190,7 +190,7 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles }: K
       {/* Hero: answer first, then the tools to find an article (search and filters together). */}
       <section className={`pt-32 pb-10 ${SECTION}`}>
         <div className={INNER}>
-          <h1 className={`${H1} mb-5`}>Knowledge Base</h1>
+          <h1 className={`${H1} mb-5`}>Amazon and Marketplace Guides for Brands</h1>
           <p className={`${LEAD} max-w-3xl mb-10`}>
             Operator-grade playbooks, checklists, and definitions for running Amazon, Walmart and international marketplaces as a system.
           </p>

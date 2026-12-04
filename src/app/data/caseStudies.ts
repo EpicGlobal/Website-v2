@@ -118,7 +118,7 @@ export const caseStudies: readonly CaseStudy[] = [
     logo: { src: suteraLogo, approved: true },
     title: 'Sutera: Lower Fees, Higher Conversion, Branded Search Won Back',
     dek: 'How Epic cut FBA fees on 18 of 21 products, lifted conversion in A/B tests and took back Sutera’s branded search on Amazon. Disclosure: Sutera is owned by members of Epic’s leadership. It is not owned by Epic Global Inc.',
-    seoTitle: 'Sutera Amazon Case Study: Lower FBA Fees, Higher Conversion',
+    seoTitle: 'Sutera Case Study: Lower Amazon FBA Fees',
     seoDescription:
       'How Epic Global cut FBA fees on 18 of 21 Sutera products, lifted conversion 21% in successful A/B tests and won back branded search on Amazon US.',
     industry: 'Home & Bath',
@@ -242,7 +242,7 @@ export const caseStudies: readonly CaseStudy[] = [
     anonymous: true,
     title: 'Auto Parts Brand: Amazon 1P vs Epic 3P',
     dek: 'What a brand nets per unit when Amazon buys as a 1P retailer, compared with Epic buying the inventory and paying the Amazon fees.',
-    seoTitle: 'Amazon 1P vs 3P Case Study: Auto Parts Brand Net Revenue',
+    seoTitle: 'Amazon 1P vs 3P: Auto Parts Case Study',
     seoDescription:
       'An auto parts brand compared its Amazon 1P results with Epic Global’s 3P offer: 159% more net revenue per unit on one brake kit and 53% more on another.',
     industry: 'Automotive Parts',
@@ -330,7 +330,7 @@ export const caseStudies: readonly CaseStudy[] = [
     anonymous: true,
     title: 'Premium Skincare Brand: Winning New Customers on Competitors’ Pages',
     dek: 'How Epic measured what each ad placement really costs to win a new customer, then scaled the one that worked: competing products’ pages on Amazon.',
-    seoTitle: 'Amazon Conquesting Case Study: Premium Skincare Brand',
+    seoTitle: 'Amazon Conquesting: Skincare Case Study',
     seoDescription:
       'How Epic Global used Amazon Marketing Cloud to find where new customers come from, then won 2,701 on competitors’ pages at 9.4x first-year LTV/CAC.',
     industry: 'Beauty & Skincare',
