@@ -2,7 +2,7 @@
 
 import { useRef } from 'react';
 import Link from 'next/link';
-import { ShoppingCart, Store, Megaphone, Shield, ArrowRight } from 'lucide-react';
+import { ShoppingCart, Store, Megaphone, ShieldCheck, ArrowRight } from 'lucide-react';
 import { Globe } from '@/app/components/Globe';
 import { type MarqueeBrand } from '@/app/components/TrustLogosMarquee';
 import { BrandsProof } from '@/app/components/home/BrandsProof';
@@ -21,7 +21,7 @@ import '@/app/components/story/story.css';
 
 /** Homepage width: every chapter matches How it works (max-w-7xl), Brex Nov 16. */
 const HOME_INNER = 'max-w-7xl mx-auto';
-import { CARD, CARD_LINK, ICON_TILE } from '@/app/components/home/homeStyles';
+import { CARD, CARD_LINK, ICON_TILE_LG } from '@/app/components/home/homeStyles';
 import { useAnalytics } from '@/hooks/useAnalytics';
 import { siteConfig } from '@/site/site-config';
 import activationLogo from '@/assets/11ff501713732b442477ea6dc6d2ee5695107009.png';
@@ -210,10 +210,10 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
   ];
 
   const model = [
-    { icon: ShoppingCart, num: '01', title: 'Buy', desc: 'We purchase your inventory outright at negotiated wholesale prices. You receive payment on agreed terms; Epic owns the inventory.', tagline: 'Sold to us. We own the stock.' },
-    { icon: Store, num: '02', title: 'Sell', desc: 'We manage listings, pricing, inventory and fulfillment across authorized marketplaces, starting with Amazon.', tagline: 'One system. Every marketplace we sell on.' },
-    { icon: Megaphone, num: '03', title: 'Advertise', desc: 'We fund and manage marketplace advertising, optimizing campaigns for profitable sales, not simply higher spend.', tagline: 'We fund. We optimize.' },
-    { icon: Shield, num: '04', title: 'Protect', desc: 'We sell at or above your MAP, monitor unauthorized sellers, document suspected violations and pursue appropriate enforcement.', tagline: 'Your brand. Our defense.' },
+    { icon: ShoppingCart, num: '01', title: 'We buy', desc: 'We purchase your inventory outright at negotiated wholesale prices. You receive payment on agreed terms; Epic owns the inventory.', tagline: 'Sold to us. We own the stock.' },
+    { icon: Store, num: '02', title: 'We sell', desc: 'We manage listings, pricing, inventory and fulfillment across authorized marketplaces, starting with Amazon.', tagline: 'One system. Every marketplace we sell on.' },
+    { icon: Megaphone, num: '03', title: 'We advertise', desc: 'We fund and manage marketplace advertising, optimizing campaigns for profitable sales, not simply higher spend.', tagline: 'We fund. We optimize.' },
+    { icon: ShieldCheck, num: '04', title: 'We protect', desc: 'Where applicable, we price at or above your MAP, monitor unauthorized sellers, document suspected violations and pursue appropriate enforcement.', tagline: 'Your brand. Our defense.' },
   ];
 
   return (
@@ -301,17 +301,27 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
             }
             cards={model.map((card) => {
               const Icon = card.icon;
+              // Dec 4 2026 (Brex): each card opens the matching steps on Our Model; the number turns full white on
+              // hover or keyboard focus; icon tiles match the At a Glance cards (bigger tile, thinner stroke).
               return (
-                <div key={card.title} className={`${CARD} relative h-full p-6`}>
-                  <div aria-hidden="true" className={`absolute top-5 right-6 text-4xl font-bold tabular-nums opacity-20 ${HEAD}`}>
+                <Link
+                  key={card.title}
+                  href="/our-model#how-it-works"
+                  onClick={() => trackClick(`Model card: ${card.title}`, 'Card', { location: 'Model Section' })}
+                  className={`${CARD} group relative flex h-full flex-col p-6 outline-none`}
+                >
+                  <div aria-hidden="true" className={`absolute top-5 right-6 text-4xl font-bold tabular-nums opacity-20 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 ${HEAD}`}>
                     {card.num}
                   </div>
-                  <div className={`${ICON_TILE} mb-6`}>
-                    <Icon className="w-5 h-5" aria-hidden="true" />
+                  <div className={`${ICON_TILE_LG} mb-6`}>
+                    <Icon className="w-7 h-7" strokeWidth={1.75} aria-hidden="true" />
                   </div>
                   <h3 className={`${H3} mb-3`}>{card.title}</h3>
                   <p className={`leading-relaxed ${BODY}`}>{card.desc}</p>
-                </div>
+                  <span className={`mt-auto pt-5 inline-flex items-center gap-1.5 text-sm font-semibold ${HEAD}`}>
+                    Learn more <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                  </span>
+                </Link>
               );
             })}
             footer={
