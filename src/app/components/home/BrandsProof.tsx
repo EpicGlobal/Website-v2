@@ -107,7 +107,7 @@ function RatingRing() {
           strokeDasharray={C}
           strokeDashoffset={C * (1 - share * progress)}
           opacity={progress > 0.01 ? 1 : 0}
-          style={{ transition: 'stroke-dashoffset 120ms linear', filter: 'drop-shadow(0 0 6px var(--pop))' }}
+          style={{ transition: 'stroke-dashoffset 120ms linear' }}
         />
       </svg>
       {/* Thin connector lines from the ring out toward the four cards (wide screens only) */}
@@ -138,21 +138,19 @@ function RatingRing() {
 }
 
 /**
- * Hover: a small lift (transform only) and a thin lime border glow. Nothing changes the card's size, so the grid
+ * Hover: the border turns lime (Dec 4 2026: no glow, matching the other homepage cards). Nothing changes the card's size, so the grid
  * rows and the ring in the middle never move (Nov 17 fix: the old hover opened a description and grew the card).
  */
 const CARD_FX =
-  'relative overflow-hidden';
+  'relative overflow-hidden transition-colors duration-300 hover:!border-[var(--pop)]/60';
 
 /** One card: icon on the left; number, word and line on the right. */
 function StatCard({ s, className = '' }: { s: Stat; className?: string }) {
   const Icon = s.icon;
   return (
     <div className={`group flex items-start gap-5 ${CARD} ${CARD_FX} p-6 sm:p-7 text-left ${className}`}>
-      {/* the lime line on the bottom edge, brightest at the left like the mockup */}
-      <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[var(--pop)]/[0.09] to-transparent opacity-80 transition-opacity duration-300 group-hover:opacity-100" />
-      <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-0.5 bg-gradient-to-r from-[var(--pop)]/80 via-[var(--pop)]/35 to-[var(--pop)]/5" />
-      <span aria-hidden="true" className="pointer-events-none absolute left-0 inset-y-0 w-0.5 bg-gradient-to-t from-[var(--pop)]/60 via-[var(--pop)]/10 to-transparent" />
+      {/* one faint lime line on the bottom edge (Dec 4 2026: the wash and left line were removed) */}
+      <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-0.5 bg-gradient-to-r from-[var(--pop)]/45 via-[var(--pop)]/15 to-transparent" />
       <span aria-hidden="true" className={`shrink-0 w-14 h-14 rounded-xl flex items-center justify-center bg-white/10 orange:bg-[#101828]/[0.06] light:bg-gray-100 soft-dark:bg-gray-100 leaf:bg-white water:bg-white ${HEAD}`}>
         <Icon className="w-7 h-7" strokeWidth={1.75} />
       </span>
