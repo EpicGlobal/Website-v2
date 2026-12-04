@@ -6,6 +6,7 @@ import { useAnalytics } from '@/hooks/useAnalytics';
 import { HubSpotFormEmbed } from '@/app/components/HubSpotFormEmbed';
 import { CopperlineScheduler } from '@/app/components/CopperlineScheduler';
 import { currentVisitAttribution, hubspotAttributionFields, leadSubmissionAttribution } from '@/site/lead-attribution';
+import { FormSelect } from '@/app/components/FormSelect';
 import { allowsNonEssentialTracking } from '@/site/privacy-preferences';
 import { isWebsitePreview } from '@/site/preview-mode';
 
@@ -102,6 +103,7 @@ export function LeadCaptureForm({
   const [error, setError] = useState('');
   const [receiptId, setReceiptId] = useState('');
   const [contactRole, setContactRole] = useState('');
+  const [salesRange, setSalesRange] = useState('');
   const [submittedLead, setSubmittedLead] = useState({ name: '', email: '', company: '' });
   const [turnstileToken, setTurnstileToken] = useState('');
   const [securityStatus, setSecurityStatus] = useState<'loading' | 'challenge' | 'ready' | 'error'>('loading');
@@ -275,6 +277,7 @@ export function LeadCaptureForm({
       }
       form.reset();
       setContactRole('');
+      setSalesRange('');
     } catch (submissionError) {
       setError(submissionError instanceof Error
         ? submissionError.message
@@ -420,31 +423,29 @@ export function LeadCaptureForm({
     >
       {hubspotDirect ? (
         <div className="grid gap-4 sm:grid-cols-2">
-          <label className="text-sm font-medium">
-            Which best describes you? <span aria-hidden="true">*</span>
-            <select
-              className={fieldClass(dark)}
-              name="contactRole"
-              required
-              value={contactRole}
-              onChange={(event) => setContactRole(event.target.value)}
-            >
-              <option className="bg-slate-900 text-white" value="" disabled>Choose one</option>
-              {CONTACT_ROLES.map((role) => (
-                <option className="bg-slate-900 text-white" key={role.value} value={role.value}>{role.label}</option>
-              ))}
-            </select>
-          </label>
+          <FormSelect
+            label="Which best describes you?"
+            name="contactRole"
+            required
+            placeholder="Choose one"
+            options={CONTACT_ROLES}
+            value={contactRole}
+            onChange={setContactRole}
+            labelClassName="text-sm font-medium"
+            buttonClassName={fieldClass(dark)}
+          />
           {contactRole !== 'other' ? (
-            <label className="text-sm font-medium">
-              Approximate yearly sales <span aria-hidden="true">*</span>
-              <select className={fieldClass(dark)} name="yearlySalesRange" required defaultValue="">
-                <option className="bg-slate-900 text-white" value="" disabled>Choose a range</option>
-                {YEARLY_SALES_RANGES.map((range) => (
-                  <option className="bg-slate-900 text-white" key={range.value} value={range.value}>{range.label}</option>
-                ))}
-              </select>
-            </label>
+            <FormSelect
+              label="Approximate yearly sales"
+              name="yearlySalesRange"
+              required
+              placeholder="Choose a range"
+              options={YEARLY_SALES_RANGES}
+              value={salesRange}
+              onChange={setSalesRange}
+              labelClassName="text-sm font-medium"
+              buttonClassName={fieldClass(dark)}
+            />
           ) : null}
         </div>
       ) : null}

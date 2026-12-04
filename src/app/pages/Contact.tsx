@@ -38,7 +38,7 @@ export function Contact() {
             <div>
               <h1 className={H1}>Contact Epic Global Inc.</h1>
               <p className={`${LEAD} mt-6`}>
-                Tell us about your brand and we&apos;ll reply by email. No calls to book.
+                Tell us about your brand and we&apos;ll reply by email within 2 to 4 business days.
               </p>
               <p className={`mt-4 text-base leading-7 ${BODY}`}>
                 Epic Global Inc. is a wholesale trade partner: we buy your inventory and sell it on Amazon, Walmart

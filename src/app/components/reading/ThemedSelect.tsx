@@ -13,7 +13,8 @@ import { Check, ChevronDown } from 'lucide-react';
 import { FIELD } from '@/app/components/reading/reading';
 import { BODY, HEAD, RULE } from '@/app/components/story/tokens';
 
-const PANEL = `absolute left-0 right-0 z-30 mt-2 max-h-72 overflow-auto rounded-xl border p-1.5 shadow-xl shadow-black/30 focus:outline-none ${RULE} bg-slate-900/95 dark:bg-slate-900/95 backdrop-blur-xl soft-dark:bg-white light:bg-white orange:bg-white leaf:bg-white water:bg-white`;
+/** The open list's panel; shared with FormSelect so every dropdown on the site looks the same. */
+export const PANEL = `absolute left-0 right-0 z-30 mt-2 max-h-72 overflow-auto rounded-xl border p-1.5 shadow-xl shadow-black/30 focus:outline-none ${RULE} bg-slate-900/95 dark:bg-slate-900/95 backdrop-blur-xl soft-dark:bg-white light:bg-white orange:bg-white leaf:bg-white water:bg-white`;
 
 type Props = {
   id: string;
