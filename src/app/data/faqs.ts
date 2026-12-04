@@ -43,7 +43,7 @@ export const FAQS: Faq[] = [
   {
     question: 'Does Epic sell 1P or 3P?',
     answer:
-      '3P. Epic does not sell to Amazon as a 1P vendor. We take brands that sell 1P on Amazon today and move them to 3P: we purchase the inventory at negotiated wholesale prices and sell it on Amazon as the third-party seller, so listings, ads and stock stay with one operator. Where applicable, Epic prices its own offers at or above your MAP.',
+      '3P. Epic does not sell to Amazon as a 1P vendor. We can help brands that sell 1P on Amazon today move to 3P: we purchase the inventory at negotiated wholesale prices and sell it on Amazon as the third-party seller, so listings, ads and stock stay with one operator. Where applicable, Epic prices its own offers at or above your MAP.',
     learnMore: 'amazon-1p-vs-3p',
   },
   {
@@ -53,7 +53,7 @@ export const FAQS: Faq[] = [
     learnMore: 'amazon-1p-vs-3p',
   },
   {
-    question: 'What are typical timelines from assessment to launch?',
+    question: 'How does onboarding work, from assessment to launch?',
     answer:
       'Onboarding runs in phases, and the timing depends on your catalog, your inventory and each marketplace. First, we agree terms, place the first purchase order and get authorized under your Brand Registry. Next, we build and optimize your listings, A+ content and Storefront. Products go live after the inventory arrives and is received at the fulfillment centers. Additional marketplaces and countries follow Amazon US, depending on registration in each market.',
     learnMore: 'epic-operational-process',
@@ -67,7 +67,7 @@ export const FAQS: Faq[] = [
   {
     question: 'What kind of reporting and visibility do we get?',
     answer:
-      'You get a shared Epic Insights dashboard from day one with SKU-level sales, advertising and inventory, plus monthly reports (sales, rank, advertising, Subscribe & Save and inventory) and quarterly business reviews. Reporting is designed for decision-making, not just data dumps.',
+      'You get a shared Epic Insights dashboard with SKU-level sales, advertising and inventory, plus monthly reports (sales, rank, advertising, Subscribe & Save and inventory) and quarterly business reviews. Reporting is designed for decision-making, not just data dumps.',
   },
   {
     question: 'Do you work with brands of all sizes?',
@@ -122,7 +122,7 @@ export const FAQS: Faq[] = [
   {
     question: 'Who handles fulfillment?',
     answer:
-      'Epic does, and pays for it. Most orders ship through Fulfillment by Amazon (FBA), and Epic also fulfills some orders from its own US warehouse.',
+      'Epic does, and pays for it. Most orders ship through Fulfillment by Amazon (FBA), and some orders ship from our sister company’s warehouse in Springville, Utah.',
   },
   {
     question: 'What types of brands and categories do you work with?',

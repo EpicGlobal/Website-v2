@@ -6,7 +6,7 @@ seoDescription: "Epic Global typically works with established brands doing $1M+ 
 category: "Model and Process"
 type: "Answer Page"
 difficulty: "Intro"
-updated: 2026-11-17
+updated: 2026-12-04
 published: 2026-01-23
 publishOn:
 tags: ["fit", "brands", "requirements"]
@@ -17,76 +17,24 @@ status: live-unreviewed
 
 **Short answer:** Epic is usually a fit for established brands doing $1M+ a year in sales that want one partner to buy their inventory and run their marketplaces. Smaller or newer brands are considered case by case, based on demand, margins and inventory readiness.
 
-Most brands don't need "more marketplace help." They need a cleaner model.
-
-Because the real problem isn't usually effort. It's that marketplace growth has turned into a stack of risk: inventory bets, ad spend, fee creep, pricing pressure, operational fires, and a rotating cast of vendors who can all say they did their part while the total system still underperforms.
-
-Epic's operator model is built for brands that are past the early guessing phase. You have demand. You have traction. You may even have momentum. What you don't have is the time, appetite, or internal bandwidth to keep gambling capital and stitching together execution across listings, ads, inventory, and brand defense.
-
-As a rule of thumb, we're typically a fit once a brand is doing $1M+ a year in sales and the marketplace channel starts behaving less like a side project and more like an operating discipline.
+We're typically a fit once a brand is doing $1M+ a year in sales and the marketplace channel has become a weekly operating job rather than a side project.
 
 ## How do you know if your brand is ready?
 
 :::callout
-If you're still trying to figure out whether the product is going to sell, you're early.
+If you're still finding out whether the product will sell, you're early.
 
-If you know it sells — but performance feels expensive, fragile, or constantly "one issue away" from slipping — you're in the zone.
+If you know it sells, but performance feels expensive, fragile or always one issue away from slipping, you're in the zone.
 :::
-
-That's the point where an operator model stops being a nice idea and becomes a strategic advantage.
 
 ## Which brands benefit most from Epic?
 
-:::card
-### You're done funding uncertainty
-
-A lot of marketplace "growth" is just brands financing volatility.
-
-You buy inventory. You pay for ads. You pay an agency. You eat the fees. And if results don't show up fast enough, you still carry the downside. That's the normal structure.
-
-Epic is built for brands who want the opposite: a partner that buys the inventory, pays the selling costs and earns its margin when products sell, not through retainers.
-:::
-
-::::card
-### The marketplace is now too operational to be handled casually
-
-Once you reach a certain level, marketplace performance becomes less about clever marketing and more about consistency:
-
 :::checks
-- Listings drift over time unless they're managed
-- Ads decay unless they're structured and maintained
-- Inventory planning determines whether growth is even possible
-- Consistent pricing matters, and unauthorized sellers need active monitoring
-- Branded search gets defended — or it gets taken
-:::
-
-If the channel is taking real attention from leadership every week, that's usually a sign you've outgrown the "patchwork" approach.
-::::
-
-:::card
-### You care about control, not just sales
-
-Some partners can drive volume. That's not hard if you're willing to ignore long-term consequences.
-
-The harder thing is keeping your marketplace presence clean: stable pricing, clean listings, defendable branded demand, disciplined advertising, and a catalog that stays healthy as it scales.
-
-Epic tends to fit brands that think like operators. They want growth, but they also want their brand to look strong, behave predictably, and stay protected while growth happens.
-:::
-
-:::card
-### Fix U.S. marketplace economics while you plan expansion
-
-A lot of brands talk about going global while the U.S. channel is quietly leaking margin.
-
-If domestic fees, ad costs and margin pressure are holding you back, we look at those numbers alongside international opportunities. Epic works to improve U.S. execution and builds the operating foundation you can extend to new markets when the business case is ready.
-:::
-
-:::card
-### You want one accountable operator, not five different vendors
-
-If your current setup includes a listing person, an ad agency, a 3PL, a "brand protection" vendor, and someone producing reports — you already know what happens next: coordination overhead becomes the hidden tax.
-
-Brands that benefit most from Epic are usually tired of that. They want one operator running the whole machine, with one set of incentives and one line of accountability.
+- **You're done funding the risk alone.** You want a partner that buys the inventory, pays the selling costs and earns its margin when products sell, not through retainers.
+- **The channel needs steady operations.** Listings drift, ads decay, inventory planning limits growth and unauthorized sellers need monitoring unless someone manages them every week.
+- **You care about control, not just sales.** Stable pricing, clean listings and defended branded search matter as much as volume.
+- **U.S. economics come first.** If fees, ad costs and margin are holding you back, we fix U.S. execution and build the base you can extend to new markets when the business case is ready.
+- **You want one accountable partner.** Instead of a listing person, an ad agency, a 3PL and a brand protection vendor, one partner runs the work with one set of incentives.
 :::
 
 ## What are the signs it's time to talk?
@@ -105,7 +53,7 @@ You don't need to check every box, but these tend to show up when the operator m
 :::
 ::::
 
-If any of those sound familiar, you're not alone. They're normal problems at scale — and they're exactly why an operator model exists.
+If any of those sound familiar, they're normal problems at scale, and they're the ones this model is built to fix.
 
 ## When is Epic not the right fit?
 

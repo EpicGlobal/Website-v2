@@ -30,7 +30,7 @@ import { siteConfig } from '@/site/site-config';
 const CAP_HAIR = 'border-white/10 orange:border-[#101828]/15 light:border-gray-200';
 
 const CAPABILITIES: { icon: typeof ShoppingCart; title: string; description: string; strong?: string }[] = [
-  { icon: ShoppingCart, title: 'Marketplace Operations', description: 'Selling on Amazon first, plus Walmart, eBay and approved international marketplaces.' },
+  { icon: ShoppingCart, title: 'Marketplace Operations', description: 'Selling on Amazon first, plus Walmart, Target, Kohl’s, eBay, TikTok Shop, Temu and select international marketplaces.' },
   { icon: Globe2, title: 'International Marketplace Expansion', description: 'Marketplace launches, regional catalog adaptation and local execution.' },
   { icon: Search, title: 'Product Listings & Brand Content', description: 'Keyword research, product titles, images, A+ content and storefronts, tested and improved over time.' },
   { icon: BarChart3, title: 'Marketplace Advertising', description: 'Campaign strategy, bidding, creative and performance optimization funded by Epic.' },
@@ -70,7 +70,7 @@ const STEPS = [
   { title: 'Sell: We Operate Your Marketplace Channel', body: 'Epic sells through its authorized third-party seller accounts, managing listings, pricing, inventory and fulfillment across approved marketplaces. Most fulfillment is handled through Amazon FBA.' },
   { title: 'Advertise: We Fund Marketplace Growth', body: 'Epic pays advertising, marketplace selling fees and fulfillment costs on the inventory it purchases.' },
   { title: 'Protect: We Monitor and Defend Your Brand', body: 'Epic monitors unauthorized offers, catalog issues and pricing activity, coordinating evidence-based reporting and appropriate enforcement.' },
-  { title: 'Report: You Stay Informed', body: 'Brand partners have a shared dashboard from day one, receive monthly reporting and participate in quarterly business reviews.' },
+  { title: 'Report: You Stay Informed', body: 'Brand partners have a shared dashboard, receive monthly reporting and participate in quarterly business reviews.' },
 ];
 
 /**

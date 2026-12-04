@@ -55,7 +55,7 @@ Our team sets the listing standards, pricing rules for our offers, ad workflows,
 ::::
 
 ::::step{number="03" title="Execute" note="Weekly Operating Cadence (Ongoing)"}
-Our marketplace team runs the work week over week: listings, ads, inventory and catalog health. You get a shared dashboard from day one, monthly reports and quarterly business reviews.
+Our marketplace team runs the work week over week: listings, ads, inventory and catalog health. You get a shared dashboard, monthly reports and quarterly business reviews.
 
 #### Key Activities
 

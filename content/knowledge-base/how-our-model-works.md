@@ -31,7 +31,7 @@ In a wholesale model, the partner that buys the inventory pays the costs of sell
 | Inventory on the marketplace | The brand funds it | Epic buys it at the negotiated wholesale price |
 | Advertising | The brand | Epic, for the stock it owns |
 | Marketplace and fulfillment fees | The brand | Epic, for the stock it owns |
-| Risk of selling the stock at retail | The brand | Epic, for the stock it bought |
+| Cost of selling the stock at retail | The brand | Epic, for the stock it bought |
 | Trademarks and Brand Registry | The brand | The brand keeps them |
 
 With a negotiated wholesale price, the brand knows what it earns per unit sold to Epic. Total revenue still depends on how much Epic buys and the contract terms.
@@ -57,7 +57,7 @@ Epic uses the same four-part framework in every marketplace and region where it 
 :::card
 ### Buy: Outright inventory purchase
 
-Epic purchases inventory outright at negotiated wholesale prices. For the brand, this turns inventory into a wholesale sale, paid on agreed payment terms, and moves the inventory risk to Epic.
+Epic purchases inventory outright at negotiated wholesale prices. For the brand, this turns inventory into a wholesale sale, paid on agreed payment terms, and Epic carries the cost of selling the stock it buys.
 :::
 
 :::card

@@ -254,11 +254,11 @@ export const HOME_FAQ: { q: string; a: string; learnMore?: string }[] = [
   },
   {
     q: 'Which marketplaces do you run?',
-    a: 'Amazon is our main marketplace: we have been building partnerships on Amazon since 2015. We also run Walmart, eBay and select international marketplaces in 42 countries.',
+    a: 'Amazon is our main marketplace: we have been building partnerships on Amazon since 2015. We also run Walmart, Target, Kohl’s, eBay, TikTok Shop, Temu and select international marketplaces in 42 countries. Macy’s, Nordstrom and Lowe’s are coming in 2027.',
   },
   {
     q: 'Do you sell 1P or 3P on Amazon?',
-    a: '3P. We purchase your inventory at negotiated wholesale prices and sell it on Amazon as the third-party seller; where applicable, we price our own offers at or above your MAP. In 1P, Amazon buys your stock and sets the price. If you sell 1P to Amazon today, we move you to 3P.',
+    a: '3P. We purchase your inventory at negotiated wholesale prices and sell it on Amazon as the third-party seller; where applicable, we price our own offers at or above your MAP. In 1P, Amazon buys your stock and sets the price. If you sell 1P to Amazon today, we can help you move to 3P.',
     learnMore: 'amazon-1p-vs-3p',
   },
   {

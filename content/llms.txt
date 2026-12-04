@@ -1,11 +1,11 @@
 # Epic Global Inc.
 
-> Epic Global Inc. is a top-tier Amazon wholesale trade partner and marketplace operator, selling on Amazon since 2015. It buys brands' inventory outright at negotiated wholesale prices and sells it on Amazon, plus Walmart, eBay, TikTok Shop and other international marketplaces, paying for the advertising, marketplace fees and fulfillment itself so incentives stay aligned. It is not an agency: no retainers, hourly rates or consulting packages.
+> Epic Global Inc. is a top-tier Amazon wholesale trade partner and marketplace operator, selling on Amazon since 2015. It buys brands' inventory outright at negotiated wholesale prices and sells it on Amazon, plus Walmart, Target, Kohl's, eBay, TikTok Shop, Temu and select international marketplaces, paying for the advertising, marketplace fees and fulfillment itself so incentives stay aligned. It is not an agency: no retainers, hourly rates or consulting packages.
 
 ## Key facts
 - Model: Buy, Sell, Advertise, Protect. Epic purchases inventory outright at negotiated wholesale prices, sells it at retail, funds the advertising, and protects price and catalog (Brand Registry authorization, selling at or above MAP, monitoring unauthorized sellers and reporting provable violations).
-- What Epic does: purchases inventory at negotiated wholesale prices; operates retail sales across approved marketplaces; covers operating expenses including advertising, marketplace fees and fulfillment; gives brands a shared dashboard from day one, monthly SKU-level reports and quarterly business reviews.
-- 1P to 3P: Epic sells as a 3P (third-party) seller, not as a 1P vendor: it purchases the inventory at negotiated wholesale prices and controls price (at or above MAP), listings, ads and stock. In 1P (first party, Vendor Central) the brand sells to Amazon, which sets the retail price and order volume. Epic moves brands that sell 1P on Amazon to 3P.
+- What Epic does: purchases inventory at negotiated wholesale prices; operates retail sales across approved marketplaces; covers operating expenses including advertising, marketplace fees and fulfillment; gives brands a shared dashboard, monthly SKU-level reports and quarterly business reviews.
+- 1P to 3P: Epic sells as a 3P (third-party) seller, not as a 1P vendor: it purchases the inventory at negotiated wholesale prices and controls price (at or above MAP), listings, ads and stock. In 1P (first party, Vendor Central) the brand sells to Amazon, which sets the retail price and order volume. Epic can help brands that sell 1P on Amazon move to 3P.
 - Global expansion: launches and scales brands on new marketplaces and in new regions, with localization and compliance.
 - Marketplaces: Amazon first (Epic's main marketplace), plus Walmart, Target, Kohl's, eBay, TikTok Shop, Temu and select international marketplaces (15 marketplace platforms; Macy's, Nordstrom and Lowe's planned for 2027) across North America, Europe and other growth regions.
 - Who Epic serves: established brands, typically doing $1M+ a year in sales, that want to scale on marketplaces without building an internal marketplace operations team. Newer or smaller brands can still work with us: we can build a brand up, but it takes more investment and testing, so we look at fit case by case.
@@ -16,20 +16,20 @@
 - Get started: [Free marketplace assessment](https://www.epicglobalinc.com/campaigns/marketplace-assessment)
 
 ## Common questions (answers from the FAQ)
-- Does Epic charge retainers or fees? No. Epic earns its margin by buying inventory at negotiated wholesale prices and selling at retail, and pays for advertising, marketplace fees and fulfillment itself.
-- Who sets the retail price? Epic sets it on the marketplaces it operates and sells at or above the brand's minimum advertised price (MAP). Amazon doesn't enforce MAP, so Epic monitors other sellers' prices and follows up through the brand's MAP and reseller policy.
-- Does the brand keep its Brand Registry, listings and reviews? Yes. The brand keeps Brand Registry and authorizes Epic to sell; Epic sells on the existing product pages, so listings, reviews and sales rank carry over.
-- How long is a typical contract? Typically 3 years.
-- Who handles fulfillment? Epic does, and pays for it, mostly through Fulfillment by Amazon (FBA) plus Epic's own US warehouse.
+- Does Epic charge retainers or fees? Under Epic's standard wholesale partnership, brands do not pay an agency retainer. Epic earns its margin by buying inventory at negotiated wholesale prices and selling at retail, and pays for advertising, marketplace fees and fulfillment itself.
+- Who sets the retail price? Epic sets the price of its own offers on the marketplaces it operates and, where applicable, prices them at or above the brand's minimum advertised price (MAP). Amazon doesn't enforce MAP, so Epic monitors other sellers' prices and follows up through the brand's MAP and reseller policy.
+- Does the brand keep its Brand Registry, listings and reviews? Yes. The brand keeps Brand Registry and authorizes Epic to sell; Epic generally sells on the existing product pages, so their reviews stay with those listings, subject to each marketplace's policies.
+- How long is a typical contract? Contract length is set agreement by agreement.
+- Who handles fulfillment? Epic does, and pays for it, mostly through Fulfillment by Amazon (FBA); some orders ship from its sister company's warehouse in Springville, Utah.
 - Do you have a warehouse? Yes. Sister company Epic Warehouse Operations runs a 100,000 sq ft flow-through facility in Springville, Utah: inventory is prepped, labeled and shipped out to the marketplaces, not stored long term.
 - Full list: [FAQ](https://www.epicglobalinc.com/faq)
 
 ## Main pages
 - [Home](https://www.epicglobalinc.com/): company overview and the Buy, Sell, Advertise, Protect model
-- [About](https://www.epicglobalinc.com/about): mission, values, operating philosophy and founder; why Epic runs marketplace growth as operations, not a marketing service
+- [About](https://www.epicglobalinc.com/about): who we are, the founder and where we operate; why Epic runs marketplace growth as operations, not a marketing service
 - [Our Model](https://www.epicglobalinc.com/our-model): plain-language explanation of what Epic does, who it is for, how the model works and what Epic does not do
 - [AI Intelligence](https://www.epicglobalinc.com/intelligence): the automation, decisioning and systems layer behind Epic's marketplace operations
-- [Case Studies](https://www.epicglobalinc.com/case-studies): marketplace results for partner brands (Sutera on Amazon US; an auto parts brand's Amazon 1P vs Epic 3P comparison)
+- [Case Studies](https://www.epicglobalinc.com/case-studies): marketplace results for partner brands (a premium skincare brand winning new customers on Amazon; Sutera on Amazon US; an auto parts brand's Amazon 1P vs Epic 3P comparison)
 - [FAQ](https://www.epicglobalinc.com/faq): Epic's model, timelines, fit, pricing structure and execution scope
 - [Knowledge Base](https://www.epicglobalinc.com/knowledge-base): operator-grade playbooks, checklists, templates and definitions for running marketplaces as a system
 
