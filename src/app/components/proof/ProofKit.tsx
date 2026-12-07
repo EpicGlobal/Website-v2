@@ -58,7 +58,7 @@ export function MetricValue({ value }: { value: string }) {
 
 export function ProofMetrics({ metrics }: { metrics: readonly { label: string; value: string; subtext: string }[] }) {
   return (
-    <dl className={`grid grid-cols-2 gap-4 ${metrics.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'}`}>
+    <dl className={`grid grid-cols-2 gap-4 ${metrics.length === 3 ? 'lg:grid-cols-3' : metrics.length === 5 ? 'sm:grid-cols-3 lg:grid-cols-5' : 'lg:grid-cols-4'}`}>
       {metrics.map((metric, i) => (
         // Two metrics can share a label (e.g. the same measure for two products), so the key adds the position.
         <div key={`${i}-${metric.label}`} className={`${CARD} p-5 flex flex-col`}>

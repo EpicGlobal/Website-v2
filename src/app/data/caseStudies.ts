@@ -134,7 +134,8 @@ export const caseStudies: readonly CaseStudy[] = [
       { value: '18 of 21', label: 'Products now pay lower FBA fees', note: 'Average fee change across the catalog: -2.9%', basis: 'measured' },
       { value: '+21%', label: 'More shoppers buying', note: 'Average conversion lift of the 6 winning listing tests (e.g. 10.0% to 12.1%)', basis: 'measured' },
       { value: '6 of 6', label: 'Products show up when shoppers search "Sutera"', note: 'Plus a Sutera Sponsored Brand ad at the top', basis: 'measured' },
-      { value: '+11 weeks', label: 'Of extra sales a year', note: 'Estimate: 21% more buyers from the same traffic on the tested products is about 11 extra weeks of sales', basis: 'estimate' },
+      { value: '98.97%', label: 'Buy Box share', note: 'Up 8.17 points from 90.80% (Dec 2025 to Aug 2026 vs. the same months a year earlier)', basis: 'measured' },
+      { value: '+11 weeks', label: 'Of extra sales a year', note: '21% more buyers from the same traffic on the tested products is about 11 extra weeks of sales', basis: 'estimate' },
     ],
     challenges: [
       {
@@ -214,20 +215,22 @@ export const caseStudies: readonly CaseStudy[] = [
           },
           { label: 'Marketing budget', text: 'Epic funds the marketing: advertising, promotions, Subscribe & Save, coupons and deals.' },
         ],
-        result: 'A search for “Sutera” on Amazon now shows a Sutera Sponsored Brand ad and 6 of 6 Sutera products, instead of competitors.',
+        result: 'A search for “Sutera” on Amazon now shows a Sutera Sponsored Brand ad and 6 of 6 Sutera products, instead of competitors. Sutera’s Buy Box share reached 98.97%, up from 90.80% before Epic took over.',
       },
     ],
     results: [
       'Lower FBA fees on 18 of 21 products, an average change of -2.9%.',
       '+21% average conversion on successful A/B tests (6 of the top 10 products).',
       'Branded search back with the brand: a Sutera ad and 6 of 6 Sutera products for “Sutera”.',
+      'Buy Box share of 98.97%, up 8.17 points from 90.80%.',
       'Fee savings go back into advertising for the brand.',
     ],
     evidence: {
       source: 'Sutera’s Amazon seller account data, from Epic’s case study report.',
       notes: [
         'Fee changes compare each product’s fee when Epic took over the account with the fee after the changes.',
-        'The report does not state the dates of the measurement period.',
+        'Buy Box share is Amazon’s featured offer percentage from Seller Central Business Reports: Dec 7, 2025 to Aug 29, 2026, compared with Dec 7, 2024 to Aug 29, 2025 (Epic took over on Aug 30, 2025).',
+        'The fee and A/B test figures come from Epic’s case study report, which does not state the dates of the measurement period.',
       ],
     },
     related: [
