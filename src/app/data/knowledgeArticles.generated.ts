@@ -801,5 +801,38 @@ export const generatedArticles: KnowledgeArticle[] = [
       "why-epic-isnt-an-agency",
       "listing-qa-checklist"
     ]
+  },
+  {
+    "slug": "what-is-an-amazon-trade-partner",
+    "title": "What Is an Amazon Trade Partner?",
+    "seoTitle": "What Is an Amazon Trade Partner? How the Models Differ",
+    "summary": "\"Amazon trade partner\" is a descriptive term, not an Amazon designation. The models differ on who owns the inventory, who pays the selling costs and who owns the brand.",
+    "seoDescription": "An Amazon trade partner helps a brand sell on Amazon. See how wholesale trade partners, agencies, distributors and aggregators differ, and what to ask first.",
+    "category": "Model and Process",
+    "pillar": "Buy",
+    "marketplace": [
+      "Amazon"
+    ],
+    "type": "Answer Page",
+    "difficulty": "Intro",
+    "lastUpdated": "December 7, 2026",
+    "published": "2026-12-07",
+    "tags": [
+      "amazon trade partner",
+      "wholesale trade partner",
+      "model",
+      "comparison",
+      "authorized reseller"
+    ],
+    "featured": false,
+    "status": "review",
+    "author": "Brexton Hansen",
+    "hasContent": true,
+    "related": [
+      "why-epic-isnt-an-agency",
+      "how-our-model-works",
+      "amazon-1p-vs-3p",
+      "unauthorized-seller-monitoring-workflow"
+    ]
   }
 ];

@@ -238,6 +238,11 @@ export function FitColumns() {
  */
 export const HOME_FAQ: { q: string; a: string; learnMore?: string }[] = [
   {
+    q: 'What is an Amazon trade partner?',
+    a: 'A company a brand works with to sell on Amazon. Epic is an Amazon wholesale trade partner: we buy your inventory, sell it as a 3P seller and pay the ads, fees and fulfillment on the stock we own. You keep your brand.',
+    learnMore: 'what-is-an-amazon-trade-partner',
+  },
+  {
     q: 'Will Epic buy my inventory?',
     a: 'Yes. We buy it outright at a negotiated wholesale price, pay on agreed terms, and own it from then on.',
     learnMore: 'how-our-model-works',
