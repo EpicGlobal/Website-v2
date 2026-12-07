@@ -74,7 +74,7 @@ In the [Sutera case study](/case-studies/sutera-amazon-fees-conversion-brand-def
 
 ## How Epic handles this
 
-Epic Global Inc. is a wholesale trade partner. We buy the inventory and pay for the ads, so a better-converting listing sells our own stock faster and stretches our ad spend. Testing runs weekly, with the brand's approval on new brand assets.
+Epic Global Inc. is a wholesale trade partner, meaning an authorized Amazon reseller. We buy the inventory and pay for the ads, so a better-converting listing sells our own stock faster and stretches our ad spend. Testing runs weekly, with the brand's approval on new brand assets.
 
 ## FAQ
 

@@ -15,7 +15,7 @@ order: 4
 status: live-unreviewed
 ---
 
-Agencies are usually paid a fee, such as a retainer, an hourly rate or a share of ad spend or sales, while the brand owns the inventory and pays for the ads and marketplace fees. A wholesale trade partner like Epic buys the inventory at negotiated wholesale prices and pays the ads, marketplace fees and fulfillment on that stock itself, so it earns its margin when that inventory sells.
+Agencies are usually paid a fee, such as a retainer, an hourly rate or a share of ad spend or sales, while the brand owns the inventory and pays for the ads and marketplace fees. A wholesale trade partner like Epic is an authorized Amazon reseller that buys the inventory at negotiated wholesale prices and pays the ads, marketplace fees and fulfillment on that stock itself, so it earns its margin when that inventory sells.
 
 Most brands evaluating marketplace partners run into the same problem: after the third discovery call, every pitch sounds identical. Everyone "scales Amazon." Everyone has a "proven playbook." Everyone promises control.
 

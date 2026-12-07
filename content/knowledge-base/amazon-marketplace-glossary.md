@@ -15,7 +15,7 @@ order: 29
 status: review
 ---
 
-This glossary defines the Amazon, Walmart, TikTok Shop and wholesale terms brand owners run into when they sell through online marketplaces, in one or two plain sentences each. Where it matters, we also say how Epic Global Inc., a wholesale trade partner that buys a brand's inventory and sells it on Amazon first, plus Walmart and other marketplaces, handles that term in practice.
+This glossary defines the Amazon, Walmart, TikTok Shop and wholesale terms brand owners run into when they sell through online marketplaces, in one or two plain sentences each. Where it matters, we also say how Epic Global Inc., a wholesale trade partner, meaning an authorized Amazon reseller that buys a brand's inventory and sells it on Amazon first, plus Walmart and other marketplaces, handles that term in practice.
 
 ::term[1P (First Party)]
 

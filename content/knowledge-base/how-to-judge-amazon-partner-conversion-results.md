@@ -61,7 +61,7 @@ Amazon recommends running a fixed-length experiment for 8 to 10 weeks. Its "to s
 How a partner gets paid shapes its incentives, though it doesn't decide results on its own.
 
 - **Many agencies** charge retainers or service fees, sometimes with performance bonuses. The brand usually keeps the inventory and pays for the ads. Structures and incentives vary from agency to agency.
-- **A wholesale trade partner** like Epic Global Inc. buys the inventory it resells. Under Epic's standard model, Epic also funds the marketplace advertising for that inventory, so better conversion affects its own margin.
+- **A wholesale trade partner** like Epic Global Inc. is an authorized Amazon reseller that buys the inventory it resells. Under Epic's standard model, Epic also funds the marketplace advertising for that inventory, so better conversion affects its own margin.
 
 Neither model guarantees results. A well-run agency can outperform a poorly run reseller. Ask any partner how profit, risk and accountability are shared if results don't improve. Read [why Epic isn't an agency](/knowledge-base/why-epic-isnt-an-agency) for a side-by-side comparison of agencies, distributors and wholesale trade partners.
 

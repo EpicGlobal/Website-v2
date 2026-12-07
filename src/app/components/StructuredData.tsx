@@ -127,7 +127,7 @@ export const founderSchema = {
   '@id': founderId,
   name: siteConfig.founderName,
   jobTitle: 'Founder & CEO',
-  description: "Glen Jensen is the founder and CEO of Epic Global Inc., a top-tier Amazon wholesale trade partner and marketplace operator. He founded Epic on a simple principle: brands deserve a better way to succeed in ecommerce. Instead of an agency, Epic buys brands' inventory with its own capital and runs their marketplaces.",
+  description: "Glen Jensen is the founder and CEO of Epic Global Inc., a top-tier Amazon wholesale trade partner (an authorized Amazon reseller) and marketplace operator. He founded Epic on a simple principle: brands deserve a better way to succeed in ecommerce. Instead of an agency, Epic buys brands' inventory with its own capital and runs their marketplaces.",
   url: siteConfig.founderLinkedIn,
   sameAs: [siteConfig.founderLinkedIn],
   worksFor: organizationReference,
@@ -226,7 +226,7 @@ export const websiteSchema = {
   // Google's site-name fallbacks, so results say "Epic Global" (not the bare domain or another Epic).
   alternateName: [...siteConfig.alternateName, 'epicglobalinc.com'],
   url: siteConfig.url,
-  description: 'Top-tier Amazon wholesale trade partner and marketplace operator: purchases brand inventory at negotiated wholesale prices and sells it on Amazon, Walmart, eBay, TikTok Shop, Temu and other international marketplaces',
+  description: 'Top-tier Amazon wholesale trade partner (an authorized Amazon reseller) and marketplace operator: purchases brand inventory at negotiated wholesale prices and sells it on Amazon, Walmart, eBay, TikTok Shop, Temu and other international marketplaces',
   publisher: organizationReference,
 };
 

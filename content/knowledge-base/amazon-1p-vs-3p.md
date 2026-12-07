@@ -52,6 +52,6 @@ One example: an auto parts brand compared its 1P results with Epic's 3P offer, i
 
 ## Where does Epic fit?
 
-Epic Global Inc. is a wholesale trade partner that sells as a 3P seller, not as a 1P vendor. We purchase inventory at negotiated wholesale prices, sell it on Amazon and pay for the ads, fees and fulfillment on the stock we buy. Where applicable, Epic prices its own offers at or above the brand's MAP. For brands selling 1P today, Epic's model is a 3P alternative.
+Epic Global Inc. is a wholesale trade partner, meaning an authorized Amazon reseller that sells as a 3P seller, not as a 1P vendor. We purchase inventory at negotiated wholesale prices, sell it on Amazon and pay for the ads, fees and fulfillment on the stock we buy. Where applicable, Epic prices its own offers at or above the brand's MAP. For brands selling 1P today, Epic's model is a 3P alternative.
 
 For who pays which costs in Epic's model, read [how our model works](/knowledge-base/how-our-model-works). For a short overview, see [our model](/our-model) or the [FAQ](/faq).

@@ -15,7 +15,7 @@ export const FAQS: Faq[] = [
   {
     question: 'What is an Amazon trade partner?',
     answer:
-      'An Amazon trade partner is a company a brand works with to sell its products on Amazon. It is not an official Amazon program, so the term covers different models. Epic Global Inc. is an Amazon wholesale trade partner: we buy your inventory at a negotiated wholesale price, sell it as a 3P seller and, under our standard model, pay the advertising, marketplace fees and fulfillment on the stock we own. You keep your brand and Brand Registry.',
+      'An Amazon trade partner is a company a brand works with to sell its products on Amazon. It is not an official Amazon program, so the term covers different models. Epic Global Inc. is an Amazon wholesale trade partner, meaning an authorized Amazon reseller: we buy your inventory at a negotiated wholesale price, sell it as a 3P seller and, under our standard model, pay the advertising, marketplace fees and fulfillment on the stock we own. You keep your brand and Brand Registry.',
     learnMore: 'what-is-an-amazon-trade-partner',
   },
   {

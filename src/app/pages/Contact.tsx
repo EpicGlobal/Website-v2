@@ -41,7 +41,7 @@ export function Contact() {
                 Tell us about your brand and we&apos;ll reply by email within 2 to 4 business days.
               </p>
               <p className={`mt-4 text-base leading-7 ${BODY}`}>
-                Epic Global Inc. is a wholesale trade partner: we buy your inventory and sell it on Amazon, Walmart
+                Epic Global Inc. is a wholesale trade partner, meaning an authorized Amazon reseller: we buy your inventory and sell it on Amazon, Walmart
                 and other marketplaces.
               </p>
 

@@ -19,7 +19,7 @@ author: "Brexton Hansen"
 
 An Amazon trade partner is a company a brand works with to sell its products on Amazon. The phrase is a descriptive term that brands and sellers use, not an official Amazon designation or program, so it covers several different business models. The differences that matter most are who owns the inventory, who pays the costs of selling it, and who owns the brand.
 
-Epic Global Inc. is an Amazon wholesale trade partner. Under Epic's standard wholesale model, we buy a brand's inventory and fund the associated marketplace advertising, selling fees and fulfillment, and we sell it on Amazon as a third-party (3P) seller. The brand keeps ownership of its brand and its Brand Registry.
+Epic Global Inc. is an Amazon wholesale trade partner, meaning an authorized Amazon reseller. Under Epic's standard wholesale model, we buy a brand's inventory and fund the associated marketplace advertising, selling fees and fulfillment, and we sell it on Amazon as a third-party (3P) seller. The brand keeps ownership of its brand and its Brand Registry.
 
 ## What does an Amazon trade partner do?
 
