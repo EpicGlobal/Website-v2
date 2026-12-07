@@ -88,8 +88,8 @@ const MODEL_COLS = [
 ];
 const COMPARE: CompareRow[] = [
   {
-    q: 'Purchases inventory outright',
-    a: [{ sig: 'yes', text: 'Outright, at a negotiated price' }, { sig: 'no', text: 'No' }, { sig: 'yes', text: 'For resale' }, { sig: 'vary', text: 'Varies' }],
+    q: 'Buys your inventory',
+    a: [{ sig: 'yes', text: 'Yes, at a negotiated wholesale price' }, { sig: 'no', text: 'No' }, { sig: 'yes', text: 'For resale' }, { sig: 'vary', text: 'Varies' }],
   },
   {
     q: 'Funds ads, fees and fulfillment',
@@ -244,7 +244,7 @@ export const HOME_FAQ: { q: string; a: string; learnMore?: string }[] = [
   },
   {
     q: 'Will Epic buy my inventory?',
-    a: 'Yes. We buy it outright at a negotiated wholesale price, pay on agreed terms, and own it from then on.',
+    a: 'Yes. We buy it at a negotiated wholesale price, pay on agreed terms, and own it from then on.',
     learnMore: 'how-our-model-works',
   },
   {

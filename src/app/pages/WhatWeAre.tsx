@@ -66,7 +66,7 @@ const MODEL_LINES: { who: 'You' | 'Epic'; lead: string; body?: string }[] = [
 ];
 
 const STEPS = [
-  { title: 'Buy: We Purchase Your Inventory', body: 'Epic purchases inventory outright at a negotiated wholesale price and takes ownership of the products purchased.' },
+  { title: 'Buy: We Purchase Your Inventory', body: 'Epic purchases inventory at a negotiated wholesale price and takes ownership of the products purchased.' },
   { title: 'Sell: We Operate Your Marketplace Channel', body: 'Epic sells through its authorized third-party seller accounts, managing listings, pricing, inventory and fulfillment across approved marketplaces. Most fulfillment is handled through Amazon FBA. A dedicated team reads customer reviews and questions and updates partner listings.' },
   { title: 'Advertise: We Fund Marketplace Growth', body: 'Epic pays advertising, marketplace selling fees and fulfillment costs on the inventory it purchases.' },
   { title: 'Protect: We Monitor and Defend Your Brand', body: 'Epic monitors unauthorized offers, catalog issues and pricing activity, coordinating evidence-based reporting and appropriate enforcement through its Brand Protection Command Center.' },
@@ -123,7 +123,7 @@ export function WhatWeAre() {
         data={getWebPageSchema({
           name: 'Our Model',
           url: `${siteConfig.url}/our-model`,
-          description: "How Epic Global's wholesale model works: Epic purchases inventory outright, funds advertising, selling fees and fulfillment, and manages Amazon and international marketplace sales.",
+          description: "How Epic Global's wholesale model works: Epic purchases inventory, funds advertising, selling fees and fulfillment, and manages Amazon and international marketplace sales.",
         })}
       />
       {serviceSchemas.map((s) => (
@@ -142,7 +142,7 @@ export function WhatWeAre() {
             <div>
               <h1 className={`${H1} mb-6`}>Our wholesale trade partner model</h1>
               <p className={`${LEAD} mb-8`}>
-                Epic Global purchases inventory outright from established consumer brands and manages authorized marketplace sales across Amazon, Walmart and international markets. We fund advertising, selling fees and fulfillment for the inventory we buy. Brands retain ownership of their businesses and trademarks.
+                Epic Global purchases inventory from established consumer brands and manages authorized marketplace sales across Amazon, Walmart and international markets. We fund advertising, selling fees and fulfillment for the inventory we buy. Brands retain ownership of their businesses and trademarks.
               </p>
               <a href="#how-it-works" className={`text-base font-semibold underline-offset-4 hover:underline ${HEAD}`}>
                 How it works &darr;
@@ -294,7 +294,7 @@ export function WhatWeAre() {
               You keep the brand. <span className={`block sm:inline ${ACCENT}`}>Epic operates the channel.</span>
             </p>
             <p className={`relative mx-auto mt-4 max-w-2xl text-lg leading-relaxed ${BODY}`}>
-              Epic purchases inventory outright, funds marketplace operations and manages authorized Amazon sales under an
+              Epic purchases inventory, funds marketplace operations and manages authorized Amazon sales under an
               agreed channel strategy. Your business retains its trademarks, Brand Registry and distributor network.
             </p>
             <DsFlow className="relative mt-8 justify-center" />

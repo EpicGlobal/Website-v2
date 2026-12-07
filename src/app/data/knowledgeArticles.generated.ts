@@ -95,7 +95,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "inventory-purchase-model-explained",
     "title": "Inventory Purchase Model Explained",
-    "summary": "How our wholesale inventory purchase model works: we buy inventory outright, take ownership, and run retail operations across marketplaces.",
+    "summary": "How our wholesale inventory purchase model works: we buy inventory, take ownership, and run retail operations across marketplaces.",
     "category": "Model and Process",
     "pillar": "Buy",
     "type": "Answer Page",

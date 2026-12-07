@@ -212,7 +212,7 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
   ];
 
   const model = [
-    { icon: ShoppingCart, num: '01', title: 'We Buy', desc: 'We purchase your inventory outright at negotiated wholesale prices. You receive payment on agreed terms; Epic owns the inventory.', tagline: 'Sold to us. We own the stock.' },
+    { icon: ShoppingCart, num: '01', title: 'We Buy', desc: 'We purchase your inventory at negotiated wholesale prices. You receive payment on agreed terms; Epic owns the inventory.', tagline: 'Sold to us. We own the stock.' },
     { icon: Store, num: '02', title: 'We Sell', desc: 'We manage listings, pricing, inventory and fulfillment across authorized marketplaces, starting with Amazon.', tagline: 'One system. Every marketplace we sell on.' },
     { icon: Megaphone, num: '03', title: 'We Advertise', desc: 'We fund and manage marketplace advertising, optimizing campaigns for profitable sales, not simply higher spend.', tagline: 'We fund. We optimize.' },
     { icon: ShieldCheck, num: '04', title: 'We Protect', desc: 'Where applicable, we price at or above your MAP, monitor unauthorized sellers, document suspected violations and pursue appropriate enforcement.', tagline: 'Your brand. Our defense.' },
@@ -223,7 +223,7 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
       <StructuredData data={organizationSchema} />
       <StructuredData data={founderSchema} />
       <StructuredData data={websiteSchema} />
-      <StructuredData data={getWebPageSchema('Home', `${siteConfig.url}`, 'Top-tier Amazon wholesale trade partner and marketplace operator that purchases inventory outright and sells it on Amazon, Walmart, eBay, TikTok Shop, Temu and other international marketplaces')} />
+      <StructuredData data={getWebPageSchema('Home', `${siteConfig.url}`, 'Top-tier Amazon wholesale trade partner and marketplace operator that purchases inventory and sells it on Amazon, Walmart, eBay, TikTok Shop, Temu and other international marketplaces')} />
       <StructuredData data={getFAQPageSchema(HOME_FAQ.map((f) => ({ question: f.q, answer: f.a })), `${siteConfig.url}/`)} />
       {serviceSchemas.map((schema) => (
         <StructuredData key={schema['@id']} data={schema} />

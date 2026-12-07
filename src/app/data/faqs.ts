@@ -15,13 +15,13 @@ export const FAQS: Faq[] = [
   {
     question: 'What is an Amazon trade partner?',
     answer:
-      'An Amazon trade partner is a company a brand works with to sell its products on Amazon. It is not an official Amazon program, so the term covers different models. Epic Global Inc. is an Amazon wholesale trade partner: we buy your inventory outright at a negotiated wholesale price, sell it as a 3P seller and, under our standard model, pay the advertising, marketplace fees and fulfillment on the stock we own. You keep your brand and Brand Registry.',
+      'An Amazon trade partner is a company a brand works with to sell its products on Amazon. It is not an official Amazon program, so the term covers different models. Epic Global Inc. is an Amazon wholesale trade partner: we buy your inventory at a negotiated wholesale price, sell it as a 3P seller and, under our standard model, pay the advertising, marketplace fees and fulfillment on the stock we own. You keep your brand and Brand Registry.',
     learnMore: 'what-is-an-amazon-trade-partner',
   },
   {
     question: 'How is Epic Global different from an Amazon agency or aggregator?',
     answer:
-      'We\'re an alternative to both: a wholesale trade partner that operates, not an agency. We purchase inventory outright at negotiated wholesale prices and run end-to-end marketplace execution ourselves. Agencies advise and usually charge fees or retainers; we take ownership of inventory, cover operating expenses (ads, fees, fulfillment), and succeed only when your brand grows. Aggregators buy the brand itself; we buy inventory at negotiated wholesale prices, and you keep your brand, Brand Registry and listings. Our incentives are aligned from day one.',
+      'We\'re an alternative to both: a wholesale trade partner that operates, not an agency. We purchase inventory at negotiated wholesale prices and run end-to-end marketplace execution ourselves. Agencies advise and usually charge fees or retainers; we take ownership of inventory, cover operating expenses (ads, fees, fulfillment), and succeed only when your brand grows. Aggregators buy the brand itself; we buy inventory at negotiated wholesale prices, and you keep your brand, Brand Registry and listings. Our incentives are aligned from day one.',
     learnMore: 'why-epic-isnt-an-agency',
   },
   {
@@ -84,7 +84,7 @@ export const FAQS: Faq[] = [
   {
     question: "Will Epic buy my brand's inventory?",
     answer:
-      'Yes. Epic purchases inventory outright from approved brand partners at negotiated wholesale prices and takes ownership of the products purchased.',
+      'Yes. Epic purchases inventory from approved brand partners at negotiated wholesale prices and takes ownership of the products purchased.',
     learnMore: 'how-our-model-works',
   },
   {

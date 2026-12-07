@@ -19,7 +19,7 @@ author: "Brexton Hansen"
 
 An Amazon trade partner is a company a brand works with to sell its products on Amazon. The phrase is a descriptive term that brands and sellers use, not an official Amazon designation or program, so it covers several different business models. The differences that matter most are who owns the inventory, who pays the costs of selling it, and who owns the brand.
 
-Epic Global Inc. is an Amazon wholesale trade partner. Under Epic's standard wholesale model, we buy a brand's inventory outright and fund the associated marketplace advertising, selling fees and fulfillment, and we sell it on Amazon as a third-party (3P) seller. The brand keeps ownership of its brand and its Brand Registry.
+Epic Global Inc. is an Amazon wholesale trade partner. Under Epic's standard wholesale model, we buy a brand's inventory and fund the associated marketplace advertising, selling fees and fulfillment, and we sell it on Amazon as a third-party (3P) seller. The brand keeps ownership of its brand and its Brand Registry.
 
 ## What does an Amazon trade partner do?
 
@@ -83,7 +83,7 @@ Our [unauthorized seller monitoring workflow](/knowledge-base/unauthorized-selle
 
 ## How does Epic work as an Amazon trade partner?
 
-Epic's model has four parts: Buy, Sell, Advertise and Protect. Under the standard model, we buy the inventory outright, sell it as a 3P seller, fund the marketplace advertising, selling fees and fulfillment, and protect the brand within the limits above. [How our model works](/knowledge-base/how-our-model-works) explains each step.
+Epic's model has four parts: Buy, Sell, Advertise and Protect. Under the standard model, we buy the inventory, sell it as a 3P seller, fund the marketplace advertising, selling fees and fulfillment, and protect the brand within the limits above. [How our model works](/knowledge-base/how-our-model-works) explains each step.
 
 Amazon is our main marketplace, and Epic has been selling on Amazon since 2015. Epic sells in about 40 countries on Amazon, Walmart, Target, Kohl's, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region. Which marketplaces Epic runs, and how orders are fulfilled, differ by country.
 

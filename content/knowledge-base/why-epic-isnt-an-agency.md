@@ -105,7 +105,7 @@ Epic is a wholesale trade partner. We buy the inventory and run the marketplace 
 :::card
 ### BUY
 
-Epic purchases your inventory outright at negotiated wholesale prices, so stock that would sit in your warehouse becomes a wholesale sale.
+Epic purchases your inventory at negotiated wholesale prices, so stock that would sit in your warehouse becomes a wholesale sale.
 :::
 
 :::card
