@@ -1,27 +1,28 @@
 ---
-title: "Epic's Operational Process: A Deep Dive"
-seoTitle: "Epic's 4-Phase Marketplace Process"
+title: "How Epic Onboards and Runs a Brand on Amazon: Assess, Build, Execute, Scale"
+seoTitle: "How Epic Onboards and Runs Amazon Brands"
 summary: "A practical guide to Epic Global's four-phase wholesale marketplace process: Assess, Build, Execute and Scale, including what brands provide during onboarding."
 seoDescription: "See how Epic Global assesses, builds, executes and scales Amazon and international marketplace operations, including onboarding, advertising and reporting."
 category: "Library"
 type: "Deep Dive"
 difficulty: "Advanced"
-updated: 2026-11-17
+updated: 2026-12-07
 published: 2026-01-19
 publishOn:
 tags: ["operations", "process", "deep dive"]
 featured: false
 order: 28
 status: live-unreviewed
+author: "Gary Hasson"
 ---
 
-## How Epic Operates Marketplace Growth End to End
+## How does Epic run a brand's marketplace business?
 
-Epic Global Inc. is a wholesale trade partner and authorized Amazon reseller. We buy your inventory at a negotiated wholesale price, run the marketplace selling, pay the advertising, marketplace fees and fulfillment for the stock we own, and protect your brand. You keep your brand and Brand Registry. Our process has four phases: Assess, Build, Execute and Scale.
+Epic Global Inc. is a wholesale trade partner and authorized reseller that buys your inventory and sells it on Amazon and other leading marketplaces. We buy your inventory at a negotiated wholesale price, run the marketplace selling, under our standard model pay the advertising, marketplace fees and fulfillment for the stock we own, and protect your brand through our Brand Protection Command Center. You keep your brand and Brand Registry. Our process has four phases: Assess, Build, Execute and Scale.
 
 ::tagline[We buy it. You profit.™]
 
-## What are Epic's four phases?
+## What are the four phases of Epic's process?
 
 Our process follows four phases: Assess → Build → Execute → Scale. Each one gives us a consistent way to evaluate the opportunity, set up listings and workflows, run the marketplaces and expand where the numbers support it.
 
@@ -55,7 +56,7 @@ Our team sets the listing standards, pricing rules for our offers, ad workflows,
 ::::
 
 ::::step{number="03" title="Execute" note="Weekly Operating Cadence (Ongoing)"}
-Our marketplace team runs the work week over week: listings, ads, inventory and catalog health. You get a shared dashboard, monthly reports and quarterly business reviews.
+Our marketplace team runs the work week over week: listings, ads, inventory and catalog health. A dedicated team updates listings based on customer reviews and questions, and Epic's content studio produces listing images and video. You get a shared dashboard from day one, monthly reports and quarterly business reviews.
 
 #### Key Activities
 
@@ -65,12 +66,11 @@ Our marketplace team runs the work week over week: listings, ads, inventory and 
 - Inventory health checks and reorder triggers
 - Brand protection: monitoring offers and reporting violations
 - Performance reporting and stakeholder updates
-- Continuous improvement cycles
 :::
 ::::
 
 ::::step{number="04" title="Scale" note="Replicate Across Regions (timeline set per marketplace)"}
-Once a market is working, we bring the same framework to new marketplaces and regions. Launch timing depends on registration, compliance, product assets, inventory and marketplace setup.
+Once a market is working, we bring the same process to new marketplaces and regions. Epic sells in about 40 countries, on Amazon and the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, and Shopee and Lazada in Southeast Asia. Launch timing depends on registration, compliance, product assets, inventory and marketplace setup.
 
 #### Key Activities
 
@@ -80,11 +80,11 @@ Once a market is working, we bring the same framework to new marketplaces and re
 - Catalog deployment and adaptation
 - Phased rollout and launch sequencing
 - Region-specific performance tracking
-- Cross-region learnings and optimization
+- Applying what works in one region to the next
 :::
 ::::
 
-## What does Epic need from a brand?
+## What does Epic need from a brand to get started?
 
 To get started, we typically ask for four kinds of information. The exact documents and access depend on your marketplaces and products:
 
@@ -124,6 +124,20 @@ To get started, we typically ask for four kinds of information. The exact docume
 - Current fulfillment model clarity (FBA/FBM/3PL/Other)
 :::
 ::::
+
+## Frequently asked questions
+
+### What are the four phases of Epic's process?
+
+Assess, Build, Execute and Scale. Epic reviews the brand's catalog and performance, sets up listings and ads, runs the marketplaces week to week, then expands into new marketplaces and countries.
+
+### What reporting does a brand get?
+
+A shared dashboard from day one, monthly reports and quarterly business reviews.
+
+### Does the brand keep its Brand Registry?
+
+Yes. Equity is never a requirement. Under Epic's standard wholesale model, the brand keeps full ownership of its brand, trademarks and Brand Registry.
 
 ## Related Resources
 

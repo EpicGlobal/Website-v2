@@ -92,7 +92,7 @@ The [Sutera case study](/case-studies/sutera-amazon-fees-conversion-brand-defens
 
 ## Does the same model work outside the U.S.?
 
-Yes. Epic extends the same Buy, Sell, Advertise, Protect framework to international marketplaces through its teams and systems, so a brand doesn't rebuild its setup for each new market. Epic sells in about 40 countries, on Amazon and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, and Shopee and Lazada in Southeast Asia.
+Yes. Epic extends the same Buy, Sell, Advertise, Protect framework to international marketplaces through its teams and systems, so a brand doesn't rebuild its setup for each new market. Epic sells in about 40 countries, on Amazon and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, and Shopee and Lazada in Southeast Asia.
 
 ## Which brands is this model built for?
 

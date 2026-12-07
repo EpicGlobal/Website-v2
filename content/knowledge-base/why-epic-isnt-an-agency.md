@@ -1,12 +1,12 @@
 ---
-title: "The Incentive Trap: Why Epic Isn't an \"Agency\""
+title: "The Incentive Trap: Why Epic Isn't an Agency"
 seoTitle: "Wholesale Trade Partner vs Amazon Agency"
 seoDescription: "Amazon agency or wholesale trade partner? Compare who owns the inventory, who pays for ads and fees, and who is accountable for marketplace results."
 summary: "Compare Amazon agencies, distributors, Vendor Central and wholesale trade partners by inventory ownership, advertising costs and marketplace accountability."
 category: "Model and Process"
 type: "Answer Page"
 difficulty: "Operator"
-updated: 2026-11-17
+updated: 2026-12-07
 published: 2026-01-23
 publishOn:
 tags: ["model", "agency", "comparison", "incentives"]
@@ -15,15 +15,13 @@ order: 4
 status: live-unreviewed
 ---
 
-Agencies are usually paid a fee, such as a retainer, an hourly rate or a share of ad spend or sales, while the brand owns the inventory and pays for the ads and marketplace fees. A wholesale trade partner like Epic is an authorized Amazon reseller that buys the inventory at negotiated wholesale prices and pays the ads, marketplace fees and fulfillment on that stock itself, so it earns its margin when that inventory sells.
+Agencies are usually paid a fee, such as a retainer, an hourly rate or a share of ad spend or sales, while the brand owns the inventory and pays for the ads and marketplace fees. A wholesale trade partner like Epic, an authorized Amazon reseller, buys the inventory at negotiated wholesale prices and, under its standard model, pays the ads, marketplace fees and fulfillment on that stock itself, so it earns its margin when that inventory sells.
 
-Most brands evaluating marketplace partners run into the same problem: after the third discovery call, every pitch sounds identical. Everyone "scales Amazon." Everyone has a "proven playbook." Everyone promises control.
+Brands comparing marketplace partners often hear similar pitches from each one.
 
-The fastest way to cut through the noise is to stop comparing tactics and start comparing business models.
+The quickest way to compare them is by business model: who owns the stock, who pays the costs and how the partner gets paid.
 
-**Because the model determines the incentives. And the incentives shape the results.**
-
-## What types of Amazon partners are there?
+## What types of Amazon marketplace partners are there?
 
 Most partners fall into a few business models. Each one can be the right fit for a different brand; the differences are who owns the stock, who pays the costs, and how the partner gets paid.
 
@@ -39,9 +37,9 @@ Most partners fall into a few business models. Each one can be the right fit for
 **Epic is a marketplace operator that owns the stock it sells.** That's the difference between a partner paid to work on your channel and one that buys your inventory and earns only when it sells.
 :::
 
-## 1) Agencies: you own the stock and fund the bet
+## How do Amazon agencies work?
 
-Agencies are service providers. They sell work—listing projects, ad management, creative, SEO—through a retainer, hourly billing, a percentage of spend or sales, or a performance fee.
+Agencies are service providers. They sell work (listing projects, ad management, creative and SEO) through a retainer, hourly billing, a percentage of spend or sales, or a performance fee.
 
 Good agencies do valuable work. The limit is structural: they work on an account the brand owns, so inventory, pricing and budget decisions still sit with the brand.
 
@@ -64,10 +62,10 @@ Under a retainer or percentage-of-spend fee, the agency is paid for the work whe
 ::::
 
 :::callout
-**Epic is not a retainer-based agency.** We buy the inventory and run the channel ourselves.
+**Under our standard model, Epic is not a retainer-based agency.** We buy the inventory and run the channel ourselves.
 :::
 
-## 2) Distributors and Amazon 1P: cash for the inventory, less say over the shelf
+## How do distributors and Amazon 1P work?
 
 A distributor buys your inventory and resells it, which can help cash flow. With Amazon 1P (Vendor Central), Amazon itself is the buyer: it orders your stock and sets the retail price.
 
@@ -81,10 +79,10 @@ The tradeoffs brands often mention:
 :::
 
 :::callout
-**Epic buys inventory and stays involved after the sale.** Where applicable, Epic prices its own offers at or above your MAP. We run the listings and advertising, and you get a shared dashboard, monthly reports and quarterly business reviews.
+**Epic buys inventory and stays involved after the sale.** Where applicable, we price our offers at or above your MAP, run the listings and advertising, and you get a shared dashboard from day one, monthly reports and quarterly business reviews.
 :::
 
-## 3) Aggregators: they buy the company, not just the inventory
+## How are aggregators different?
 
 Aggregators buy brands outright and run them as part of a portfolio.
 
@@ -93,10 +91,10 @@ If you want to sell your business, an aggregator is one path.
 If you want to keep your business and still hand off marketplace operations, it isn't.
 
 :::callout
-**Our wholesale partnership doesn't require selling us your brand.** We don't take equity. You keep your company, your trademarks and your Brand Registry; we buy inventory to resell.
+**Equity is never a requirement.** Under our standard wholesale model, you keep full ownership of your brand, your trademarks and your Brand Registry, and we buy inventory to resell.
 :::
 
-## Buy, Sell, Advertise, Protect: how the model works
+## How does Epic's model work?
 
 Epic is a wholesale trade partner. We buy the inventory and run the marketplace business end to end.
 
@@ -105,32 +103,32 @@ Epic is a wholesale trade partner. We buy the inventory and run the marketplace 
 :::card
 ### BUY
 
-Epic purchases your inventory at negotiated wholesale prices, so stock that would sit in your warehouse becomes a wholesale sale.
+Epic buys your inventory at agreed wholesale prices and pays on agreed terms, so stock that would sit in your warehouse becomes a wholesale sale.
 :::
 
 :::card
 ### SELL
 
-We operate marketplaces end-to-end. Not just "management"—we run the operating cadence: catalog execution, pricing discipline, listing performance, and the system that keeps performance stable.
+We run the marketplaces end to end: catalog work, pricing, listing performance and the day-to-day work that keeps sales stable. A dedicated team also improves listings using customer reviews and questions.
 :::
 
 :::card
 ### ADVERTISE
 
-Epic covers the costs that normally make growth risky. We fund and manage the advertising and pay the marketplace fees and fulfillment. The ad spend and fees on inventory Epic owns are Epic's cost, not yours.
+Under Epic's standard model, Epic covers the costs that normally make growth risky. We fund and manage the advertising and pay the marketplace fees and fulfillment. The ad spend and fees on inventory Epic owns are Epic's cost, not yours.
 :::
 
 :::card
 ### PROTECT
 
-On the marketplaces we operate, we monitor unauthorized offers, document potential violations and pursue platform-approved enforcement where eligible. We monitor advertised prices against brand policies, manage Epic's own pricing under the agreement, use Amazon Transparency where you enroll, watch the Buy Box and your catalog, and send you brand protection reports.
+Through Epic's Brand Protection Command Center, on the marketplaces we operate, we monitor unauthorized offers, document potential violations and pursue platform-approved enforcement where eligible. We monitor advertised prices against brand policies, manage Epic's own pricing under the agreement, use Amazon Transparency where you enroll, watch the Buy Box and your catalog, and send you brand protection reports.
 :::
 
 :::callout
-This is the operator reality: when a partner carries the cost and the risk, it has every reason to be disciplined about what works.
+A partner that carries the cost and risk has a direct reason to spend carefully.
 :::
 
-## "How are we different from other big marketplace players?"
+## How is Epic different from other buy-and-sell operators?
 
 There are other buy-and-sell operators in the market, and some look similar at first glance. The best way to tell models apart is to ask a few questions about incentives and responsibility.
 
@@ -139,32 +137,44 @@ There are other buy-and-sell operators in the market, and some look similar at f
 
 #### 1) Who funds advertising?
 
-If you fund ads, you're still funding the risk. In Epic's model, Epic pays for the ads on the inventory it owns.
+If you fund ads, you're still funding the risk. Under Epic's standard model, Epic pays for the ads on the inventory it owns.
 
 #### 2) Who owns execution end-to-end?
 
-Do you still coordinate agencies, freelancers, and internal approvals—or does one operator run the channel?
+Do you still coordinate agencies, freelancers, and internal approvals, or does one operator run the channel?
 
 #### 3) Is there a retainer or fixed fee?
 
-A monthly agency fee is paid even when sales are slow. Epic charges no retainer: we buy the inventory on agreed terms and earn our margin when it sells.
+A monthly agency fee is paid even when sales are slow. Under Epic's standard wholesale model, Epic charges no retainer: we buy the inventory on agreed terms and earn our margin when it sells.
 
 #### 4) What happens when sales slow?
 
 Does the partner still get paid the same, or does it share the downside?
-
-:::callout
-The answers show the real model fast.
-:::
 ::::
 
-## What's the difference, in short?
+## Frequently asked questions
 
-Choosing a marketplace partner isn't just hiring help. It's choosing an incentive structure.
+### Is Epic an Amazon agency?
+
+No. Under its standard wholesale model, Epic buys the brand's inventory and sells it from its own seller accounts, with no retainer.
+
+### Does Epic require equity in my brand?
+
+No. Equity is never a requirement. Under Epic's standard wholesale model, the brand keeps full ownership of its company, trademarks and Brand Registry.
+
+### Who pays for advertising?
+
+Under Epic's standard model, Epic pays for the ads on the inventory it buys.
+
+### What reporting do brands get?
+
+A shared dashboard from day one, monthly reports and quarterly business reviews.
+
+## What is Epic, and what isn't it?
 
 :::::grid
 ::::warning
-### Epic is not:
+### Under our standard model, Epic is not:
 
 :::warnings
 - a retainer-based agency
@@ -177,8 +187,8 @@ Choosing a marketplace partner isn't just hiring help. It's choosing an incentiv
 ### Epic is:
 
 :::checks
-- a top-tier Amazon [wholesale trade partner](/knowledge-base/what-is-epic-global-inc) that buys your inventory and also sells on Walmart and international marketplaces
-- we buy the inventory, run the channel, pay for the ads and fees, and earn when your products sell
+- an Amazon-first [wholesale trade partner](/knowledge-base/what-is-epic-global-inc) that buys your inventory and also sells on Walmart, Target, Kohl's, TikTok Shop, Facebook Marketplace and the leading marketplaces in about 40 countries
+- we buy the inventory, run the channel, pay for the ads and fees under our standard model, and earn when your products sell
 :::
 ::::
 :::::

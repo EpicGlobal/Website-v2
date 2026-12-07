@@ -74,14 +74,14 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "why-epic-isnt-an-agency",
-    "title": "The Incentive Trap: Why Epic Isn't an \"Agency\"",
+    "title": "The Incentive Trap: Why Epic Isn't an Agency",
     "seoTitle": "Wholesale Trade Partner vs Amazon Agency",
     "summary": "Compare Amazon agencies, distributors, Vendor Central and wholesale trade partners by inventory ownership, advertising costs and marketplace accountability.",
     "seoDescription": "Amazon agency or wholesale trade partner? Compare who owns the inventory, who pays for ads and fees, and who is accountable for marketplace results.",
     "category": "Model and Process",
     "type": "Answer Page",
     "difficulty": "Operator",
-    "lastUpdated": "November 17, 2026",
+    "lastUpdated": "December 7, 2026",
     "published": "2026-01-23",
     "tags": [
       "model",
@@ -156,7 +156,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "catalog-hygiene-what-it-is-why-it-matters",
-    "title": "What Is Amazon Catalog Hygiene and Why Does It Matter?",
+    "title": "What Is Catalog Hygiene on Amazon, and Why Does It Matter?",
     "seoTitle": "Amazon Catalog Hygiene: Why It Matters",
     "summary": "Catalog hygiene is the disciplined habit of keeping product data clean, consistent, and current across every SKU and marketplace.",
     "seoDescription": "Catalog hygiene means keeping product data clean, consistent and current on every SKU and marketplace. Here is why it protects Amazon sales and how to keep it.",
@@ -169,7 +169,7 @@ export const generatedArticles: KnowledgeArticle[] = [
     ],
     "type": "Answer Page",
     "difficulty": "Intro",
-    "lastUpdated": "November 5, 2026",
+    "lastUpdated": "December 7, 2026",
     "published": "2026-01-23",
     "tags": [
       "catalog",
@@ -454,15 +454,15 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "kpi-glossary",
-    "title": "Marketplace KPI Glossary: Definitions and Formulas",
-    "seoTitle": "Marketplace KPI Glossary and Formulas",
+    "title": "Amazon KPI Glossary: CTR, ACoS, TACoS, ROAS and Conversion Rate Explained",
+    "seoTitle": "Amazon KPI Glossary: ACoS, TACoS, ROAS",
     "summary": "Definitions and calculation methods for key marketplace performance metrics.",
     "seoDescription": "Plain definitions, formulas and how to read the marketplace KPIs that matter: CTR, CPC, ACoS, ROAS, TACoS, conversion rate, organic sales share and more.",
     "category": "Data and Reporting",
     "pillar": "Sell",
     "type": "Glossary",
     "difficulty": "Intro",
-    "lastUpdated": "November 30, 2026",
+    "lastUpdated": "December 7, 2026",
     "published": "2026-01-23",
     "tags": [
       "kpi",
@@ -696,14 +696,14 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "epic-operational-process",
-    "title": "Epic's Operational Process: A Deep Dive",
-    "seoTitle": "Epic's 4-Phase Marketplace Process",
+    "title": "How Epic Onboards and Runs a Brand on Amazon: Assess, Build, Execute, Scale",
+    "seoTitle": "How Epic Onboards and Runs Amazon Brands",
     "summary": "A practical guide to Epic Global's four-phase wholesale marketplace process: Assess, Build, Execute and Scale, including what brands provide during onboarding.",
     "seoDescription": "See how Epic Global assesses, builds, executes and scales Amazon and international marketplace operations, including onboarding, advertising and reporting.",
     "category": "Library",
     "type": "Deep Dive",
     "difficulty": "Advanced",
-    "lastUpdated": "November 17, 2026",
+    "lastUpdated": "December 7, 2026",
     "published": "2026-01-19",
     "tags": [
       "operations",
@@ -712,6 +712,7 @@ export const generatedArticles: KnowledgeArticle[] = [
     ],
     "featured": false,
     "status": "live-unreviewed",
+    "author": "Gary Hasson",
     "hasContent": true
   },
   {

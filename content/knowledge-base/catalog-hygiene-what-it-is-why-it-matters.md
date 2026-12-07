@@ -1,5 +1,5 @@
 ---
-title: "What Is Amazon Catalog Hygiene and Why Does It Matter?"
+title: "What Is Catalog Hygiene on Amazon, and Why Does It Matter?"
 seoTitle: "Amazon Catalog Hygiene: Why It Matters"
 seoDescription: "Catalog hygiene means keeping product data clean, consistent and current on every SKU and marketplace. Here is why it protects Amazon sales and how to keep it."
 summary: "Catalog hygiene is the disciplined habit of keeping product data clean, consistent, and current across every SKU and marketplace."
@@ -8,7 +8,7 @@ pillar: "Sell"
 marketplace: ["Amazon", "Walmart", "eBay"]
 type: "Answer Page"
 difficulty: "Intro"
-updated: 2026-11-05
+updated: 2026-12-07
 published: 2026-01-23
 publishOn:
 tags: ["catalog", "hygiene", "data quality", "listings"]
@@ -19,18 +19,18 @@ status: live-unreviewed
 
 ## What is catalog hygiene?
 
-Catalog hygiene is the disciplined habit of keeping product data clean, consistent, and current across every SKU and marketplace. When it's done well, listings stay stable, ads behave predictably, and growth becomes repeatable instead of a never-ending cycle of reactive fixes.
+Catalog hygiene is the disciplined habit of keeping product data clean, consistent, and current across every SKU and marketplace. When it's done well, listings stay stable, ads perform predictably, and the team spends less time fixing problems after they happen.
 
-Think of catalog hygiene like routine maintenance on an engine. You can skip it for a while, but the cost shows up later — usually at the worst possible time: during a launch, a promotion, or a period of scaling.
+Skipping it saves time for a while, but the cost usually shows up during a launch, a promotion or a period of fast growth.
 
-The bar keeps rising. Marketplaces and shopping assistants increasingly rely on structured product data to interpret what you sell and who it's for. If your data is inconsistent, incomplete, or drifting, performance doesn't just plateau — it becomes unstable.
+Marketplaces and AI shopping assistants, such as Amazon's Rufus, rely on structured product data to interpret what you sell and who it's for. If your data is inconsistent, incomplete, or drifting, performance becomes unstable.
 
-## The core components of catalog hygiene
+## What are the parts of catalog hygiene?
 
 :::card
 ### Structural integrity
 
-Titles, bullets, descriptions, and enhanced content follow a consistent structure and brand hierarchy. The goal is clarity — for customers and for marketplace indexing.
+Titles, bullets, descriptions, and enhanced content follow a consistent structure and brand hierarchy. The goal is clarity for customers and for marketplace indexing.
 :::
 
 :::card
@@ -48,18 +48,18 @@ Images and videos meet current marketplace requirements and render correctly acr
 :::card
 ### Relationship mapping
 
-Variation structures are correct and resilient — no orphaned children, broken parents, or themes that no longer work. Amazon announced removal of "irrelevant or redundant" variation themes from templates between September 2 and November 30, 2025, and marked impacted themes as "Deprecated: Do Not Use."
+Variation structures are correct, with no orphaned children, broken parents, or themes that no longer work. Between September 2 and November 30, 2025, Amazon removed variation themes marked "Deprecated: Do Not Use" from its product templates, after narrowing the change to themes with no sales in the previous 12 months.
 :::
 
 :::card
 ### Change control
 
-Edits are documented, versioned, and reversible. Catalogs don't fail because someone made one bad change — they fail because nobody can track what changed, why it changed, and how to roll it back.
+Edits are documented, versioned, and reversible. Catalogs usually break down when nobody can track what changed, why it changed and how to roll it back.
 :::
 
-## Why does catalog hygiene matter?
+## Why does catalog hygiene matter for Amazon sales?
 
-The "boring stuff" drives outsized results because everything else depends on it.
+Search, conversion, ads and account health all depend on clean product data.
 
 | Area | What hygiene improves | What happens when hygiene is weak |
 |---|---|---|
@@ -68,9 +68,9 @@ The "boring stuff" drives outsized results because everything else depends on it
 | Ad efficiency | Stable listing signals help campaigns scale more predictably | Volatile performance, wasted spend, messy targeting |
 | Account health | Fewer suppressions and avoidable policy issues | Fire drills, downtime, and constant rework |
 
-## The Epic methodology: a simple operating loop
+## How does Epic manage catalog hygiene?
 
-Catalog hygiene isn't a quarterly cleanup. It's a weekly operating discipline, part of the Execute phase in [Epic's operational process](/knowledge-base/epic-operational-process).
+Epic checks catalogs every week as part of the Execute phase in [Epic's operational process](/knowledge-base/epic-operational-process). A dedicated team also updates listings based on customer reviews and questions, and Epic's content studio produces listing images and video.
 
 :::card
 ### 1) Baseline audit
@@ -90,13 +90,13 @@ Every meaningful change gets:
 - and a rollback path
 :::
 
-Treat marketplaces as volatile environments — because they are.
+Marketplaces change their rules often, so every change needs a way back.
 ::::
 
 ::::card
 ### 3) Weekly QA cadence
 
-Proactive checks beat reactive alerts:
+Each week the team checks:
 
 :::checks
 - variation integrity (parents/children intact, themes valid)
@@ -112,14 +112,14 @@ Proactive checks beat reactive alerts:
 Fix patterns category-wide using bulk operations and repeatable rules, not one-off portal edits. The goal is fewer regressions and less "randomness" in performance.
 :::
 
-## Operator-grade checklist (aim for 95%+)
+## What should a catalog hygiene checklist include?
 
 ::::callout
 ### Content
 
 :::checks
 - Consistent structure and tone across the catalog
-- No keyword stuffing — readable first, indexable second
+- No keyword stuffing: readable first, indexable second
 - Titles render cleanly on mobile
 :::
 ::::
@@ -174,8 +174,22 @@ Fix patterns category-wide using bulk operations and repeatable rules, not one-o
 :::
 ::::
 
-## Summary
+## Frequently asked questions
 
-Catalog hygiene is not glamorous, but it's one of the few levers that improves search, conversion, advertising efficiency, and account stability at the same time. In 2026, the brands that scale cleanly aren't doing "more hacks" — they're running tighter systems.
+### How often should a brand check its Amazon catalog?
+
+Weekly. Marketplace updates and template changes can alter listings without warning.
+
+### What are Amazon's image requirements?
+
+Amazon accepts images from 500 to 10,000 pixels on the longest side and recommends 1,000 pixels or more so shoppers can zoom.
+
+### Does Epic manage catalog hygiene for partner brands?
+
+Yes. It's part of the weekly work Epic does on the listings it sells.
+
+## How do you measure the results?
+
+Catalog hygiene affects search, conversion, ad efficiency and account health at the same time.
 
 To measure the effect, track conversion and suppressed listings with the definitions in the [Marketplace KPI Glossary](/knowledge-base/kpi-glossary). For the terms used here (ASIN, variation, Buy Box), see the [Amazon and Marketplace Glossary](/knowledge-base/amazon-marketplace-glossary).

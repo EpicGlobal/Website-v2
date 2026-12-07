@@ -1,13 +1,13 @@
 ---
-title: "Marketplace KPI Glossary: Definitions and Formulas"
-seoTitle: "Marketplace KPI Glossary and Formulas"
+title: "Amazon KPI Glossary: CTR, ACoS, TACoS, ROAS and Conversion Rate Explained"
+seoTitle: "Amazon KPI Glossary: ACoS, TACoS, ROAS"
 summary: "Definitions and calculation methods for key marketplace performance metrics."
 seoDescription: "Plain definitions, formulas and how to read the marketplace KPIs that matter: CTR, CPC, ACoS, ROAS, TACoS, conversion rate, organic sales share and more."
 category: "Data and Reporting"
 pillar: "Sell"
 type: "Glossary"
 difficulty: "Intro"
-updated: 2026-11-30
+updated: 2026-12-07
 published: 2026-01-23
 publishOn:
 tags: ["kpi", "metrics", "glossary", "definitions"]
@@ -16,15 +16,13 @@ order: 18
 status: live-unreviewed
 ---
 
-## The Marketplace KPI Glossary
-
-::tagline[Definitions, calculations, and tactical interpretation]
+## What are the key Amazon marketplace KPIs?
 
 The key marketplace advertising KPIs are click-through rate (CTR), cost per click (CPC), advertising cost of sale (ACoS), return on ad spend (ROAS) and total advertising cost of sales (TACoS). Together with conversion rate (CVR), they show whether ad spend buys relevant traffic and whether that traffic turns into profitable sales.
 
-KPIs are only useful if the whole team is using the same math to make decisions. This glossary covers the core metrics of marketplace operations, how to calculate them, and—more importantly—what they're trying to tell you. For the Amazon and wholesale terms behind these numbers (ASIN, Buy Box, 1P and 3P), see the [Amazon and Marketplace Glossary](/knowledge-base/amazon-marketplace-glossary).
+This glossary defines the metrics used to run an Amazon and marketplace business, gives the formula for each, and explains what a change in each one usually means. Epic tracks these metrics for every managed brand in a shared dashboard and in monthly reports. For the Amazon and wholesale terms behind these numbers (ASIN, Buy Box, 1P and 3P), see the [Amazon and Marketplace Glossary](/knowledge-base/amazon-marketplace-glossary).
 
-## 1) Which advertising KPIs matter most?
+## Which metrics measure traffic and ad efficiency?
 
 These metrics tell you how well you're "buying" attention and whether that attention is relevant.
 
@@ -35,7 +33,7 @@ These metrics tell you how well you're "buying" attention and whether that atten
 
 :accent[What it tells you:] Are you winning the click on the search shelf?
 
-:accent[Operator note:] CTR is usually driven by your main image, price, reviews, title, and query relevance. Low CTR typically means you're showing up for the wrong searches—or your shelf presentation isn't competitive.
+:accent[Operator note:] CTR is usually driven by your main image, price, reviews, title, and query relevance. Low CTR typically means you're showing up for the wrong searches, or your main image, price or title isn't competitive.
 
 ::::
 
@@ -46,7 +44,7 @@ These metrics tell you how well you're "buying" attention and whether that atten
 
 :accent[What it tells you:] The cost of a "shop visit."
 
-:accent[Operator note:] High CPC is only "bad" if your conversion and margin can't support it. Premium categories often have high CPC and still print money if CVR and contribution margin are strong.
+:accent[Operator note:] High CPC is only "bad" if your conversion and margin can't support it. Premium categories often have high CPC and stay profitable when conversion and contribution margin are strong.
 :::
 
 :::card
@@ -66,7 +64,7 @@ These metrics tell you how well you're "buying" attention and whether that atten
 
 :accent[What it tells you:] The inverse of ACoS; "How many dollars came back per dollar spent."
 
-:accent[Operator note:] ROAS is easier for exec teams to read quickly. Just don't let it become the only metric—ROAS can look "great" while total sales stagnate.
+:accent[Operator note:] ROAS is easier for exec teams to read quickly. Don't let it become the only metric: ROAS can look strong while total sales stay flat.
 :::
 
 ::::card
@@ -74,14 +72,12 @@ These metrics tell you how well you're "buying" attention and whether that atten
 
 :accent[Calculation:] Ad Spend ÷ Total Sales × 100
 
-:accent[What it tells you:] Whether advertising is helping the entire business grow—or just replacing organic sales you used to get for free.
+:accent[What it tells you:] Whether advertising is growing the whole business, or only replacing organic sales you used to get for free.
 
 :accent[Operator note:] If TACoS rises while total sales stay flat, you're often buying back demand (organic rank slipped, competition increased, or branded defense is failing).
 
 :::callout
-:small[**Typical ranges:**\
-Mature listings: ~8–12%\
-Launch/expansion: ~15–20%]
+:small[Epic's working ranges depend on the brand's archetype and business model. As a starting point, mature listings usually run about 8 to 12%, and launches or expansions about 15 to 20%.]
 :::
 ::::
 
@@ -128,7 +124,7 @@ Launch/expansion: ~15–20%]
 :accent[What it tells you:] Whether ads are acquiring new customers or recycling existing demand.
 :::
 
-## 2) Which conversion KPIs matter?
+## Which metrics measure conversion and listing performance?
 
 Once a shopper lands on the page, these metrics track your ability to close the deal. Weak conversion often starts with messy product data; [catalog hygiene](/knowledge-base/catalog-hygiene-what-it-is-why-it-matters) covers how to fix it.
 
@@ -150,7 +146,7 @@ Once a shopper lands on the page, these metrics track your ability to close the 
 :accent[Tactical interpretation:]
 
 :::checks
-- 10–15%+ often indicates strong product-market fit and a solid listing
+- 10–15% or higher often indicates strong product-market fit and a solid listing (Epic's rule of thumb; category averages vary)
 - 5–10% can be workable but usually has obvious upside
 - <5% usually indicates a leak: price, reviews, images, variation confusion, trust issues, or mobile rendering problems
 :::
@@ -183,7 +179,7 @@ Once a shopper lands on the page, these metrics track your ability to close the 
 
 :accent[Definition:] The % of page views where your offer owned the Buy Box/Featured Offer.
 
-:accent[Operator note:] If this drops below ~95%, you have a system leak (pricing wars, unauthorized sellers, inventory issues). It also kneecaps ad performance.
+:accent[Operator note:] If this drops below about 95% (Epic's working threshold), look for a cause (pricing wars, unauthorized sellers, inventory issues). It also hurts ad performance, since Sponsored Products ads generally show only when you hold the Featured Offer.
 :::
 
 :::card
@@ -197,7 +193,7 @@ Once a shopper lands on the page, these metrics track your ability to close the 
 :::
 
 :::card
-### Listing Health Score (internal KPI)
+### Listing Health Score (Epic internal KPI)
 
 :accent[Definition:] A structured score for the listing's readiness and quality (content, images, attributes, variations, compliance, reviews).
 
@@ -206,9 +202,9 @@ Once a shopper lands on the page, these metrics track your ability to close the 
 :accent[Operator note:] The goal is a weekly cadence where health scores don't drift.
 :::
 
-## 3) Which profitability KPIs matter?
+## Which metrics measure profitability?
 
-Revenue is vanity; margin keeps the lights on.
+Revenue shows size; margin shows whether the business makes money.
 
 ::::card
 ### Contribution Margin (the North Star)
@@ -222,7 +218,7 @@ Revenue − (COGS + Marketplace Fees + Fulfillment/Shipping + Ad Spend + Returns
 :accent[Operator note:] Many "top sellers" are unprofitable once ads and returns are included. Contribution margin prevents you from celebrating growth you're paying for.
 
 :::callout
-:small[**Healthy target (varies):** ~20–30%+ contribution after variable costs.]
+:small[**Epic's working target:** about 20 to 30% or more after variable costs, depending on the brand's archetype and category.]
 :::
 ::::
 
@@ -241,7 +237,7 @@ Revenue − (COGS + Marketplace Fees + Fulfillment/Shipping + Ad Spend + Returns
 
 :accent[Definition:] Profit after all costs (fixed + variable).
 
-:accent[Why it matters:] Executive truth metric, but less actionable daily than contribution margin.
+:accent[Why it matters:] It's the number leadership reports on, but it's less useful for daily decisions than contribution margin.
 :::
 
 :::card
@@ -259,7 +255,7 @@ Revenue − (COGS + Marketplace Fees + Fulfillment/Shipping + Ad Spend + Returns
 
 :accent[Definition:] Expected total profit from a customer over time.
 
-:accent[Operator note:] Marketplace data often limits LTV visibility. If you can't measure it, don't pretend you can—use repeat purchase rate proxies instead.
+:accent[Operator note:] Marketplace data often limits LTV visibility. If you can't measure it, use repeat purchase rate as a stand-in.
 :::
 
 :::card
@@ -269,7 +265,7 @@ Revenue − (COGS + Marketplace Fees + Fulfillment/Shipping + Ad Spend + Returns
 
 :accent[What it tells you:] Whether your offer is priced competitively.
 
-:accent[Operator note:] When CVR drops, price index is one of the first checks—especially if reviews are stable.
+:accent[Operator note:] When CVR drops, price index is one of the first checks, especially if reviews are stable.
 :::
 
 :::card
@@ -298,7 +294,7 @@ Revenue − (COGS + Marketplace Fees + Fulfillment/Shipping + Ad Spend + Returns
 :accent[Operator note:] High returns often mean the listing is overselling, unclear, or the variation structure is confusing.
 :::
 
-## 4) Which inventory KPIs matter?
+## Which metrics measure inventory health?
 
 These metrics protect you from stockouts, overstock, and cash drag.
 
@@ -319,7 +315,7 @@ These metrics protect you from stockouts, overstock, and cash drag.
 
 :accent[What it tells you:] Are you moving inventory at a healthy pace?
 
-:accent[Operator note:] Low sell-through creates storage fee drag and dead stock. Extremely high sell-through can mean you're flirting with stockouts.
+:accent[Operator note:] Low sell-through creates storage fee drag and dead stock. Extremely high sell-through can mean a stockout is close.
 :::
 
 :::card
@@ -329,12 +325,12 @@ These metrics protect you from stockouts, overstock, and cash drag.
 
 :accent[What it tells you:] How efficiently you're using cash.
 
-:accent[Operator note:] High turnover is great—until it becomes constant stockouts.
+:accent[Operator note:] High turnover is good until it causes repeated stockouts.
 :::
 
-## 5) Metric relationships (the diagnostic guide)
+## What does it mean when two metrics move together?
 
-The most valuable insights come from how metrics move together.
+Reading two metrics together usually tells you more than either one alone.
 
 :::card
 ### If you see High CTR + Low CVR
@@ -376,8 +372,22 @@ You're spending more to maintain the same result. Something is stealing your "fr
 Demand is softening or competition increased. Consider pricing, positioning, offer stack, and whether the listing needs a refresh.
 :::
 
-## Common pitfall: the blended trap
+## Why shouldn't you rely on account-wide averages?
 
 :::warning
-Account-wide averages hide structural problems. A 10% TACoS can look great if one hero SKU runs at 2% while five laggard SKUs sit at 40%. Always review KPIs at the SKU, category, and keyword level before making "portfolio" decisions.
+Account-wide averages hide structural problems. A 10% TACoS can look fine when one top SKU runs at 2% and five weaker SKUs sit at 40%. Always review KPIs at the SKU, category, and keyword level before making portfolio-wide decisions.
 :::
+
+## Frequently asked questions
+
+### What's the difference between ACoS and TACoS?
+
+ACoS divides ad spend by ad-attributed sales. TACoS divides ad spend by total sales, so it shows whether ads are growing the whole business.
+
+### What is a good TACoS on Amazon?
+
+It depends on the brand's archetype and business model. As a starting point, Epic works to about 8 to 12% for mature listings and 15 to 20% during a launch.
+
+### Which metric matters most?
+
+Contribution margin, because it shows what's left after ads, fees, fulfillment and returns.
