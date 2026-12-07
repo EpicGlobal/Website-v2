@@ -131,10 +131,10 @@ export const caseStudies: readonly CaseStudy[] = [
       result: 'Lower FBA fees on 18 of 21 products, +21% conversion in successful A/B tests, and branded search won back.',
     },
     metrics: [
-      { value: '18/21', label: 'Products with lower FBA fees', note: 'Average fee change -2.9%', basis: 'measured' },
-      { value: '+21%', label: 'Conversion lift', note: 'Average of the 6 successful A/B tests', basis: 'measured' },
-      { value: '6/6', label: 'Sutera products on its branded search', note: 'Plus a Sutera Sponsored Brand ad', basis: 'measured' },
-      { value: '+11 weeks', label: 'Of demand a year', note: 'Based on the conversion lift', basis: 'estimate' },
+      { value: '18 of 21', label: 'Products now pay lower FBA fees', note: 'Average fee change across the catalog: -2.9%', basis: 'measured' },
+      { value: '+21%', label: 'More shoppers buying', note: 'Average conversion lift of the 6 winning listing tests (e.g. 10.0% to 12.1%)', basis: 'measured' },
+      { value: '6 of 6', label: 'Products show up when shoppers search "Sutera"', note: 'Plus a Sutera Sponsored Brand ad at the top', basis: 'measured' },
+      { value: '+11 weeks', label: 'Of extra sales a year', note: 'Estimate: 21% more buyers from the same traffic on the tested products is about 11 extra weeks of sales', basis: 'estimate' },
     ],
     challenges: [
       {
