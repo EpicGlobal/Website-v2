@@ -8,6 +8,7 @@ import {
   GOOGLE_ADS_ID,
   GOOGLE_ADS_PRIMARY_CONVERSION_ID,
   GOOGLE_ANALYTICS_ID,
+  HUBSPOT_PORTAL_ID,
   LINKEDIN_PARTNER_ID,
   META_PIXEL_ID,
 } from '@/site/analytics-config';
@@ -87,6 +88,11 @@ export function ConsentManagedTracking() {
           fbq('track', 'PageView');
         `}
       </Script>
+      <Script
+        id="hs-script-loader"
+        src={`https://js-na2.hs-scripts.com/${HUBSPOT_PORTAL_ID}.js`}
+        strategy="afterInteractive"
+      />
       {hasLinkedInPartnerId ? (
         <Script id="consented-linkedin-insight" strategy="afterInteractive">
           {`

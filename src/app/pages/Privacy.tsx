@@ -188,7 +188,7 @@ export function Privacy() {
 
               <PolicySection number={9} title="Cookies and Similar Technologies">
                 <p>We use cookies, pixels, local storage, session storage, and similar technologies for essential operation, authentication, security, preferences, analytics, performance measurement, error diagnosis, lead attribution, advertising measurement, and conversion reporting.</p>
-                <p>Essential technologies support security, authentication, requested forms, fraud prevention, preferences, and core website operation. We do not load optional Google Analytics and Ads, Meta Pixel, or LinkedIn Insight tracking until a visitor allows analytics and advertising technologies. A visitor may reject those technologies, change the choice through <a href="/privacy-choices" className={policyLinkClassName}>Your Privacy Choices</a>, or use Global Privacy Control. The saved website choice generally remains in that browser for one year.</p>
+                <p>Essential technologies support security, authentication, requested forms, fraud prevention, preferences, and core website operation. We do not load optional Google Analytics and Ads, Meta Pixel, LinkedIn Insight, or HubSpot tracking until a visitor allows analytics and advertising technologies. A visitor may reject those technologies, change the choice through <a href="/privacy-choices" className={policyLinkClassName}>Your Privacy Choices</a>, or use Global Privacy Control. The saved website choice generally remains in that browser for one year.</p>
               </PolicySection>
 
               <PolicySection number={10} title="Data Retention">

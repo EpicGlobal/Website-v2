@@ -39,7 +39,7 @@ export function readPrivacyPreference(): PrivacyPreference {
 
 function clearFirstPartyTrackingCookies() {
   if (typeof document === 'undefined') return;
-  const names = ['_ga', '_gid', '_gat', '_gcl_au', '_fbp', 'li_gc', 'AnalyticsSyncHistory'];
+  const names = ['_ga', '_gid', '_gat', '_gcl_au', '_fbp', 'li_gc', 'AnalyticsSyncHistory', '__hstc', '__hssc', '__hssrc', 'hubspotutk'];
   const hostname = window.location.hostname;
   const domains = ['', hostname, `.${hostname}`, '.epicglobalinc.com'];
 
