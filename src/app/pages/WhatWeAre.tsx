@@ -67,9 +67,9 @@ const MODEL_LINES: { who: 'You' | 'Epic'; lead: string; body?: string }[] = [
 
 const STEPS = [
   { title: 'Buy: We Purchase Your Inventory', body: 'Epic purchases inventory outright at a negotiated wholesale price and takes ownership of the products purchased.' },
-  { title: 'Sell: We Operate Your Marketplace Channel', body: 'Epic sells through its authorized third-party seller accounts, managing listings, pricing, inventory and fulfillment across approved marketplaces. Most fulfillment is handled through Amazon FBA.' },
+  { title: 'Sell: We Operate Your Marketplace Channel', body: 'Epic sells through its authorized third-party seller accounts, managing listings, pricing, inventory and fulfillment across approved marketplaces. Most fulfillment is handled through Amazon FBA. A dedicated team reads customer reviews and questions and updates partner listings.' },
   { title: 'Advertise: We Fund Marketplace Growth', body: 'Epic pays advertising, marketplace selling fees and fulfillment costs on the inventory it purchases.' },
-  { title: 'Protect: We Monitor and Defend Your Brand', body: 'Epic monitors unauthorized offers, catalog issues and pricing activity, coordinating evidence-based reporting and appropriate enforcement.' },
+  { title: 'Protect: We Monitor and Defend Your Brand', body: 'Epic monitors unauthorized offers, catalog issues and pricing activity, coordinating evidence-based reporting and appropriate enforcement through its Brand Protection Command Center.' },
   { title: 'Report: You Stay Informed', body: 'Brand partners have a shared dashboard, receive monthly reporting and participate in quarterly business reviews.' },
 ];
 
