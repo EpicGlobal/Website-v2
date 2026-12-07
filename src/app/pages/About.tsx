@@ -91,7 +91,7 @@ export function About() {
     '@type': 'AboutPage',
     name: 'About Epic Global Inc.',
     url: `${siteConfig.url}/about`,
-    description: "Epic Global Inc. is a top-tier Amazon wholesale trade partner (an authorized Amazon reseller) led by Glen Jensen: we buy brands' inventory at negotiated wholesale prices and sell it on Amazon, plus Walmart and international marketplaces, paying for the advertising, fees and fulfillment.",
+    description: "Epic Global Inc. is a top-tier Amazon wholesale trade partner and authorized reseller led by Glen Jensen: we buy brands' inventory at negotiated wholesale prices and sell it on Amazon, plus Walmart and international marketplaces, paying for the advertising, fees and fulfillment.",
     mainEntity: organizationRef,
   });
 
@@ -115,7 +115,7 @@ export function About() {
             A founder-led wholesale trade partner for global marketplaces
           </p>
           <p className={`text-lg sm:text-xl leading-relaxed max-w-3xl mb-12 ${BODY}`}>
-            Epic Global Inc. is a wholesale trade partner, meaning an authorized Amazon reseller, based in Lindon, Utah, building partnerships on Amazon since 2015. It purchases inventory from established brands and sells it on Amazon, Walmart and international marketplaces. Brand owners keep their businesses.
+            Epic Global Inc. is a wholesale trade partner and authorized Amazon reseller, based in Lindon, Utah, building partnerships on Amazon since 2015. It purchases inventory from established brands and sells it on Amazon, Walmart and international marketplaces. Brand owners keep their businesses.
           </p>
           <dl className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {facts.map(({ label, value, icon: Icon, lit }) => (

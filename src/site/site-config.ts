@@ -67,7 +67,7 @@ export const siteConfig = {
     'Marketplace automation',
   ],
   description:
-    'Epic Global Inc. is a top-tier Amazon wholesale trade partner (an authorized Amazon reseller) and marketplace operator: we purchase inventory at negotiated wholesale prices, pay for the ads and marketplace fees ourselves, and sell it on Amazon, Walmart, eBay, TikTok Shop, Temu and other global marketplaces.',
+    'Epic Global Inc. is a top-tier Amazon wholesale trade partner, authorized reseller and marketplace operator: we purchase inventory at negotiated wholesale prices, pay for the ads and marketplace fees ourselves, and sell it on Amazon, Walmart, eBay, TikTok Shop, Temu and other global marketplaces.',
   ogImage: '/opengraph-image.png',
   twitterImage: '/twitter-image.png',
 };

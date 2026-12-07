@@ -92,7 +92,7 @@ Add one row each time you observe the seller.
 
 ## How Epic handles this
 
-Epic is a wholesale trade partner, meaning an authorized Amazon reseller: it buys the brand's inventory, so [unauthorized sellers](/knowledge-base/unauthorized-seller-monitoring-workflow) and price undercutting hit Epic's own sales. Epic runs the monitoring, MAP policy follow-up and violation reports in this template through the brand's Brand Registry, with the brand's authorization.
+Epic is a wholesale trade partner and authorized Amazon reseller: it buys the brand's inventory, so [unauthorized sellers](/knowledge-base/unauthorized-seller-monitoring-workflow) and price undercutting hit Epic's own sales. Epic runs the monitoring, MAP policy follow-up and violation reports in this template through the brand's Brand Registry, with the brand's authorization.
 
 ## FAQ
 

@@ -110,7 +110,7 @@ Launch is when a listing is most fragile. It has no sales history, no reviews an
 
 ## How Epic handles this
 
-As a wholesale trade partner (an authorized Amazon reseller), Epic buys the inventory and pays for the ads that send traffic to each listing, so a listing that fails QA wastes our money first. Listing QA is done before a product goes live with Epic, and the post-launch checks roll into our weekly work.
+As a wholesale trade partner and authorized Amazon reseller, Epic buys the inventory and pays for the ads that send traffic to each listing, so a listing that fails QA wastes our money first. Listing QA is done before a product goes live with Epic, and the post-launch checks roll into our weekly work.
 
 ## FAQ
 
