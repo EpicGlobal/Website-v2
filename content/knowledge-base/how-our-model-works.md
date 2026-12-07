@@ -6,7 +6,7 @@ seoDescription: "How a wholesale trade partner works: Epic buys your inventory a
 category: "Model and Process"
 type: "Answer Page"
 difficulty: "Intro"
-updated: 2026-11-30
+updated: 2026-12-07
 published: 2026-01-22
 publishOn:
 tags: ["wholesale trade partner", "amazon wholesale", "marketplace operations", "buy sell advertise protect", "brand protection"]
@@ -18,7 +18,7 @@ status: live-unreviewed
 
 ## How does Epic's wholesale trade partner model work?
 
-Epic Global Inc. is a top-tier Amazon wholesale trade partner. We buy a brand's inventory at a negotiated wholesale price, then run the marketplace business in four parts: Buy, Sell, Advertise, Protect. We sell on Amazon first, plus Walmart and international marketplaces, and we pay the advertising, marketplace fees and fulfillment for the stock we own. Where applicable, Epic prices its own offers at or above the brand's MAP.
+Epic Global Inc. is a top-tier Amazon wholesale trade partner, meaning an authorized Amazon reseller that buys your inventory. We buy a brand's inventory at agreed wholesale prices and pay on agreed terms, then run the marketplace business in four parts: Buy, Sell, Advertise, Protect. We sell on Amazon first, plus Walmart, Target, Kohl's, TikTok Shop, Facebook Marketplace and the leading marketplaces in about 40 countries. Under our standard model, we pay the advertising, marketplace fees and fulfillment for the stock we own. Where applicable, we price our offers at or above your MAP.
 
 The brand keeps its business, trademarks and Brand Registry, and is paid on the wholesale terms in its contract. This article explains the economics behind the model: who pays which costs, why that changes incentives, and what to check when you compare partners. For a short overview, see [our model](/our-model).
 
@@ -29,8 +29,8 @@ In a wholesale model, the partner that buys the inventory pays the costs of sell
 | Cost or risk | Brand selling on its own | Brand working with Epic |
 |---|---|---|
 | Inventory on the marketplace | The brand funds it | Epic buys it at the negotiated wholesale price |
-| Advertising | The brand | Epic, for the stock it owns |
-| Marketplace and fulfillment fees | The brand | Epic, for the stock it owns |
+| Advertising | The brand | Epic, for the stock it owns (standard model) |
+| Marketplace and fulfillment fees | The brand | Epic, for the stock it owns (standard model) |
 | Cost of selling the stock at retail | The brand | Epic, for the stock it bought |
 | Trademarks and Brand Registry | The brand | The brand keeps them |
 
@@ -46,7 +46,7 @@ Accountability is often split too. One vendor touches listings, another runs ads
 
 ## Why does it matter who funds the advertising?
 
-When a brand funds the ad spend, campaigns can drift toward "spend to grow," even when efficiency falls. When Epic pays for the advertising on stock it owns, every campaign has to earn its keep, because wasted spend comes out of Epic's own margin.
+When a brand funds the ad spend, campaigns can drift toward "spend to grow," even when efficiency falls. Under our standard model, Epic pays for the advertising on stock it owns, so every campaign has to earn its keep: wasted spend comes out of Epic's own margin.
 
 That is the core difference from a fee-based agency. Read [why Epic isn't an agency](/knowledge-base/why-epic-isnt-an-agency) for a side-by-side comparison of agencies, distributors and wholesale trade partners.
 
@@ -55,34 +55,34 @@ That is the core difference from a fee-based agency. Read [why Epic isn't an age
 Epic uses the same four-part framework in every marketplace and region where it sells.
 
 :::card
-### Buy: Outright inventory purchase
+### Buy: Wholesale inventory purchase
 
-Epic purchases inventory outright at negotiated wholesale prices. For the brand, this turns inventory into a wholesale sale, paid on agreed payment terms, and Epic carries the cost of selling the stock it buys.
+Epic buys inventory at agreed wholesale prices and pays on agreed terms. For the brand, this turns inventory into a wholesale sale, and Epic carries the cost of selling the stock it buys. The brand knows its price per unit before the product is listed.
 :::
 
 :::card
 ### Sell: End-to-end marketplace operation
 
-Epic runs its listings and offers across marketplaces on one operating cadence: pricing, listing optimization, inventory allocation and fulfillment setup, following the brand's approvals and each marketplace's rules. Where applicable, Epic prices its own offers at or above the brand's MAP.
+Epic runs its listings and offers across marketplaces on one operating cadence: pricing, listing optimization, inventory allocation and fulfillment setup, following the brand's approvals and each marketplace's rules. Where applicable, we price our offers at or above your MAP.
 :::
 
 :::card
 ### Advertise: Epic funds the spend
 
-Epic funds and manages advertising for the inventory it owns, and optimizes it for profit rather than budget use.
+Under our standard model, Epic funds and manages advertising for the inventory it owns, and optimizes it for profit rather than budget use.
 :::
 
 :::card
-### Protect: Brand protection built into daily work
+### Protect: the Brand Protection Command Center
 
-Marketplace growth brings exposure: unauthorized sellers, counterfeits, catalog changes and competitors bidding on your brand name. Epic's brand protection team monitors offers, branded search and your catalog, documents violations and reports them through your Brand Registry with your authorization. What a marketplace removes depends on the evidence and its rules, so removal is never guaranteed.
+Marketplace growth brings exposure: unauthorized sellers, counterfeits, catalog changes and competitors bidding on your brand name. Epic runs protection every day through its Brand Protection Command Center. Epic's brand protection team monitors offers, branded search and your catalog, documents violations and reports them through your Brand Registry with your authorization. What a marketplace removes depends on the evidence and its rules, so removal is never guaranteed. Where applicable, we price our offers at or above your MAP.
 :::
 
 For the steps from first assessment to scaling across regions, see [Epic's operational process](/knowledge-base/epic-operational-process).
 
 ## How does Amazon 1P compare with Epic's 3P model?
 
-In Amazon 1P (Vendor Central), Amazon buys the inventory, sets the retail price and takes allowances and chargebacks from what it pays the brand. In Epic's 3P model, Epic buys the inventory and pays the Amazon fees, and the brand is paid the agreed wholesale price.
+In Amazon 1P (Vendor Central), Amazon buys the inventory, sets the retail price and takes allowances and chargebacks from what it pays the brand. In Epic's 3P model, Epic buys the inventory and, under our standard model, pays the Amazon fees, and the brand is paid the agreed wholesale price.
 
 Read [Amazon 1P vs 3P](/knowledge-base/amazon-1p-vs-3p) for the full comparison, including the auto parts projection.
 
@@ -92,7 +92,7 @@ The [Sutera case study](/case-studies/sutera-amazon-fees-conversion-brand-defens
 
 ## Does the same model work outside the U.S.?
 
-Yes. Epic extends the same Buy, Sell, Advertise, Protect framework to international marketplaces through its teams and systems, so a brand doesn't rebuild its setup for each new market.
+Yes. Epic extends the same Buy, Sell, Advertise, Protect framework to international marketplaces through its teams and systems, so a brand doesn't rebuild its setup for each new market. Epic sells in about 40 countries, on Amazon and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, and Shopee and Lazada in Southeast Asia.
 
 ## Which brands is this model built for?
 
@@ -104,8 +104,26 @@ Epic fits established brands best, typically those with $1M or more in annual sa
 2. Who pays for advertising, marketplace fees and fulfillment?
 3. How does the partner price its own offers relative to your MAP?
 4. Do you keep your trademarks and Brand Registry?
-5. How are brand protection reports made, and with whose authorization?
+5. How are brand protection reports made, and with whose authorization? (At Epic, through the Brand Protection Command Center, with your authorization.)
 6. How is performance reported to you, and how often?
+
+## Frequently asked questions
+
+### Who pays for advertising?
+
+Under Epic's standard model, Epic pays for advertising on the inventory it buys.
+
+### Does the brand give up its trademarks?
+
+No. The brand keeps its business, trademarks and Brand Registry.
+
+### Does Epic sell outside the U.S.?
+
+Yes. Epic sells in about 40 countries on Amazon and the leading marketplaces in each region.
+
+### Can a brand use Epic only for fulfillment?
+
+Yes. Epic Global Fulfillment provides distribution and logistics for brands and can be bought on its own.
 
 ::tagline[We buy it. You profit.™]
 
@@ -115,5 +133,6 @@ Epic fits established brands best, typically those with $1M or more in annual sa
 - [What is Epic Global Inc.?](/knowledge-base/what-is-epic-global-inc): Foundational explanation for brand partners
 - [Why Epic isn't an agency](/knowledge-base/why-epic-isnt-an-agency): How incentives differ between agencies, distributors and wholesale trade partners
 - [Amazon 1P vs 3P](/knowledge-base/amazon-1p-vs-3p): Price control, order volume and fees in each model
+- [Epic's Operational Process](/knowledge-base/epic-operational-process): The four phases from first assessment to scaling across regions
 - [Case Studies](/case-studies): Real outcomes from real operations
 :::
