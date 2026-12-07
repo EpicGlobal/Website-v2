@@ -17,7 +17,7 @@ status: live-unreviewed
 
 ## What does Epic Global Inc. do?
 
-Epic Global Inc. is a top-tier Amazon wholesale trade partner, founded in 2014 and selling on Amazon since 2015. We buy a brand's inventory at a negotiated wholesale price and sell it on Amazon, Walmart, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in about 40 countries. We pay the advertising, marketplace fees and fulfillment for the products we buy, and the brand keeps its business, trademarks and Brand Registry. Across all of Epic's Amazon stores, customers rate Epic 4.9 out of 5 from 265,000+ ratings (December 2026).
+Epic Global Inc. is a top-tier Amazon wholesale trade partner, founded in 2014 and selling on Amazon since 2015. We buy a brand's inventory at a negotiated wholesale price and sell it on Amazon, Walmart, Target, Kohl's, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in about 40 countries. We pay the advertising, marketplace fees and fulfillment for the products we buy, and the brand keeps its business, trademarks and Brand Registry. Across all of Epic's Amazon stores, customers rate Epic 4.9 out of 5 from 265,000+ ratings (December 2026).
 
 ## Why do brands choose a wholesale trade partner?
 

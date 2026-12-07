@@ -9,7 +9,7 @@ export const countryData = [
     country: 'United States',
     code: 'USA',
     region: 'North America',
-    marketplaces: ['Amazon', 'Walmart', 'TikTok Shop', 'Facebook Marketplace', 'eBay', 'Temu', 'Coupang Global Fulfillment'],
+    marketplaces: ['Amazon', 'Walmart', 'Target', "Kohl's", 'TikTok Shop', 'Facebook Marketplace', 'eBay', 'Temu', 'Coupang Global Fulfillment'],
     color: '#22d3ee',
   },
   {
@@ -313,14 +313,14 @@ export const countryData = [
 export const MARKETPLACE_COUNT = new Set(countryData.flatMap((c) => c.marketplaces)).size;
 
 /** Each marketplace platform once, main ones first, for the schema (Coupang Global Fulfillment is part of Coupang). */
-const PLATFORM_ORDER = ['Amazon', 'Walmart', 'TikTok Shop', 'Facebook Marketplace', 'eBay', 'Temu', 'Shopify', 'Mercado Libre', 'Coupang', 'Shopee', 'Lazada', 'Rakuten', 'Naver'];
+const PLATFORM_ORDER = ['Amazon', 'Walmart', 'Target', "Kohl's", 'TikTok Shop', 'Facebook Marketplace', 'eBay', 'Temu', 'Shopify', 'Mercado Libre', 'Coupang', 'Shopee', 'Lazada', 'Rakuten', 'Naver'];
 const rank = (name: string) => (PLATFORM_ORDER.indexOf(name) + 1 || PLATFORM_ORDER.length + 1);
 export const MARKETPLACE_PLATFORMS = [...new Set(countryData.flatMap((c) => c.marketplaces))]
   .filter((name) => name !== 'Coupang Global Fulfillment')
   .sort((a, b) => rank(a) - rank(b));
 
-// Dec 4 2026 (Darren Q5, Brex agreed): specialized retail platforms (Target, Kohl's, Macy's, Nordstrom, Lowe's) are not
-// named on the site, and public copy says "about 40 countries" (COUNTRY_COUNT is the literal map list).
+// Dec 4 2026 (Darren Q5): public copy says "about 40 countries" (COUNTRY_COUNT is the literal map list).
+// Dec 7 2026 (Brex, operations OK): Target and Kohl's are live and named. Macy's, Nordstrom and Lowe's stay unnamed.
 
 /** Countries Epic sells in (the map list). */
 export const COUNTRY_COUNT = countryData.length;

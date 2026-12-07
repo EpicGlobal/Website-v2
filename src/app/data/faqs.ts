@@ -26,7 +26,7 @@ export const FAQS: Faq[] = [
   {
     question: 'Which marketplaces do you operate on?',
     answer:
-      'Amazon is our main marketplace: we have been building partnerships on Amazon since 2015, including Amazon US, CA, EU and other regions. Epic sells in about 40 countries on Amazon, Walmart, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, and Shopee and Lazada in Southeast Asia. We prioritize marketplaces based on your brand\'s category fit and regional opportunity. During assessment, we\'ll map which platforms make sense for your catalog.',
+      'Amazon is our main marketplace: we have been building partnerships on Amazon since 2015, including Amazon US, CA, EU and other regions. Epic sells in about 40 countries on Amazon, Walmart, Target, Kohl\'s, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, and Shopee and Lazada in Southeast Asia. We prioritize marketplaces based on your brand\'s category fit and regional opportunity. During assessment, we\'ll map which platforms make sense for your catalog.',
   },
   {
     question: 'What do you need from us to get started?',
