@@ -6,7 +6,7 @@ import { createPageMetadata } from '@/site/site-config';
 export const metadata = createPageMetadata({
   title: 'Amazon and Marketplace Guides for Brands',
   description:
-    'Operator-grade guides for Amazon, Walmart and international marketplaces: expansion, advertising, inventory management, brand protection and execution.',
+    'Operator-grade playbooks, checklists and definitions for running Amazon, Walmart and international marketplaces: advertising, inventory and brand protection.',
   path: '/knowledge-base',
   keywords: [
     'marketplace knowledge base',

@@ -120,7 +120,7 @@ export const caseStudies: readonly CaseStudy[] = [
     dek: 'How Epic cut FBA fees on 18 of 21 products, lifted conversion in A/B tests and took back Sutera’s branded search on Amazon. Disclosure: Sutera is owned by members of Epic’s leadership. It is not owned by Epic Global Inc.',
     seoTitle: 'Sutera Case Study: Lower Amazon FBA Fees',
     seoDescription:
-      'How Epic Global cut FBA fees on 18 of 21 Sutera products, lifted conversion 21% in successful A/B tests and won back branded search on Amazon US.',
+      'How Epic Global cut FBA fees on 18 of 21 Sutera products, lifted conversion an average 21% in successful A/B tests and won back branded search on Amazon.',
     industry: 'Home & Bath',
     marketplaces: ['Amazon US'],
     region: 'United States',
@@ -244,7 +244,7 @@ export const caseStudies: readonly CaseStudy[] = [
     dek: 'What a brand nets per unit when Amazon buys as a 1P retailer, compared with Epic buying the inventory and paying the Amazon fees.',
     seoTitle: 'Amazon 1P vs 3P: Auto Parts Case Study',
     seoDescription:
-      'An auto parts brand compared its Amazon 1P results with Epic Global’s 3P offer: 159% more net revenue per unit on one brake kit and 53% more on another.',
+      'An auto parts brand compared its Amazon 1P results with Epic Global’s 3P offer: projected 159% more net revenue per unit on one brake kit, 53% on another.',
     industry: 'Automotive Parts',
     marketplaces: ['Amazon US'],
     region: 'United States',
