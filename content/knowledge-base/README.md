@@ -55,7 +55,7 @@ reviewerRole: "Brand Manager"       # approved only: their role at Epic
 reviewedOn: 2026-11-14              # approved only: the day they approved the final text
 reviewRecord: "https://github.com/EpicGlobal/Website-v2/pull/123#pullrequestreview-456"  # approved only: link to the approval
 reviewerGitHub: "their-github-name" # GitHub approvals: the account that clicked Approve
-recordConfirmation: "https://github.com/EpicGlobal/Website-v2/pull/123#pullrequestreview-789"  # Doc/email approvals only (see Review)
+recordConfirmation: "https://github.com/EpicGlobal/Website-v2/pull/123#pullrequestreview-789"  # optional, Doc/email approvals only (see Review)
 ---
 ```
 
@@ -73,14 +73,16 @@ A field that says `approved` is not proof by itself, so every approval links to 
    "Approved for publication" on it. Copy the link to that comment into `reviewRecord`.
 3. **Reviewer replies by email.** Save the reply as a PDF in the shared Drive folder and link it in `reviewRecord`.
 
-For 2 and 3, a link alone can't be checked by a machine, so one more step happens on GitHub: someone other than
-the pull request's author opens the link, checks it approves the text in the pull request, and clicks
-**Review changes → Approve** with the link pasted in the review text. Copy the link to that review into
-`recordConfirmation`.
+For 2 and 3, the saved comment or email is the approval (editorial policy agreed by Darren Jensen, COO, and Brex,
+Dec 7, 2026): when the reviewer approves with changes, the article is approved once Brex applies those changes,
+and no second person has to confirm it on GitHub. Optionally, someone other than the pull request's author can
+still open the link and click **Review changes → Approve** with the link pasted in the review text; copy that
+review's link into `recordConfirmation` and CI checks it too.
 
 CI (`npm run check:reviews -- --strict`) then checks with GitHub that the review is on this repository, is an
 approval by a person (not a bot) other than the pull request's author, is on a pull request that changes this
-article, and, for 1, was left by `reviewerGitHub`; for 2 and 3, that its text contains the `reviewRecord` link.
+article, and, for 1, was left by `reviewerGitHub`; for 2 and 3 with a `recordConfirmation`, that its text contains
+the `reviewRecord` link. A 2 or 3 without `recordConfirmation` has no GitHub review to check.
 It also compares the article at the reviewed commit with the final article: if anything other than `status`, the
 review fields, `publishOn`, `order` or `featured` changed after the review, the check fails and the final text
 needs a new approval. Record the approval in a commit after the review; that's expected and allowed. GitHub
@@ -88,8 +90,8 @@ marks the approval "dismissed" when that commit arrives (main dismisses stale ap
 because the text is compared, but not an approval someone dismissed by hand. The pull request still needs a fresh
 approval on its latest commit before it can merge.
 
-What stays a human check: that the Google Doc comment or email really comes from the named reviewer (the
-confirmer vouches for it on GitHub), and that the reviewer actually read the text.
+What stays a human check: that the Google Doc comment or email really comes from the named reviewer, that the
+requested changes were applied, and that the reviewer actually read the text.
 
 Then set `status: approved`, `reviewedBy`, `reviewerRole` and `reviewedOn` (the approval date, on or after the
 last edit). The build refuses an approval without all of these, a review dated in the future, a review older

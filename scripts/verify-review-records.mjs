@@ -11,7 +11,9 @@
  *   - the pull request changes this article, and the article at the reviewed commit matches the final article
  *     (only workflow fields such as status, the review fields and publishOn may change afterwards);
  *   - GitHub approval: the reviewer is the "reviewerGitHub" account;
- *   - Google Doc or email approval: the review text contains the reviewRecord link (the confirmer opened it).
+ *   - Google Doc or email approval with a recordConfirmation: the review text contains the reviewRecord link.
+ * A Google Doc or email approval without recordConfirmation is accepted as recorded (editorial policy, Dec 7, 2026):
+ * the saved email or comment is the approval, and there is no GitHub review to check.
  *
  *   node scripts/verify-review-records.mjs            check (skips with a note when there's no GITHUB_TOKEN)
  *   node scripts/verify-review-records.mjs --strict   fail when an approval can't be checked (CI uses this)
@@ -69,6 +71,7 @@ export async function verifyApproval({ file, text }, api) {
   if (offline.length) return offline.map(say);
 
   const viaGitHub = Boolean(parseReviewUrl(reviewRecord));
+  if (!viaGitHub && !String(data.recordConfirmation ?? '').trim()) return [];
   const link = viaGitHub ? reviewRecord : String(data.recordConfirmation).trim();
   const { owner, repo, pull, id } = parseReviewUrl(link);
   const label = viaGitHub ? `review ${id} on PR #${pull}` : `confirmation ${id} on PR #${pull}`;

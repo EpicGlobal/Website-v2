@@ -54,6 +54,7 @@ const good = check({
   'scheduled.md': article({ title: '"Scheduled"', order: '2', publishOn: '2030-01-05' }),
   'draft.md': article({ title: '"Draft"', order: '3', status: 'draft', author: undefined, reviewedBy: undefined, reviewerRole: undefined, reviewedOn: undefined, reviewRecord: undefined, reviewerGitHub: undefined }, ''),
   'old.md': article({ title: '"Old"', order: '4', status: 'live-unreviewed', published: '2026-01-23', updated: '2026-11-05', author: undefined, reviewedBy: undefined, reviewerRole: undefined, reviewedOn: undefined, reviewRecord: undefined, reviewerGitHub: undefined }),
+  'email.md': article({ title: '"Email"', order: '6', reviewerGitHub: undefined, reviewRecord: '"https://drive.google.com/file/d/x/view"' }),
   'doc.md': article({ title: '"Doc"', order: '5', reviewerGitHub: undefined, reviewRecord: '"https://docs.google.com/document/d/x/edit?disco=A"', recordConfirmation: '"https://github.com/EpicGlobal/Website-v2/pull/1#pullrequestreview-2"' }),
 });
 assert.ok(good.ok, `valid articles should pass:\n${good.output}`);
@@ -75,7 +76,7 @@ expectFail('review before the final edit', { 'a.md': article({ updated: '2026-11
 expectFail('GitHub review without reviewerGitHub', { 'a.md': article({ reviewerGitHub: undefined }) }, /"reviewerGitHub" is required/);
 expectFail('GitHub review on another repository', { 'a.md': article({ reviewRecord: '"https://github.com/vercel/next.js/pull/1#pullrequestreview-1"' }) }, /must be a review on/);
 expectFail('GitHub link that is not a review', { 'a.md': article({ reviewRecord: '"https://github.com/EpicGlobal/Website-v2/pull/1"' }) }, /must link the review itself/);
-expectFail('Doc approval without a GitHub confirmation', { 'a.md': article({ reviewerGitHub: undefined, reviewRecord: '"https://docs.google.com/document/d/x/edit"' }) }, /needs "recordConfirmation"/);
+expectFail('Doc approval with a confirmation that is not a review link', { 'a.md': article({ reviewerGitHub: undefined, reviewRecord: '"https://docs.google.com/document/d/x/edit"', recordConfirmation: '"https://github.com/EpicGlobal/Website-v2/pull/1"' }) }, /"recordConfirmation" must link a GitHub approval/);
 expectFail('confirmation on an unapproved article', { 'a.md': article({ ...plain, recordConfirmation: '"https://github.com/EpicGlobal/Website-v2/pull/1#pullrequestreview-2"' }) }, /review details belong only on an approved article/);
 expectFail('reviewer on an unapproved article', { 'a.md': article({ ...plain, reviewedBy: '"Someone"' }) }, /review details belong only on an approved article/);
 expectFail('new article marked live-unreviewed', { 'a.md': article({ ...plain, status: 'live-unreviewed', updated: '2026-12-01' }) }, /only for articles that went live by/);

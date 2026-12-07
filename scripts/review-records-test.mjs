@@ -85,10 +85,10 @@ await bad('GitHub approval without reviewerGitHub', finalText({ reviewRecord: gh
 
 // Google Doc or email approval, confirmed on GitHub.
 await ok('genuine Doc approval, confirmed on GitHub', finalText(docRecord), fakeGitHub({ reviews: { 2: approvedBy('jorgen-reviewer', { body: `Opened ${DOC}: the reviewer approved this text.` }) } }));
-await bad('Doc approval with no confirmation', finalText({ reviewRecord: DOC }), fakeGitHub({ reviews: {} }), /needs "recordConfirmation"/);
+await ok('Doc or email approval on its own (editorial policy, Dec 7, 2026)', finalText({ reviewRecord: DOC }), fakeGitHub({ reviews: {} }));
 await bad('confirmation does not quote the record', finalText(docRecord), fakeGitHub({ reviews: { 2: approvedBy('jorgen-reviewer', { body: 'LGTM' }) } }), /doesn't contain the reviewRecord link/);
 await bad('confirmation by the PR author', finalText(docRecord), fakeGitHub({ reviews: { 2: approvedBy('brex-author', { body: DOC }) } }), /own author/);
 await bad('confirmation of an older version', finalText(docRecord, 'Changed after the confirmation.'), fakeGitHub({ reviews: { 2: approvedBy('jorgen-reviewer', { body: DOC }) } }), /changed after confirmation 2/);
 await bad('confirmation on another repository', finalText({ ...docRecord, recordConfirmation: 'https://github.com/someone/else/pull/1#pullrequestreview-2' }), fakeGitHub({ reviews: {} }), /must be a review on/);
 
-console.log('Review record tests passed: only a genuine approval of the final text passes (also when a later commit made it stale); made-up, bot, self, other-repo, wrong-reviewer, unconfirmed, hand-dismissed and outdated approvals fail.');
+console.log('Review record tests passed: only a genuine approval of the final text passes (also when a later commit made it stale); made-up, bot, self, other-repo, wrong-reviewer, hand-dismissed and outdated approvals fail.');

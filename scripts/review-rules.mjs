@@ -4,10 +4,11 @@
  *
  * Every approved article records the approval in "reviewRecord":
  *   - a GitHub pull-request review on this repository (preferred). "reviewerGitHub" names the reviewer's account.
- *   - a Google Doc comment or a saved email (any other https link). A link alone can't be checked by a machine, so
- *     "recordConfirmation" must link a GitHub approval on this repository, by someone other than the pull request's
- *     author, whose review text contains the reviewRecord link: that person opened the record and confirms it.
- * Either way the GitHub review must be on a pull request that changes the article, and the article at the reviewed
+ *   - a Google Doc comment or a saved email (any other https link). Since Dec 7, 2026 (editorial policy agreed by
+ *     Darren Jensen, COO, and Brex): the reviewer's approval email or comment is the approval once Brex applies the
+ *     requested changes, so no second person has to confirm it on GitHub. "recordConfirmation" is optional: when
+ *     given, it must link a GitHub approval on this repository whose review text contains the reviewRecord link.
+ * Every GitHub review used must be on a pull request that changes the article, and the article at the reviewed
  * commit must match the final article (only the workflow fields below may change after the review).
  */
 import matter from 'gray-matter';
@@ -49,9 +50,9 @@ export function recordFieldProblems({ reviewRecord, reviewerGitHub, recordConfir
     if (recordConfirmation) problems.push('"recordConfirmation" is only for Google Doc or email approvals; a GitHub review is its own record');
   } else if (/^https:\/\/github\.com\//i.test(reviewRecord)) {
     problems.push('"reviewRecord" on GitHub must link the review itself (…/pull/<n>#pullrequestreview-<id>)');
-  } else {
+  } else if (recordConfirmation) {
     const confirmation = parseReviewUrl(recordConfirmation);
-    if (!confirmation) problems.push('a Google Doc or email approval needs "recordConfirmation": a GitHub approval on the pull request whose review text contains the reviewRecord link');
+    if (!confirmation) problems.push('"recordConfirmation" must link a GitHub approval (…/pull/<n>#pullrequestreview-<id>) whose review text contains the reviewRecord link');
     else if (!confirmation.sameRepo) problems.push(`"recordConfirmation" must be a review on ${EXPECTED_REPO}`);
   }
   return problems;
