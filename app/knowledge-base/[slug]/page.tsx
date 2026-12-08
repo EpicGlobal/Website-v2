@@ -1,8 +1,9 @@
-import { notFound } from 'next/navigation';
+import { notFound, redirect } from 'next/navigation';
 import { KnowledgeArticle } from '@/app/pages/KnowledgeArticle';
 import { ArticleMarkdown } from '@/app/components/reading/ArticleMarkdown';
 import { articleBodies } from '@/app/data/articleBodies.generated';
 import { getPublishedArticle, isoDate, relatedArticles, toArticleCard } from '@/app/data/knowledgeArticles';
+import { LEGACY_LIVE_ARTICLES } from '@/app/data/legacyLiveArticles';
 import { createPageMetadata } from '@/site/site-config';
 
 type KnowledgeArticlePageProps = {
@@ -20,6 +21,8 @@ export async function generateMetadata({ params }: KnowledgeArticlePageProps) {
   const article = getPublishedArticle(slug);
 
   if (!article) {
+    // Was live on the old site, hidden until reviewed: send visitors to the Knowledge Base for now (temporary).
+    if (LEGACY_LIVE_ARTICLES.has(slug)) redirect('/knowledge-base');
     return createPageMetadata({
       title: 'Article Not Found',
       description: 'The requested knowledge-base article could not be found.',
@@ -48,6 +51,7 @@ export default async function KnowledgeArticlePage({ params }: KnowledgeArticleP
 
   // Drafts, articles in review and scheduled articles (before their day, Utah time) don't exist publicly.
   if (!article || !markdown) {
+    if (LEGACY_LIVE_ARTICLES.has(slug)) redirect('/knowledge-base');
     notFound();
   }
 
