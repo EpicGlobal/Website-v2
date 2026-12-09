@@ -15,6 +15,7 @@ tags: ["catalog", "hygiene", "data quality", "listings"]
 featured: true
 order: 8
 status: live-unreviewed
+author: "Darren Jensen"
 ---
 
 ## What is catalog hygiene?

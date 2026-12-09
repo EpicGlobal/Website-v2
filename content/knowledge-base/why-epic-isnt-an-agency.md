@@ -13,6 +13,7 @@ tags: ["model", "agency", "comparison", "incentives"]
 featured: true
 order: 4
 status: live-unreviewed
+author: "Darren Jensen"
 ---
 
 Agencies are usually paid a fee, such as a retainer, an hourly rate or a share of ad spend or sales, while the brand owns the inventory and pays for the ads and marketplace fees. A wholesale trade partner like Epic, an authorized Amazon reseller, buys the inventory at negotiated wholesale prices and, under its standard model, pays the ads, marketplace fees and fulfillment on that stock itself, so it earns its margin when that inventory sells.
