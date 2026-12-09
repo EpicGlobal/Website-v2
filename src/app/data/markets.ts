@@ -307,13 +307,21 @@ export const countryData = [
     marketplaces: ['Coupang', 'Naver'],
     color: '#22d3ee',
   },
+  // China added Dec 9, 2026 (Brex: Epic sells on JD and Tmall; Gary's KB-007 edit).
+  {
+    country: 'China',
+    code: 'CHN',
+    region: 'APAC',
+    marketplaces: ['JD', 'Tmall'],
+    color: '#22d3ee',
+  },
 ];
 
 /** Distinct marketplace platforms across all countries. */
 export const MARKETPLACE_COUNT = new Set(countryData.flatMap((c) => c.marketplaces)).size;
 
 /** Each marketplace platform once, main ones first, for the schema (Coupang Global Fulfillment is part of Coupang). */
-const PLATFORM_ORDER = ['Amazon', 'Walmart', 'Target', "Kohl's", 'TikTok Shop', 'Facebook Marketplace', 'eBay', 'Temu', 'Shopify', 'Mercado Libre', 'Coupang', 'Shopee', 'Lazada', 'Rakuten', 'Naver'];
+const PLATFORM_ORDER = ['Amazon', 'Walmart', 'Target', "Kohl's", 'TikTok Shop', 'Facebook Marketplace', 'eBay', 'Temu', 'Shopify', 'Mercado Libre', 'Coupang', 'Shopee', 'Lazada', 'Rakuten', 'JD', 'Tmall', 'Naver'];
 const rank = (name: string) => (PLATFORM_ORDER.indexOf(name) + 1 || PLATFORM_ORDER.length + 1);
 export const MARKETPLACE_PLATFORMS = [...new Set(countryData.flatMap((c) => c.marketplaces))]
   .filter((name) => name !== 'Coupang Global Fulfillment')

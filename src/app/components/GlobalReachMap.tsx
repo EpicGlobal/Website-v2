@@ -172,6 +172,7 @@ export function GlobalReachMap() {
     '608': 'PHL', // Philippines
     '702': 'SGP', // Singapore
     '410': 'KOR', // South Korea
+    '156': 'CHN', // China
     
     // Middle East & Africa
     '818': 'EGY', // Egypt
@@ -583,6 +584,7 @@ export function GlobalReachMap() {
                 PHL: { lat: 12.8797, lng: 121.7740 },
                 SGP: { lat: 1.3521, lng: 103.8198 },
                 KOR: { lat: 37.5665, lng: 126.9780 },
+                CHN: { lat: 35.8617, lng: 104.1954 },
                 
                 // Middle East & Africa
                 EGY: { lat: 26.8206, lng: 30.8025 },
