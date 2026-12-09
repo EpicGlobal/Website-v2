@@ -703,7 +703,7 @@ export const generatedArticles: KnowledgeArticle[] = [
     "category": "Library",
     "type": "Deep Dive",
     "difficulty": "Advanced",
-    "lastUpdated": "December 7, 2026",
+    "lastUpdated": "December 9, 2026",
     "published": "2026-01-19",
     "tags": [
       "operations",

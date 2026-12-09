@@ -6,7 +6,7 @@ seoDescription: "See how Epic Global assesses, builds, executes and scales Amazo
 category: "Library"
 type: "Deep Dive"
 difficulty: "Advanced"
-updated: 2026-12-07
+updated: 2026-12-09
 published: 2026-01-19
 publishOn:
 tags: ["operations", "process", "deep dive"]
@@ -56,7 +56,7 @@ Our team sets the listing standards, pricing rules for our offers, ad workflows,
 ::::
 
 ::::step{number="03" title="Execute" note="Weekly Operating Cadence (Ongoing)"}
-Our marketplace team runs the work week over week: listings, ads, inventory and catalog health. A dedicated team updates listings based on customer reviews and questions, and Epic's content studio produces listing images and video. You get a shared dashboard from day one, monthly reports and quarterly business reviews.
+Our marketplace team runs the work week over week: listings, ads, inventory and catalog health. A dedicated team updates listings based on customer reviews and questions, and Epic's content studio produces listing images and videos. You get a shared dashboard from day one, monthly reports and quarterly business reviews.
 
 #### Key Activities
 
@@ -70,7 +70,7 @@ Our marketplace team runs the work week over week: listings, ads, inventory and 
 ::::
 
 ::::step{number="04" title="Scale" note="Replicate Across Regions (timeline set per marketplace)"}
-Once a market is working, we bring the same process to new marketplaces and regions. Epic sells in about 40 countries, on Amazon and the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, and Shopee and Lazada in Southeast Asia. Launch timing depends on registration, compliance, product assets, inventory and marketplace setup.
+Once a market is working, we bring the same process to new marketplaces and regions. Epic sells in about 40 countries, on Amazon and the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, Shopee and Lazada in Southeast Asia, and JD and Tmall in China. Launch timing depends on registration, compliance, product assets, inventory and marketplace setup.
 
 #### Key Activities
 
