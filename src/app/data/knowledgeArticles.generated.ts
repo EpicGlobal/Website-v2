@@ -91,6 +91,7 @@ export const generatedArticles: KnowledgeArticle[] = [
     ],
     "featured": true,
     "status": "live-unreviewed",
+    "author": "Darren Jensen",
     "hasContent": true
   },
   {
@@ -179,6 +180,7 @@ export const generatedArticles: KnowledgeArticle[] = [
     ],
     "featured": true,
     "status": "live-unreviewed",
+    "author": "Darren Jensen",
     "hasContent": true
   },
   {
