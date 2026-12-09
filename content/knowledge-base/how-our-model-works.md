@@ -6,7 +6,7 @@ seoDescription: "How a wholesale trade partner works: Epic buys your inventory a
 category: "Model and Process"
 type: "Answer Page"
 difficulty: "Intro"
-updated: 2026-12-07
+updated: 2026-12-09
 published: 2026-01-22
 publishOn:
 tags: ["wholesale trade partner", "amazon wholesale", "marketplace operations", "buy sell advertise protect", "brand protection"]
@@ -92,7 +92,7 @@ The [Sutera case study](/case-studies/sutera-amazon-fees-conversion-brand-defens
 
 ## Does the same model work outside the U.S.?
 
-Yes. Epic extends the same Buy, Sell, Advertise, Protect framework to international marketplaces through its teams and systems, so a brand doesn't rebuild its setup for each new market. Epic sells in about 40 countries, on Amazon and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, and Shopee and Lazada in Southeast Asia.
+Yes. Epic extends the same Buy, Sell, Advertise, Protect framework to international marketplaces through its teams and systems, so a brand doesn't rebuild its setup for each new market. Epic sells in about 40 countries, on Amazon and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, Shopee and Lazada in Southeast Asia, and JD and Tmall in China.
 
 ## Which brands is this model built for?
 

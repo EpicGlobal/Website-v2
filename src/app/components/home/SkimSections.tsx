@@ -259,7 +259,7 @@ export const HOME_FAQ: { q: string; a: string; learnMore?: string }[] = [
   },
   {
     q: 'Which marketplaces do you run?',
-    a: 'Amazon is our main marketplace: we have been building partnerships on Amazon since 2015. We sell in about 40 countries on Amazon, Walmart, Target, Kohl\'s, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, and Shopee and Lazada in Southeast Asia.',
+    a: 'Amazon is our main marketplace: we have been building partnerships on Amazon since 2015. We sell in about 40 countries on Amazon, Walmart, Target, Kohl\'s, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, Shopee and Lazada in Southeast Asia, and JD and Tmall in China.',
   },
   {
     q: 'Do you sell 1P or 3P on Amazon?',
