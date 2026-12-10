@@ -745,10 +745,10 @@ export const generatedArticles: KnowledgeArticle[] = [
   },
   {
     "slug": "amazon-1p-vs-3p",
-    "title": "Amazon 1P vs 3P: What Changes for Your Brand",
-    "seoTitle": "Amazon 1P vs 3P: Price Control and Fees",
-    "summary": "1P means Amazon buys your stock and sets the price; 3P means a seller keeps control of price, listings and stock. Here is what each model changes for a brand, and why many earn less in 1P.",
-    "seoDescription": "Amazon 1P vs 3P explained: who sets the price, who decides order volume, which fees apply, and why many brands earn less per unit in 1P than in 3P.",
+    "title": "Amazon Vendor Central vs Seller Central: What Changes When You Move From 1P to 3P?",
+    "seoTitle": "Vendor Central vs Seller Central: Moving From 1P to 3P",
+    "summary": "Vendor Central (1P) means Amazon buys your stock and sets the price. Seller Central (3P) means a seller controls price, listings and stock. Here is what changes when a brand moves from 1P to 3P, and the options if Vendor Central isn't working.",
+    "seoDescription": "Amazon Vendor Central vs Seller Central explained: who sets the price, which fees apply, what changes when you move from 1P to 3P, and the options for brands.",
     "category": "Model and Process",
     "pillar": "Sell",
     "marketplace": [
@@ -756,22 +756,23 @@ export const generatedArticles: KnowledgeArticle[] = [
     ],
     "type": "Answer Page",
     "difficulty": "Intro",
-    "lastUpdated": "November 30, 2026",
-    "published": "2026-11-30",
+    "lastUpdated": "December 10, 2026",
+    "published": "2026-12-10",
     "tags": [
-      "1P",
-      "3P",
       "vendor central",
       "seller central",
-      "amazon"
+      "1P",
+      "3P",
+      "amazon vendor"
     ],
     "featured": false,
     "status": "draft",
+    "author": "Brexton Hansen",
     "hasContent": true,
     "related": [
       "how-our-model-works",
       "why-epic-isnt-an-agency",
-      "unauthorized-seller-monitoring-workflow"
+      "what-is-epic-global-inc"
     ]
   },
   {
