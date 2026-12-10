@@ -766,8 +766,8 @@ export const generatedArticles: KnowledgeArticle[] = [
       "amazon vendor"
     ],
     "featured": false,
-    "status": "draft",
-    "author": "Brexton Hansen",
+    "status": "review",
+    "author": "Darren Jensen",
     "hasContent": true,
     "related": [
       "how-our-model-works",
