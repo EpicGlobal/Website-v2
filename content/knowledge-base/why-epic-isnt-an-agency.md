@@ -188,7 +188,7 @@ A shared dashboard from day one, monthly reports and quarterly business reviews.
 ### Epic is:
 
 :::checks
-- a top-tier Amazon [wholesale trade partner](/knowledge-base/what-is-epic-global-inc) that buys your inventory and also sells on Walmart, Target, Kohl's, TikTok Shop, Facebook Marketplace and the leading marketplaces in about 40 countries
+- an Amazon [wholesale trade partner](/knowledge-base/what-is-epic-global-inc) that buys your inventory and also sells on Walmart, Target, Kohl's, TikTok Shop, Facebook Marketplace and the leading marketplaces in about 40 countries
 - we buy the inventory, run the channel, pay for the ads and fees under our standard model, and earn when your products sell
 :::
 ::::

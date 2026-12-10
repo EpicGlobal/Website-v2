@@ -18,7 +18,7 @@ status: live-unreviewed
 
 ## How does Epic's wholesale trade partner model work?
 
-Epic Global Inc. is a top-tier Amazon wholesale trade partner and authorized reseller that buys your inventory. We buy a brand's inventory at agreed wholesale prices and pay on agreed terms, then run the marketplace business in four parts: Buy, Sell, Advertise, Protect. We sell on Amazon first, plus Walmart, Target, Kohl's, TikTok Shop, Facebook Marketplace and the leading marketplaces in about 40 countries. Under our standard model, we pay the advertising, marketplace fees and fulfillment for the stock we own. Where applicable, we price our offers at or above your MAP.
+Epic Global Inc. is an Amazon wholesale trade partner and authorized reseller that buys your inventory. We buy a brand's inventory at agreed wholesale prices and pay on agreed terms, then run the marketplace business in four parts: Buy, Sell, Advertise, Protect. We sell on Amazon first, plus Walmart, Target, Kohl's, TikTok Shop, Facebook Marketplace and the leading marketplaces in about 40 countries. Under our standard model, we pay the advertising, marketplace fees and fulfillment for the stock we own. Where applicable, we price our offers at or above your MAP.
 
 The brand keeps its business, trademarks and Brand Registry, and is paid on the wholesale terms in its contract. This article explains the economics behind the model: who pays which costs, why that changes incentives, and what to check when you compare partners. For a short overview, see [our model](/our-model).
 

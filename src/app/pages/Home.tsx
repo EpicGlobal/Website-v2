@@ -223,7 +223,7 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
       <StructuredData data={organizationSchema} />
       <StructuredData data={founderSchema} />
       <StructuredData data={websiteSchema} />
-      <StructuredData data={getWebPageSchema('Home', `${siteConfig.url}`, 'Top-tier Amazon wholesale trade partner, authorized reseller and marketplace operator that purchases inventory and sells it on Amazon, Walmart, eBay, TikTok Shop, Temu and other international marketplaces')} />
+      <StructuredData data={getWebPageSchema('Home', `${siteConfig.url}`, 'Amazon wholesale trade partner, authorized reseller and marketplace operator that purchases inventory and sells it on Amazon, Walmart, eBay, TikTok Shop, Temu and other international marketplaces')} />
       <StructuredData data={getFAQPageSchema(HOME_FAQ.map((f) => ({ question: f.q, answer: f.a })), `${siteConfig.url}/`)} />
       {serviceSchemas.map((schema) => (
         <StructuredData key={schema['@id']} data={schema} />
@@ -248,7 +248,7 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
                 We Buy It. You Profit.&trade;
               </h1>
               <p className={`${LEAD} max-w-3xl mb-10`}>
-                Epic Global Inc. is a top-tier Amazon wholesale trade partner and authorized reseller. We buy your inventory at negotiated wholesale prices, then take on the advertising, marketplace fees, fulfillment and day-to-day selling across Amazon, Walmart and international markets, all at our expense.
+                Epic Global Inc. is an Amazon wholesale trade partner, meaning an authorized Amazon reseller that buys your inventory at a negotiated wholesale price. We then take on the advertising, marketplace fees, fulfillment and day-to-day selling across Amazon, Walmart and international markets, all at our expense.
                 <strong className={`block mt-3 text-xl sm:text-2xl font-semibold ${HEAD}`}>You keep the brand.</strong>
               </p>
               {/* Phones: the button at its natural width, centered, with "How it works" centered under it. */}
