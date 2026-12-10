@@ -29,9 +29,9 @@ export function Footer() {
               </Link>
             </div>
             <p className="text-gray-200 leaf:text-gray-100 text-sm max-w-md leading-relaxed mb-4">
-              Epic Global Inc. is an Amazon wholesale trade partner, meaning an authorized Amazon reseller that buys your inventory at a negotiated wholesale price. We then take on
+              Epic Global Inc. is an Amazon wholesale trade partner, meaning an authorized Amazon reseller that buys your inventory at a negotiated wholesale price. Under our standard model, we then take on
               the advertising, marketplace fees, fulfillment and day-to-day selling across Amazon, Walmart and international
-              markets, all at our expense. You keep the brand.
+              markets, at our expense. You keep the brand.
             </p>
             <p className="text-cyan-300 leaf:text-sky-200 text-sm font-medium">
               We Buy It. You Profit.&trade;
