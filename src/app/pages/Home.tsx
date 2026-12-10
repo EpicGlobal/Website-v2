@@ -45,14 +45,11 @@ import makeWellnessLogo from '@/assets/0fd1df88bd92404824795387f70ccee691cd1b04.
 import novexBiotechLogo from '@/assets/4fd949eb8c616f3359384cec575169ba872f082a.png';
 import muscleMooseLogo from '@/assets/911cd3b70129bc626e8a2e32e49c28ce2d0780a8.png';
 import neumiLogo from '@/assets/80f32a538c28c693808c45eac479be8b6e62adc9.png';
-import mixhersLogo from '@/assets/81018778351755f2626aa9ec670f8c62da761311.png';
 import livePureLogo from '@/assets/eef3afdcff3f4eee2911c341c057822192f87ebe.png';
-import nowLogo from '@/assets/b4b898dbe9fdbd902dfe9ec3cb4013399a7a6fcb.png';
 import phoneSoapLogo from '@/assets/926eb7b011c9ced870fb1fa1a10dc4e82df9fa85.png';
 import radiansomeLogo from '@/assets/952b70825f76279daf633b749f52f1eeb7305689.png';
 import perfectPressLogo from '@/assets/012ff1bc223010a71f1ed759ebf1618f606042a4.png';
 import plexusLogo from '@/assets/56a41e768ec1c8cf98a6c6962f504e0a3e5dba67.png';
-import pureFuelLogo from '@/assets/d67ca1954efd70528ba0a525762f054428302858.png';
 import pharmanexLogo from '@/assets/21fb64a9aee9200a3ba0b9e6615bba9e7b4d4c5a.png';
 import nutricientialsLogo from '@/assets/6210ed77610d27a5f3abdd2bbc3872b72b4a11df.png';
 import organoLogo from '@/assets/e1a2b5126b39c8bafb6e331307cdb83cf21fe64e.png';
@@ -125,16 +122,15 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
   const rootRef = useRef<HTMLDivElement>(null);
   useScrollStory(rootRef, homeBeats);
 
+  // Dec 10 2026 (Brex): removed NOW Foods, Mixhers (offboarding) and Pure Fuel to match the current brand list.
   const brands: MarqueeBrand[] = [
     // Tier 1: brands most buyers recognize (Nu Skin through Bucked Up fill the first screen)
     { name: 'Nu Skin', logo: nuSkinLogo, tone: 'deep' },
     { name: 'Young Living', logo: youngLivingLogo, tone: 'pale' },
-    { name: 'NOW Foods', logo: nowLogo, tone: 'deep' },
     { name: 'Rodan + Fields', logo: rfLogo, tone: 'pale' },
     { name: 'Bucked Up', logo: buckedUpLogo, tone: 'pale' },
     { name: 'Younique', logo: youniqueLogo, tone: 'dark' },
     { name: 'Plexus', logo: plexusLogo },
-    { name: 'Mixhers', logo: mixhersLogo },
     { name: 'PhoneSoap', logo: phoneSoapLogo },
     { name: "Doctor's Best", logo: doctorsBestLogo, tone: 'pale' },
     { name: 'Juice Plus+', logo: juicePlusLogo },
@@ -155,7 +151,6 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
     { name: 'Tidal', logo: tidalLogo, tone: 'light' },
     { name: 'Cardio Miracle', logo: cardioMiracleLogo },
     { name: 'Muscle Moose', logo: muscleMooseLogo, tone: 'deep' },
-    { name: 'Pure Fuel', logo: pureFuelLogo, tone: 'dark' },
     { name: 'Novex Biotech', logo: novexBiotechLogo, tone: 'dark' },
     { name: 'Incellderm', logo: incelldermLogo, tone: 'dark' },
     { name: 'Heroine Make', logo: heroineMakeLogo, tone: 'light' },
@@ -279,7 +274,7 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
       </section>
 
       {/* Brands we work with: the logo strip sits right under the hero, still on the first screen. Nu Skin, Young
-          Living, NOW Foods, Rodan + Fields and Bucked Up lead (phones show Nu Skin and Young Living first). */}
+          Living, Rodan + Fields and Bucked Up lead (phones show Nu Skin and Young Living first). */}
         <div className="relative z-10 mt-10 sm:mt-8 mb-2 px-4 sm:px-6 lg:px-8">
           <p className={`${HOME_INNER} text-xs font-semibold uppercase tracking-[0.18em] mb-2 ${MUTED}`}>Brands we work with</p>
           {/* On TV-size screens (1880px+, e.g. the office screen) the strip widens to fill the hero, stopping short of
