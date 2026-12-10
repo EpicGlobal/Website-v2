@@ -17,7 +17,7 @@ order: 31
 status: approved
 author: "Darren Jensen"
 reviewedBy: "Brexton Hansen"
-reviewerRole: "Executive Assistant to the CEO"
+reviewerRole: "Administrative Assistant"
 reviewedOn: 2026-12-10
 reviewRecord: "https://docs.google.com/document/d/1o16aA7Cb9KqajnhnINrhQFEOrGzFGa_Lhjoj_uEX2PM/edit?disco=doco.Oh-Ifvv5TycUKvlB7OA0Og"
 ---

@@ -771,7 +771,7 @@ export const generatedArticles: KnowledgeArticle[] = [
     "author": "Darren Jensen",
     "review": {
       "by": "Brexton Hansen",
-      "role": "Executive Assistant to the CEO",
+      "role": "Administrative Assistant",
       "on": "2026-12-10"
     },
     "hasContent": true,
