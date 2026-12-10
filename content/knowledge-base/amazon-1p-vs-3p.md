@@ -9,13 +9,17 @@ marketplace: ["Amazon"]
 type: "Answer Page"
 difficulty: "Intro"
 updated: 2026-12-10
-publishOn:
+publishOn: 2026-12-22
 tags: ["vendor central", "seller central", "1P", "3P", "amazon vendor"]
 related: ["how-our-model-works", "why-epic-isnt-an-agency", "what-is-epic-global-inc"]
 featured: false
 order: 31
-status: review
+status: approved
 author: "Darren Jensen"
+reviewedBy: "Brexton Hansen"
+reviewerRole: "Executive Assistant to the CEO"
+reviewedOn: 2026-12-10
+reviewRecord: "https://docs.google.com/document/d/1o16aA7Cb9KqajnhnINrhQFEOrGzFGa_Lhjoj_uEX2PM/edit?disco=doco.Oh-Ifvv5TycUKvlB7OA0Og"
 ---
 
 **Short answer:** Amazon Vendor Central is where a brand sells to Amazon as a **1P (first-party) vendor**: Amazon buys the stock at a wholesale cost, then sets the retail price and decides how much to order. Seller Central is where **3P (third-party) sellers** list products on Amazon's marketplace and keep control of their own price, listings and stock. Moving from Vendor Central to Seller Central means someone has to take on the selling work: your own team, or a partner that buys your inventory and sells it for you.

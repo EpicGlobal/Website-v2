@@ -756,8 +756,9 @@ export const generatedArticles: KnowledgeArticle[] = [
     ],
     "type": "Answer Page",
     "difficulty": "Intro",
-    "lastUpdated": "December 10, 2026",
-    "published": "2026-12-10",
+    "lastUpdated": "December 22, 2026",
+    "published": "2026-12-22",
+    "publishOn": "2026-12-22",
     "tags": [
       "vendor central",
       "seller central",
@@ -766,8 +767,13 @@ export const generatedArticles: KnowledgeArticle[] = [
       "amazon vendor"
     ],
     "featured": false,
-    "status": "review",
+    "status": "approved",
     "author": "Darren Jensen",
+    "review": {
+      "by": "Brexton Hansen",
+      "role": "Executive Assistant to the CEO",
+      "on": "2026-12-10"
+    },
     "hasContent": true,
     "related": [
       "how-our-model-works",
