@@ -756,9 +756,9 @@ export const generatedArticles: KnowledgeArticle[] = [
     ],
     "type": "Answer Page",
     "difficulty": "Intro",
-    "lastUpdated": "December 22, 2026",
-    "published": "2026-12-22",
-    "publishOn": "2026-12-22",
+    "lastUpdated": "December 10, 2026",
+    "published": "2026-12-10",
+    "publishOn": "2026-12-10",
     "tags": [
       "vendor central",
       "seller central",

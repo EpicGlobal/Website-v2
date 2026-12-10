@@ -9,7 +9,7 @@ marketplace: ["Amazon"]
 type: "Answer Page"
 difficulty: "Intro"
 updated: 2026-12-10
-publishOn: 2026-12-22
+publishOn: 2026-12-10
 tags: ["vendor central", "seller central", "1P", "3P", "amazon vendor"]
 related: ["how-our-model-works", "why-epic-isnt-an-agency", "what-is-epic-global-inc"]
 featured: false
