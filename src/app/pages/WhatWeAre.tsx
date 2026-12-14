@@ -299,9 +299,6 @@ export function WhatWeAre() {
             </p>
             <DsFlow className="relative mt-8 justify-center" />
           </div>
-          <div className="mt-12 flex justify-center">
-            <CtaButton variant="primary" size="lg" location="What We Are Page - Direct Selling" />
-          </div>
         </div>
       </section>
 
