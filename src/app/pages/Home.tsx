@@ -402,7 +402,7 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
                 Ready for a wholesale trade partner,<br />not another agency?
               </h2>
               <p className={`${LEAD}`}>
-                If you want execution that looks like a system, let&apos;s map your next 90 days.
+                Tell us about your brand and marketplaces, and we&apos;ll show you how buying your inventory and running your Amazon would work.
               </p>
             </div>
             <CtaButton variant="primary" size="lg" location="Final CTA Section" className="shrink-0 self-start md:self-auto" />
