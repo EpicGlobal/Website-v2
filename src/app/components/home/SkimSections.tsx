@@ -180,7 +180,8 @@ export function CompareTable({
 const FIT_HAIR = 'border-white/10 orange:border-[#101828]/15 light:border-gray-200';
 const FIT_DIVIDE = 'divide-white/10 orange:divide-[#101828]/15 light:divide-gray-200';
 
-export function FitColumns() {
+/** compact (Home, Brex Dec 14): only the three "good fit" bullets plus a link to the full list on Our Model. */
+export function FitColumns({ compact = false }: { compact?: boolean } = {}) {
   const fit = [
     'You are an established brand: typically $1M+ a year in sales',
     'You sell through retail or distributor channels and want a partner to operate your marketplaces',
@@ -191,6 +192,31 @@ export function FitColumns() {
     'You want an agency on a retainer',
     'You’re a reseller, not the brand owner',
   ];
+  if (compact) {
+    return (
+      <div className="relative">
+        <div aria-hidden="true" className="pointer-events-none absolute -left-10 -top-8 h-56 w-2/3 rounded-full bg-[var(--pop)] opacity-[0.06] blur-3xl" />
+        <div className={`relative py-7 border-y ${FIT_HAIR}`}>
+          <h3 className={`flex items-center gap-3 text-lg font-semibold mb-5 ${HEAD}`}>
+            <span aria-hidden="true" className="h-5 w-1 rounded-full bg-[var(--pop)]" />A good fit if
+          </h3>
+          <ul className={`divide-y ${FIT_DIVIDE}`}>
+            {fit.map((t) => (
+              <li key={t} className={`flex gap-3 py-3.5 first:pt-0 ${BODY}`}>
+                <Check className={`w-5 h-5 shrink-0 mt-0.5 ${ACCENT}`} aria-hidden="true" />
+                {t}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <p className="mt-5">
+          <Link href="/our-model#who-its-for" className={`text-sm font-semibold underline-offset-4 hover:underline ${HEAD}`}>
+            See who we&apos;re a fit for &rarr;
+          </Link>
+        </p>
+      </div>
+    );
+  }
   return (
     <div className="relative">
       {/* Open layout (Nov 19): two columns split by a hairline, a faint lime light behind the "good fit" side. */}

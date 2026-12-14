@@ -380,7 +380,7 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
         <div className={HOME_INNER}>
           <ChapterMarker id="fit" />
           <h2 className={`${H2} mb-8`}>Is Epic Global the Right Wholesale Partner for Your Brand?</h2>
-          <FitColumns />
+          <FitColumns compact />
         </div>
       </section>
 
