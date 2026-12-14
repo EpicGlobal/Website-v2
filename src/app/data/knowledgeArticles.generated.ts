@@ -75,7 +75,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "why-epic-isnt-an-agency",
     "title": "The Incentive Trap: Why Epic Isn't an Agency",
-    "seoTitle": "Wholesale Trade Partner vs Amazon Agency",
+    "seoTitle": "Amazon Agency Alternative: How We Differ",
     "summary": "Compare Amazon agencies, distributors, Vendor Central and wholesale trade partners by inventory ownership, advertising costs and marketplace accountability.",
     "seoDescription": "Amazon agency or wholesale trade partner? Compare who owns the inventory, who pays for ads and fees, and who is accountable for marketplace results.",
     "category": "Model and Process",
@@ -158,7 +158,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "catalog-hygiene-what-it-is-why-it-matters",
     "title": "What Is Catalog Hygiene on Amazon, and Why Does It Matter?",
-    "seoTitle": "Amazon Catalog Hygiene: Why It Matters",
+    "seoTitle": "Amazon Catalog Hygiene: A Simple Guide",
     "summary": "Catalog hygiene is the disciplined habit of keeping product data clean, consistent, and current across every SKU and marketplace.",
     "seoDescription": "Catalog hygiene means keeping product data clean, consistent and current on every SKU and marketplace. Here is why it protects Amazon sales and how to keep it.",
     "category": "Marketplace Operations",
@@ -248,7 +248,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "campaign-structure-playbook",
     "title": "How Should You Structure Amazon Ad Campaigns?",
-    "seoTitle": "How to Structure Amazon Ad Campaigns",
+    "seoTitle": "Amazon PPC Campaign Structure Guide",
     "summary": "How to build a baseline Amazon ads structure with campaigns by objective, match type and SKU priority, plus naming rules and weekly checks.",
     "seoDescription": "How to build a baseline Amazon ads structure: campaigns by objective, match type and SKU priority, with naming rules and weekly checks.",
     "category": "Advertising Operations",
@@ -312,7 +312,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "creative-testing-loop",
     "title": "How Do You Test Images and Content to Improve Amazon Conversion?",
-    "seoTitle": "How to A/B Test Amazon Listings",
+    "seoTitle": "Amazon A/B Testing: Step-by-Step Guide",
     "summary": "A repeatable cycle for testing one listing element at a time on Amazon, keeping the winner and starting the next test.",
     "seoDescription": "A repeatable loop for testing Amazon main images, titles, A+ content and video with Manage Your Experiments to raise conversion.",
     "category": "Advertising Operations",
@@ -344,7 +344,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "reorder-point-logic-explained",
     "title": "Reorder Point Logic Explained",
-    "seoTitle": "Reorder Point Formula, With Example",
+    "seoTitle": "Reorder Point Formula (With Examples)",
     "summary": "How to calculate a marketplace reorder point from daily demand, full lead time and safety stock, with a worked example.",
     "seoDescription": "How to set a marketplace reorder point from daily demand, full lead time and safety stock, with a worked example and the formulas.",
     "category": "Inventory and Forecasting",
@@ -449,7 +449,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "kpi-glossary",
     "title": "Amazon KPI Glossary: CTR, ACoS, TACoS, ROAS and Conversion Rate Explained",
-    "seoTitle": "Amazon KPI Glossary: ACoS, TACoS, ROAS",
+    "seoTitle": "Amazon KPIs Explained: ACoS, TACoS, ROAS",
     "summary": "Definitions and calculation methods for key marketplace performance metrics.",
     "seoDescription": "Plain definitions, formulas and how to read the marketplace KPIs that matter: CTR, CPC, ACoS, ROAS, TACoS, conversion rate, organic sales share and more.",
     "category": "Data and Reporting",
@@ -732,7 +732,7 @@ export const generatedArticles: KnowledgeArticle[] = [
   {
     "slug": "amazon-1p-vs-3p",
     "title": "Amazon Vendor Central vs Seller Central: What Changes When You Move From 1P to 3P?",
-    "seoTitle": "Amazon 1P vs 3P: Vendor vs Seller Central",
+    "seoTitle": "Amazon 1P vs 3P: Pros, Cons & Fees",
     "summary": "Vendor Central (1P) means Amazon buys your stock and sets the price. Seller Central (3P) means a seller controls price, listings and stock. Here is what changes when a brand moves from 1P to 3P, and the options if Vendor Central isn't working.",
     "seoDescription": "Amazon Vendor Central vs Seller Central explained: who sets the price, which fees apply, what changes when you move from 1P to 3P, and the options for brands.",
     "category": "Model and Process",

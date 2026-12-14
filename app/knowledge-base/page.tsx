@@ -4,7 +4,7 @@ import { FAQS } from '@/app/data/faqs';
 import { createPageMetadata } from '@/site/site-config';
 
 export const metadata = createPageMetadata({
-  title: 'Amazon and Marketplace Guides for Brands',
+  title: 'Free Amazon Guides for Brands',
   description:
     'Operator-grade playbooks, checklists and definitions for running Amazon, Walmart and international marketplaces: advertising, inventory and brand protection.',
   path: '/knowledge-base',

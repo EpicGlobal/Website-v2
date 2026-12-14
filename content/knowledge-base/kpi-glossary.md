@@ -1,6 +1,6 @@
 ---
 title: "Amazon KPI Glossary: CTR, ACoS, TACoS, ROAS and Conversion Rate Explained"
-seoTitle: "Amazon KPI Glossary: ACoS, TACoS, ROAS"
+seoTitle: "Amazon KPIs Explained: ACoS, TACoS, ROAS"
 summary: "Definitions and calculation methods for key marketplace performance metrics."
 seoDescription: "Plain definitions, formulas and how to read the marketplace KPIs that matter: CTR, CPC, ACoS, ROAS, TACoS, conversion rate, organic sales share and more."
 category: "Data and Reporting"

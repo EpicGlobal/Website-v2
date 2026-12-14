@@ -1,6 +1,6 @@
 ---
 title: "The Incentive Trap: Why Epic Isn't an Agency"
-seoTitle: "Wholesale Trade Partner vs Amazon Agency"
+seoTitle: "Amazon Agency Alternative: How We Differ"
 seoDescription: "Amazon agency or wholesale trade partner? Compare who owns the inventory, who pays for ads and fees, and who is accountable for marketplace results."
 summary: "Compare Amazon agencies, distributors, Vendor Central and wholesale trade partners by inventory ownership, advertising costs and marketplace accountability."
 category: "Model and Process"

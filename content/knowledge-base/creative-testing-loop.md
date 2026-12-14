@@ -1,6 +1,6 @@
 ---
 title: "How Do You Test Images and Content to Improve Amazon Conversion?"
-seoTitle: "How to A/B Test Amazon Listings"
+seoTitle: "Amazon A/B Testing: Step-by-Step Guide"
 summary: "A repeatable cycle for testing one listing element at a time on Amazon, keeping the winner and starting the next test."
 seoDescription: "A repeatable loop for testing Amazon main images, titles, A+ content and video with Manage Your Experiments to raise conversion."
 category: "Advertising Operations"

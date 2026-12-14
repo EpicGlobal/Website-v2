@@ -1,6 +1,6 @@
 ---
 title: "Amazon Vendor Central vs Seller Central: What Changes When You Move From 1P to 3P?"
-seoTitle: "Amazon 1P vs 3P: Vendor vs Seller Central"
+seoTitle: "Amazon 1P vs 3P: Pros, Cons & Fees"
 summary: "Vendor Central (1P) means Amazon buys your stock and sets the price. Seller Central (3P) means a seller controls price, listings and stock. Here is what changes when a brand moves from 1P to 3P, and the options if Vendor Central isn't working."
 seoDescription: "Amazon Vendor Central vs Seller Central explained: who sets the price, which fees apply, what changes when you move from 1P to 3P, and the options for brands."
 category: "Model and Process"
