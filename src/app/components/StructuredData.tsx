@@ -226,7 +226,7 @@ export const websiteSchema = {
   // Google's site-name fallbacks, so results say "Epic Global" (not the bare domain or another Epic).
   alternateName: [...siteConfig.alternateName, 'epicglobalinc.com'],
   url: siteConfig.url,
-  description: 'Amazon wholesale trade partner, authorized reseller and marketplace operator: purchases brand inventory at negotiated wholesale prices and sells it on Amazon, Walmart, eBay, TikTok Shop, Temu and other international marketplaces',
+  description: 'Amazon wholesale trade partner and authorized reseller: buys brand inventory at a negotiated wholesale price and, under its standard model, takes on the advertising, marketplace fees, fulfillment and day-to-day selling on Amazon, Walmart and international marketplaces, at its own expense',
   publisher: organizationReference,
 };
 
