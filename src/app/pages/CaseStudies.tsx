@@ -74,9 +74,8 @@ export function CaseStudies() {
           <ChapterMarker n={1} label="Real results" />
           <h1 className={`${H1} mb-6`}>Case studies: results and offers from real brands</h1>
           <p className={`${LEAD} max-w-3xl`}>
-            What happened when Epic took over a brand&apos;s marketplace selling: the starting problem, what we changed and the numbers:
-            measured results from the brand&apos;s account data or, where marked, a projection from Epic&apos;s offer. Epic buys the inventory at negotiated wholesale prices, sells it on Amazon and other marketplaces, and pays
-            the advertising, fees and fulfillment.
+            What changed when Epic took over a brand&apos;s marketplace selling: the starting problem, what we did and the numbers.
+            Results are measured from the brand&apos;s account data unless marked as a projection from Epic&apos;s offer.
           </p>
         </div>
       </section>
