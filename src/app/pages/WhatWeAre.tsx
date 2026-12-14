@@ -155,7 +155,8 @@ export function WhatWeAre() {
                 .
               </p>
             </div>
-            <div>
+            {/* Phones: hidden (Brex Dec 14); the five steps below say the same thing. */}
+            <div className="hidden lg:block">
               <h2 className="sr-only">The model in four lines</h2>
               <ol className="relative pl-7">
                 {/* The rail: a faint line the full height; each Epic line lights its own stretch of it. */}
