@@ -8,7 +8,7 @@ export const metadata = createPageMetadata({
   description:
     "Answers about Epic's wholesale model: 1P vs 3P on Amazon, who pays ads and fees, our warehouse, unauthorized sellers and where we sell in about 40 countries.",
   path: '/faq',
-  keywords: ['faq', 'marketplace operator faq', 'wholesale trade partner faq', 'Amazon 1P vs 3P'],
+  keywords: ['faq', 'wholesale trade partner faq', 'Amazon 1P vs 3P'],
 });
 
 export default function FAQPage() {

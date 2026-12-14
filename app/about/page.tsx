@@ -8,7 +8,7 @@ export const metadata = createPageMetadata({
   path: '/about',
   keywords: [
     'about epic global',
-    'marketplace operator',
+    'amazon wholesale partner',
     'global ecommerce operations',
   ],
 });
