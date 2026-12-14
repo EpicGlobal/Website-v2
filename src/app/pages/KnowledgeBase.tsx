@@ -3,7 +3,7 @@
 import { usePathname, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
-import { Search, Book, Lightbulb, CheckSquare, BookOpen, HelpCircle, Sparkles } from 'lucide-react';
+import { Search, Book, Lightbulb, ArrowLeftRight, BookOpen, HelpCircle, Sparkles } from 'lucide-react';
 import { StructuredData, websiteReference } from '@/app/components/StructuredData';
 import { CtaButton } from '@/app/components/CtaButton';
 import { ACCENT, BODY, CHAPTER, H1, H2, HEAD, INNER, LEAD, MUTED, PAGE_BG, QUIET_BUTTON, RULE } from '@/app/components/story/tokens';
@@ -164,10 +164,11 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles, faq
       link: '/knowledge-base?category=Marketplace+Operations',
     },
     {
-      icon: CheckSquare,
-      title: 'Checklists',
-      description: 'Ready-to-use checklists for every stage.',
-      link: '/knowledge-base?category=Templates+and+Downloads',
+      // Dec 14 2026 (Brex): replaces "Checklists" (no checklist articles yet), keeping six cards.
+      icon: ArrowLeftRight,
+      title: '1P vs 3P',
+      description: 'Vendor Central or Seller Central: what changes when you move.',
+      link: '/knowledge-base/amazon-1p-vs-3p',
     },
     {
       icon: BookOpen,
