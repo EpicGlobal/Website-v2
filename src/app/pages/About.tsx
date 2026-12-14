@@ -4,7 +4,7 @@ import image_7827c6003ae306e0f9f630e11162a9aa55ffdd3f from '@/assets/7827c6003ae
 import Image from 'next/image';
 import { useRef } from 'react';
 import { Box, Flag, Globe2, Linkedin, MapPin, Megaphone, Star, Store, Warehouse, type LucideIcon } from 'lucide-react';
-import { MARKETPLACE_COUNT } from '@/app/data/markets';
+import { COUNTRY_COUNT, MARKETPLACE_COUNT } from '@/app/data/markets';
 import { CARD, ICON_TILE } from '@/app/components/home/homeStyles';
 import { StructuredData, founderSchema, getWebPageSchema, organizationSchema, organizationRef } from '@/app/components/StructuredData';
 import { GlobalReachMap } from '@/app/components/GlobalReachMap';
@@ -84,7 +84,8 @@ export function About() {
     { label: 'Building partnerships on Amazon since', value: '2015', icon: Flag },
     { label: 'Marketplaces we sell on', value: String(MARKETPLACE_COUNT), icon: Store },
     { label: 'Headquarters', value: 'Lindon, Utah', icon: MapPin },
-    { label: 'Countries in our marketplace reach', value: '~40', icon: Globe2 },
+    // Dec 14 2026 (Brex): same number as the map below.
+    { label: 'Countries in our marketplace reach', value: String(COUNTRY_COUNT), icon: Globe2 },
   ];
 
   const aboutPageSchema = getWebPageSchema({
