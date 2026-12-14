@@ -189,18 +189,16 @@ export function KnowledgeArticle({ article, related: relatedArticles, body }: Kn
         </section>
       )}
 
-      {/* CTA */}
-      {siteConfig.bookACallEnabled ? (
-        <section className={CHAPTER}>
-          <div className={INNER}>
-            <h2 className={`${H2} mb-4`}>Ready to see how this works for your brand?</h2>
-            <p className={`text-lg leading-relaxed max-w-2xl mb-8 ${BODY}`}>
-              Let&apos;s walk through your catalog, marketplace presence, and growth goals.
-            </p>
-            <CtaButton variant="primary" size="lg" location="Knowledge Article Page - Bottom CTA" />
-          </div>
-        </section>
-      ) : null}
+      {/* CTA: Contact us (booking off) */}
+      <section className={CHAPTER}>
+        <div className={INNER}>
+          <h2 className={`${H2} mb-4`}>Ready to see how this works for your brand?</h2>
+          <p className={`text-lg leading-relaxed max-w-2xl mb-8 ${BODY}`}>
+            Let&apos;s walk through your catalog, marketplace presence, and growth goals.
+          </p>
+          <CtaButton variant="primary" size="lg" location="Knowledge Article Page - Bottom CTA" />
+        </div>
+      </section>
     </div>
   );
 }

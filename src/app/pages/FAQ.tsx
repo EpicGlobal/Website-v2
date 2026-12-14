@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 import { FaqAccordion } from '@/app/components/FaqAccordion';
 import { StructuredData, getFAQPageSchema } from '@/app/components/StructuredData';
 import { CtaButton } from '@/app/components/CtaButton';
-import { BODY, H1, H2, INNER, LEAD, PAGE_BG, POP_BUTTON, QUIET_BUTTON } from '@/app/components/story/tokens';
+import { BODY, H1, H2, INNER, LEAD, PAGE_BG, QUIET_BUTTON } from '@/app/components/story/tokens';
 import { siteConfig } from '@/site/site-config';
 import { FAQS, faqSlug, type FaqLink } from '@/app/data/faqs';
 
@@ -59,8 +59,7 @@ export function FAQ({ links = {} }: { links?: Record<string, FaqLink> }) {
           </p>
           <div className="flex flex-col sm:flex-row sm:items-center gap-4">
             <CtaButton variant="primary" size="lg" location="FAQ Page - Still Have Questions CTA" />
-            {/* With booking switched off, "See How It Works" is the page's one main action. */}
-            <Link href="/our-model" className={`${siteConfig.bookACallEnabled ? QUIET_BUTTON : POP_BUTTON} self-start sm:self-auto`}>
+            <Link href="/our-model" className={`${QUIET_BUTTON} self-start sm:self-auto`}>
               See How It Works
             </Link>
           </div>

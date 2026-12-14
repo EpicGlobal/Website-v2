@@ -16,7 +16,7 @@ import { CtaButton } from '@/app/components/CtaButton';
 import { DeferredMount } from '@/app/components/DeferredMount';
 import { useScrollStory, type StoryExtra } from '@/app/components/story/useScrollStory';
 import { ChapterMarker as KitChapterMarker, ChapterRail } from '@/app/components/story/StoryKit';
-import { ACCENT, BODY, CHAPTER, H2, H3, HEAD, LEAD, MUTED, PAGE_BG, POP_BUTTON, QUIET_BUTTON, RULE } from '@/app/components/story/tokens';
+import { ACCENT, BODY, CHAPTER, H2, H3, HEAD, LEAD, MUTED, PAGE_BG, QUIET_BUTTON, RULE } from '@/app/components/story/tokens';
 import '@/app/components/story/story.css';
 
 /** Homepage width: every chapter matches How it works (max-w-7xl), Brex Nov 16. */
@@ -98,8 +98,8 @@ const CHAPTERS = [
 
 type ChapterId = (typeof CHAPTERS)[number]['id'];
 
-/** The final call-to-action chapter only exists while booking a call is switched on. */
-const VISIBLE_CHAPTERS = CHAPTERS.filter((c) => c.id !== 'next-step' || siteConfig.bookACallEnabled);
+/** Every chapter shows; the last one is the Contact us call to action while booking is off. */
+const VISIBLE_CHAPTERS = CHAPTERS;
 
 function ChapterMarker({ id, accent }: { id: ChapterId; accent?: string }) {
   const n = VISIBLE_CHAPTERS.findIndex((c) => c.id === id) + 1;
@@ -246,19 +246,16 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
                 Epic Global Inc. is an Amazon wholesale trade partner, meaning an authorized Amazon reseller that buys your inventory at a negotiated wholesale price. Under our standard model, we then take on the advertising, marketplace fees, fulfillment and day-to-day selling across Amazon, Walmart and international markets, at our expense.
                 <strong className={`block mt-3 text-xl sm:text-2xl font-semibold ${HEAD}`}>You keep the brand.</strong>
               </p>
-              {/* Phones: the button at its natural width, centered, with "How it works" centered under it. */}
+              {/* Two choices: Contact us (main) and View Case Studies. Phones: stacked and centered. */}
               <div className="flex flex-col items-center sm:flex-row sm:items-center gap-4">
                 <CtaButton variant="primary" size="lg" location="Hero Section" />
                 <Link
                   href="/case-studies"
                   onClick={() => trackClick('View Case Studies', 'CTA Button', { location: 'Hero Section' })}
-                  className={siteConfig.bookACallEnabled ? QUIET_BUTTON : POP_BUTTON}
+                  className={QUIET_BUTTON}
                 >
                   View Case Studies
                 </Link>
-                <a href="#model" className={`text-base font-semibold underline-offset-4 hover:underline ${HEAD}`}>
-                  How it works &darr;
-                </a>
               </div>
             </div>
             {/* Decorative: loads after the text and buttons, when the browser is idle */}
@@ -322,11 +319,9 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
               );
             })}
             footer={
-              siteConfig.bookACallEnabled ? (
-                <div className="flex flex-col sm:flex-row gap-4">
-                  <CtaButton variant="secondary" size="md" location="Model Section" />
-                </div>
-              ) : null
+              <div className="flex flex-col sm:flex-row gap-4">
+                <CtaButton variant="secondary" size="md" location="Model Section" />
+              </div>
             }
           />
         </div>
@@ -397,25 +392,23 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
         </div>
       </section>
 
-      {/* 07 Next step: the closing call to action (only while booking a call is switched on). */}
-      {siteConfig.bookACallEnabled ? (
-        <section id="next-step" data-chapter className="scroll-mt-20 pt-16 pb-24 px-4 sm:px-6 lg:px-8">
-          <div data-story="fade-up" className={HOME_INNER}>
-            <ChapterMarker id="next-step" />
-            <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8">
-              <div className="max-w-2xl">
-                <h2 className={`text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight mb-5 ${HEAD}`}>
-                  Ready for a wholesale trade partner,<br />not another agency?
-                </h2>
-                <p className={`${LEAD}`}>
-                  If you want execution that looks like a system, let&apos;s map your next 90 days.
-                </p>
-              </div>
-              <CtaButton variant="primary" size="lg" location="Final CTA Section" className="shrink-0 self-start md:self-auto" />
+      {/* 07 Next step: the closing call to action (Contact us while booking is off). */}
+      <section id="next-step" data-chapter className="scroll-mt-20 pt-16 pb-24 px-4 sm:px-6 lg:px-8">
+        <div data-story="fade-up" className={HOME_INNER}>
+          <ChapterMarker id="next-step" />
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8">
+            <div className="max-w-2xl">
+              <h2 className={`text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight mb-5 ${HEAD}`}>
+                Ready for a wholesale trade partner,<br />not another agency?
+              </h2>
+              <p className={`${LEAD}`}>
+                If you want execution that looks like a system, let&apos;s map your next 90 days.
+              </p>
             </div>
+            <CtaButton variant="primary" size="lg" location="Final CTA Section" className="shrink-0 self-start md:self-auto" />
           </div>
-        </section>
-      ) : null}
+        </div>
+      </section>
     </div>
   );
 }

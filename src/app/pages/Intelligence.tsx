@@ -12,7 +12,7 @@ import { StructuredData, getWebPageSchema } from '@/app/components/StructuredDat
 import { CtaButton } from '@/app/components/CtaButton';
 import { QuickAnswers } from '@/app/components/QuickAnswers';
 import { useScrollStory, type StoryExtra } from '@/app/components/story/useScrollStory';
-import { ChapterMarker as KitChapterMarker, ChapterRail, PopLink } from '@/app/components/story/StoryKit';
+import { ChapterMarker as KitChapterMarker, ChapterRail } from '@/app/components/story/StoryKit';
 import { ACCENT, BODY, CARD_HOVER, CHAPTER, H1, H2, H3, HEAD, INNER, LEAD, MUTED, PAGE_BG, QUIET_BUTTON } from '@/app/components/story/tokens';
 import '@/app/components/story/story.css';
 import { siteConfig } from '@/site/site-config';
@@ -281,15 +281,11 @@ export function Intelligence() {
               <h2 className={`${H2} mb-4`}>You don&apos;t build the system. Epic runs it for you.</h2>
               <p className={`text-lg leading-relaxed ${BODY}`}>
                 Epic purchases your inventory and manages marketplace operations through its people, systems and data.
-                {siteConfig.bookACallEnabled ? " Let's map what that looks like for your brand." : null}
+                {" Let's map what that looks like for your brand."}
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4 shrink-0">
-              {siteConfig.bookACallEnabled ? (
-                <CtaButton variant="primary" size="lg" location="Intelligence Page CTA" />
-              ) : (
-                <PopLink href="/our-model">See how our model works</PopLink>
-              )}
+              <CtaButton variant="primary" size="lg" location="Intelligence Page CTA" />
               <Link href="/case-studies" className={QUIET_BUTTON}>
                 View Case Studies
               </Link>

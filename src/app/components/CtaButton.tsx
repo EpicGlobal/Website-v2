@@ -139,7 +139,18 @@ export function CtaButton({
   }, [isHovering]);
 
   if (!siteConfig.bookACallEnabled) {
-    return null;
+    // Dec 14 2026 (Brex): while booking is off, every page's call to action is "Contact us" and goes to the
+    // /contact lead form. No calendar, no pop-up, no hover auto-open.
+    return (
+      <Link
+        href="/contact"
+        data-primary-cta="true"
+        onClick={() => trackClick('Contact us', 'CTA Button', { location, button_style: variant })}
+        className={`relative inline-flex items-center justify-center overflow-hidden rounded-lg font-medium transition-all duration-300 hover:scale-105 active:scale-95 ${sizeClasses[size]} ${variantClasses[variant]} ${className}`}
+      >
+        Contact us
+      </Link>
+    );
   }
 
   return (

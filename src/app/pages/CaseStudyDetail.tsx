@@ -6,7 +6,6 @@ import { ArrowRight, ArrowUp } from 'lucide-react';
 import { StructuredData, getBreadcrumbSchema, getCaseStudySchema } from '@/app/components/StructuredData';
 import { CtaButton } from '@/app/components/CtaButton';
 import { Byline } from '@/app/components/reading/Byline';
-import { PopLink } from '@/app/components/story/StoryKit';
 import { ACCENT, BODY, CARD_HOVER, H1, H2, H3, HEAD, INNER, LEAD, MUTED, PAGE_BG, RULE } from '@/app/components/story/tokens';
 import '@/app/components/story/story.css';
 import { ProofMetrics } from '@/app/components/proof/ProofKit';
@@ -228,13 +227,7 @@ export function CaseStudyDetail({ study }: { study: CaseStudy }) {
                 Tell us about your brand and marketplaces. We&apos;ll show you how buying your inventory and running your Amazon would work.
               </p>
             </div>
-            {siteConfig.bookACallEnabled ? (
-              <CtaButton variant="primary" size="lg" location={`Case Study ${study.brand} - Final CTA`} className="shrink-0 self-start sm:self-auto" />
-            ) : (
-              <PopLink href={siteConfig.primaryCtaHref} className="shrink-0 self-start sm:self-auto">
-                Request an Assessment
-              </PopLink>
-            )}
+            <CtaButton variant="primary" size="lg" location={`Case Study ${study.brand} - Final CTA`} className="shrink-0 self-start sm:self-auto" />
           </div>
         </div>
       </section>

@@ -195,7 +195,8 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
           <AdsLifecycleTracker />
           <main id="main-content">{children}</main>
           {isCampaignLandingPage ? null : <Footer />}
-          {showBookingPrompts ? <StickyCtaMobile /> : null}
+          {/* Phones: the sticky "Contact us" bar (booking off) or booking bar (booking on); not on campaign pages or /contact itself. */}
+          {isCampaignLandingPage || pathname === '/contact' ? null : <StickyCtaMobile />}
           {showBookingPrompts ? <ExitIntentPopup /> : null}
           <PrivacyConsentBanner />
         </div>

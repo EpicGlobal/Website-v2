@@ -13,7 +13,7 @@ import { QuickAnswers } from '@/app/components/QuickAnswers';
 import { CompareTable } from '@/app/components/ourmodel/CompareTable';
 import { FitColumns } from '@/app/components/home/SkimSections';
 import { useScrollStory, type StoryExtra } from '@/app/components/story/useScrollStory';
-import { ChapterMarker as KitChapterMarker, ChapterRail, PopLink, WordFill } from '@/app/components/story/StoryKit';
+import { ChapterMarker as KitChapterMarker, ChapterRail, WordFill } from '@/app/components/story/StoryKit';
 import { ACCENT, BODY, CARD_HOVER, CHAPTER, H1, H2, H3, HEAD, INNER, LEAD, MUTED, PAGE_BG, QUIET_BUTTON } from '@/app/components/story/tokens';
 import '@/app/components/story/story.css';
 import { siteConfig } from '@/site/site-config';
@@ -299,12 +299,9 @@ export function WhatWeAre() {
             </p>
             <DsFlow className="relative mt-8 justify-center" />
           </div>
-          {/* Shows only when booking is turned on (same rule as every other booking button). */}
-          {siteConfig.bookACallEnabled ? (
-            <div className="mt-12 flex justify-center">
-              <CtaButton variant="primary" size="lg" location="What We Are Page - Direct Selling" />
-            </div>
-          ) : null}
+          <div className="mt-12 flex justify-center">
+            <CtaButton variant="primary" size="lg" location="What We Are Page - Direct Selling" />
+          </div>
         </div>
       </section>
 
@@ -329,14 +326,9 @@ export function WhatWeAre() {
             </div>
             <div className="flex flex-col sm:flex-row gap-4 shrink-0 self-start sm:self-auto">
               <CtaButton variant="primary" size="lg" location="What We Are Page - Final CTA" />
-              {/* While booking is off, the FAQ is the page's main next step, so it takes the pop button. */}
-              {siteConfig.bookACallEnabled ? (
-                <Link href="/faq" className={QUIET_BUTTON}>
-                  View FAQ
-                </Link>
-              ) : (
-                <PopLink href="/faq">View FAQ</PopLink>
-              )}
+              <Link href="/faq" className={QUIET_BUTTON}>
+                View FAQ
+              </Link>
             </div>
           </div>
         </div>

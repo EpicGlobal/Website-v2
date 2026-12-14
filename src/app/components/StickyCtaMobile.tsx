@@ -11,7 +11,11 @@ export function StickyCtaMobile() {
   const [buttonText, setButtonText] = useState(getDefaultCtaVariant());
   const { trackClick, trackCtaButtonClick } = useAnalytics();
 
+  // Dec 14 2026 (Brex): with booking off, the phone bar says "Contact us" and opens the /contact lead form (no calendar).
+  const booking = siteConfig.bookACallEnabled;
+
   useEffect(() => {
+    if (!siteConfig.bookACallEnabled) return;
     setButtonText(readOrCreateCtaVariant());
   }, []);
 
@@ -83,6 +87,10 @@ export function StickyCtaMobile() {
   };
 
   const handleAnchorClick = (event: MouseEvent<HTMLAnchorElement>) => {
+    if (!booking) {
+      trackClick('Contact us', 'CTA Button', { location: 'Mobile Sticky CTA', button_style: 'primary' });
+      return;
+    }
     if (
       event.defaultPrevented ||
       event.button !== 0 ||
@@ -106,17 +114,17 @@ export function StickyCtaMobile() {
     <>
       <div className="fixed bottom-0 left-0 right-0 z-40 p-4 bg-gradient-to-t from-black via-black/95 to-transparent dark:from-black dark:via-black/95 dark:to-transparent orange:from-orange-900/50 orange:via-orange-900/40 orange:to-transparent water:from-emerald-900/50 water:via-emerald-900/40 water:to-transparent leaf:from-sky-900/50 leaf:via-sky-900/40 leaf:to-transparent soft-dark:from-lime-900/50 soft-dark:via-lime-900/40 soft-dark:to-transparent light:from-gray-200/50 light:via-gray-200/40 light:to-transparent md:hidden">
         <Link
-          href={siteConfig.primaryCtaHref}
+          href={booking ? siteConfig.primaryCtaHref : '/contact'}
           data-primary-cta="true"
-          aria-haspopup="dialog"
+          aria-haspopup={booking ? 'dialog' : undefined}
           onClick={handleAnchorClick}
-          className="relative w-full overflow-hidden rounded-lg bg-gradient-to-r from-cyan-500 via-cyan-300 to-cyan-500 py-4 text-lg font-semibold text-white shadow-lg shadow-cyan-500/25 transition-all duration-300 active:scale-95 animate-shimmer-ltr dark:from-cyan-500 dark:via-cyan-300 dark:to-cyan-500 dark:shadow-cyan-500/25 leaf:from-sky-500 leaf:via-sky-400 leaf:to-sky-500 leaf:text-white leaf:shadow-sky-500/25 water:from-emerald-600 water:via-emerald-400 water:to-emerald-600 water:text-white water:shadow-emerald-500/25 light:from-cyan-500 light:via-cyan-300 light:to-cyan-500 light:shadow-cyan-500/25 orange:from-orange-500 orange:via-orange-400 orange:to-orange-500 orange:shadow-orange-500/25"
+          className="relative block w-full overflow-hidden rounded-lg bg-[var(--pop)] py-4 text-center text-lg font-semibold text-[var(--on-pop)] shadow-lg shadow-black/30 transition-all duration-300 hover:bg-[var(--pop-hover)] active:scale-95"
         >
-          {buttonText}
+          {booking ? buttonText : 'Contact us'}
         </Link>
       </div>
 
-      <HubSpotModal isOpen={showModal} onClose={() => setShowModal(false)} />
+      {booking ? <HubSpotModal isOpen={showModal} onClose={() => setShowModal(false)} /> : null}
     </>
   );
 }
