@@ -1,4 +1,10 @@
 import { siteConfig } from '@/site/site-config';
+import { AUTHOR_BIOS } from '@/app/data/authors';
+import { MARKETPLACE_PLATFORMS } from '@/app/data/markets';
+import { countryData } from '@/app/data/markets';
+
+/** The countries on the About map (src/app/data/markets.ts). */
+const AREA_SERVED = countryData.map((c) => c.country);
 
 interface StructuredDataProps {
   data: unknown;
@@ -24,14 +30,13 @@ const serviceDefinitions = [
     name: 'Inventory + Purchasing Model',
     serviceType: 'Wholesale inventory purchasing',
     description:
-      'Epic Global buys inventory at agreed wholesale pricing, takes ownership, and operates the retail marketplace model directly.',
+      'Epic Global purchases inventory at negotiated wholesale pricing, takes ownership, and operates the retail marketplace model directly.',
   },
   {
     slug: 'marketplace-operations',
     name: 'Marketplace Operations',
     serviceType: 'Marketplace management',
-    description:
-      'Daily execution across Amazon, Walmart, eBay, and other approved marketplaces including listings, catalog hygiene, and operating workflows.',
+    description: `Daily execution across ${MARKETPLACE_PLATFORMS.slice(0, -1).join(', ')} and ${MARKETPLACE_PLATFORMS.at(-1)}, including listings, catalog hygiene, and operating workflows.`,
   },
   {
     slug: 'global-expansion',
@@ -78,15 +83,51 @@ const serviceDefinitions = [
 ] as const;
 
 const organizationReference = {
+  '@type': 'Organization',
   '@id': organizationId,
+  name: siteConfig.name,
+  url: siteConfig.url,
+  logo: { '@type': 'ImageObject', url: `${siteConfig.url}${siteConfig.logo}` },
 };
+
+export const websiteReference = {
+  '@type': 'WebSite',
+  '@id': websiteId,
+  name: siteConfig.name,
+  url: siteConfig.url,
+};
+
+/** Organization reference for author/publisher on articles. */
+export const organizationRef = organizationReference;
+
+/** Article author: the named writer when the front matter has one, otherwise Epic Global Inc. (matches the Byline). */
+export function articleAuthor(name?: string) {
+  if (!name) return organizationReference;
+  const bio = AUTHOR_BIOS[name];
+  return { '@type': 'Person', name, ...(bio ? { jobTitle: bio.jobTitle, description: bio.bio } : {}), worksFor: organizationReference };
+}
+
+/**
+ * The WebPage around an article or case study. reviewedBy and lastReviewed appear only when a review is recorded
+ * (front matter reviewedBy, reviewerRole, reviewedOn and reviewRecord), the same rule as the visible Byline.
+ */
+export function reviewedPage(url: string, review?: { by: string; role: string; on: string }) {
+  return {
+    '@type': 'WebPage',
+    '@id': url,
+    ...(review
+      ? { reviewedBy: { '@type': 'Person', name: review.by, jobTitle: review.role, worksFor: organizationReference }, lastReviewed: review.on }
+      : {}),
+  };
+}
 
 export const founderSchema = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   '@id': founderId,
   name: siteConfig.founderName,
-  jobTitle: 'Founder',
+  jobTitle: 'Founder & CEO',
+  description: "Glen Jensen is the founder and CEO of Epic Global Inc., an Amazon wholesale trade partner, authorized reseller and marketplace operator. He founded Epic on a simple principle: brands deserve a better way to succeed in ecommerce. Instead of an agency, Epic buys brands' inventory with its own capital and runs their marketplaces.",
   url: siteConfig.founderLinkedIn,
   sameAs: [siteConfig.founderLinkedIn],
   worksFor: organizationReference,
@@ -100,7 +141,7 @@ export const serviceSchemas = serviceDefinitions.map((service) => ({
   serviceType: service.serviceType,
   description: service.description,
   provider: organizationReference,
-  areaServed: siteConfig.areaServed,
+  areaServed: AREA_SERVED,
   audience: {
     '@type': 'BusinessAudience',
     audienceType: 'Brands selling on ecommerce marketplaces',
@@ -123,6 +164,7 @@ export const organizationSchema = {
     '@type': 'Place',
     name: siteConfig.headquarters,
   },
+  alternateName: siteConfig.alternateName,
   sameAs: siteConfig.organizationSameAs,
   founder: {
     '@id': founderId,
@@ -135,12 +177,13 @@ export const organizationSchema = {
     postalCode: siteConfig.postalCode,
     addressCountry: siteConfig.countryCode,
   },
+  telephone: siteConfig.telephone,
   contactPoint: [
     {
       '@type': 'ContactPoint',
       contactType: 'Sales',
-      email: siteConfig.contactEmail,
-      areaServed: siteConfig.areaServed,
+      telephone: siteConfig.telephone,
+      areaServed: AREA_SERVED,
       availableLanguage: ['English'],
     },
     {
@@ -156,8 +199,8 @@ export const organizationSchema = {
       availableLanguage: ['English'],
     },
   ],
-  areaServed: siteConfig.areaServed,
-  knowsAbout: siteConfig.knowsAbout,
+  areaServed: AREA_SERVED,
+  knowsAbout: [...siteConfig.knowsAbout, ...MARKETPLACE_PLATFORMS.map((name) => (name === 'Walmart' ? 'Walmart Marketplace' : name))],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     '@id': serviceCatalogId,
@@ -166,7 +209,10 @@ export const organizationSchema = {
       '@type': 'ListItem',
       position: index + 1,
       item: {
+        '@type': 'Service',
         '@id': service['@id'],
+        name: service.name,
+        url: service.url,
       },
     })),
   },
@@ -177,8 +223,10 @@ export const websiteSchema = {
   '@type': 'WebSite',
   '@id': websiteId,
   name: siteConfig.name,
+  // Google's site-name fallbacks, so results say "Epic Global" (not the bare domain or another Epic).
+  alternateName: [...siteConfig.alternateName, 'epicglobalinc.com'],
   url: siteConfig.url,
-  description: 'Global marketplace operator and technology platform for end-to-end ecommerce execution',
+  description: 'Amazon wholesale trade partner and authorized reseller: buys brand inventory at a negotiated wholesale price and, under its standard model, takes on the advertising, marketplace fees, fulfillment and day-to-day selling on Amazon, Walmart and international marketplaces, at its own expense',
   publisher: organizationReference,
 };
 
@@ -206,9 +254,7 @@ export function getWebPageSchema(
     '@type': 'WebPage',
     ...pageData,
     about: organizationReference,
-    isPartOf: {
-      '@id': websiteId,
-    },
+    isPartOf: websiteReference,
     publisher: organizationReference,
   };
 }
@@ -265,15 +311,18 @@ export function getBreadcrumbSchema(items: Array<{ name: string; url: string }>)
 export function getCaseStudySchema(
   title: string,
   description: string,
-  datePublished: string,
+  datePublished: string | undefined,
   url: string,
+  image?: string,
 ) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: title,
     description,
-    datePublished,
+    ...(datePublished ? { datePublished } : {}),
+    ...(image ? { image: [image] } : {}),
+    mainEntityOfPage: reviewedPage(url),
     author: organizationReference,
     publisher: {
       '@type': 'Organization',

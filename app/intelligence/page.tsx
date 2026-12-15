@@ -2,15 +2,15 @@ import { Intelligence } from '@/app/pages/Intelligence';
 import { createPageMetadata } from '@/site/site-config';
 
 export const metadata = createPageMetadata({
-  title: 'AI Intelligence',
+  title: 'Amazon Brand Protection & Analytics',
   description:
-    "Epic Global's intelligence layer covers predictive demand, autonomous channel optimization, and brand protection for marketplace commerce.",
+    "How Epic Global uses analytics, demand forecasting and reporting to run brands' Amazon and international marketplace sales, with shared dashboards and reviews.",
   path: '/intelligence',
   keywords: [
-    'marketplace ai',
-    'commerce intelligence',
-    'predictive demand',
-    'brand protection ai',
+    'amazon brand protection',
+    'amazon brand protection services',
+    'amazon marketplace analytics',
+    'demand forecasting',
   ],
 });
 

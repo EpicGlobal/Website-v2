@@ -1,10 +1,12 @@
 import { KnowledgeBase, type KnowledgeBaseFilters } from '@/app/pages/KnowledgeBase';
+import { faqLearnMore, publishedArticles, toArticleCard } from '@/app/data/knowledgeArticles';
+import { FAQS } from '@/app/data/faqs';
 import { createPageMetadata } from '@/site/site-config';
 
 export const metadata = createPageMetadata({
-  title: 'Knowledge Base',
+  title: 'Free Amazon Guides for Brands',
   description:
-    'Operator-grade guides on marketplace expansion, advertising operations, inventory management, brand protection, and ecommerce execution.',
+    'Operator-grade playbooks, checklists and definitions for running Amazon, Walmart and international marketplaces: advertising, inventory and brand protection.',
   path: '/knowledge-base',
   keywords: [
     'marketplace knowledge base',
@@ -18,6 +20,7 @@ type KnowledgeBasePageProps = {
     category?: string;
     pillar?: string;
     marketplace?: string;
+    view?: string;
   }>;
 };
 
@@ -32,7 +35,15 @@ export default async function KnowledgeBasePage({ searchParams }: KnowledgeBaseP
     category: readFilterValue(params.category),
     pillar: readFilterValue(params.pillar),
     marketplace: readFilterValue(params.marketplace),
+    view: params.view === 'faq' ? 'faq' : 'articles',
   };
 
-  return <KnowledgeBase initialFilters={initialFilters} />;
+  // Published articles only, card fields only: drafts and the publishing calendar never reach the browser.
+  return (
+    <KnowledgeBase
+      initialFilters={initialFilters}
+      articles={publishedArticles().map(toArticleCard)}
+      faqLinks={faqLearnMore(FAQS.map((f) => f.learnMore))}
+    />
+  );
 }
