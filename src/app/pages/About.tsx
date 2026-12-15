@@ -1,6 +1,6 @@
 ﻿'use client';
 
-import image_7827c6003ae306e0f9f630e11162a9aa55ffdd3f from '@/assets/7827c6003ae306e0f9f630e11162a9aa55ffdd3f.png';
+import glenJensenPhoto from '@/assets/glen-jensen-founder-ceo.png';
 import Image from 'next/image';
 import { useRef } from 'react';
 import { Box, Flag, Globe2, Linkedin, MapPin, Megaphone, Star, Store, Warehouse, type LucideIcon } from 'lucide-react';
@@ -154,7 +154,7 @@ export function About() {
             <div className="max-w-[15rem] mx-auto md:mx-0 w-full md:sticky md:top-28">
               <div className="aspect-[4/5] rounded-2xl overflow-hidden shadow-[0_18px_40px_-18px_rgba(0,0,0,0.45)]">
                 <Image
-                  src={image_7827c6003ae306e0f9f630e11162a9aa55ffdd3f}
+                  src={glenJensenPhoto}
                   alt="Glen Jensen, founder and CEO of Epic Global Inc."
                   sizes="240px"
                   className="w-full h-full object-cover"

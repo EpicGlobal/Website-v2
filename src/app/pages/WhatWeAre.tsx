@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useRef } from 'react';
 import Image from 'next/image';
 import { ArrowRight, BarChart3, Cpu, Database, Factory, Globe2, Package, Search, Shield, ShoppingCart, Store, X } from 'lucide-react';
-import epicMark from '@/assets/89c6c6b033fa0f92c4e3c1a320826a96a86b5469.png';
+import epicMark from '@/assets/epic-global-mark.png';
 import { CARD, ICON_TILE } from '@/app/components/home/homeStyles';
 import { ScrollTimeline } from '@/app/components/scroll/ScrollEffects';
 import { StructuredData, getWebPageSchema, serviceSchemas } from '@/app/components/StructuredData';

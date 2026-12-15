@@ -1,5 +1,5 @@
 import type { StaticImageData } from 'next/image';
-import suteraLogo from '@/assets/967c8426adebcc2a86cafe0b4d49f813b966b007.png';
+import suteraLogo from '@/assets/sutera-logo.png';
 
 /*
  * Every case study lives here, one object each. The Case Studies gallery, each study's own page

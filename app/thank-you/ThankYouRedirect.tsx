@@ -2,8 +2,8 @@
 
 import Image from 'next/image';
 import { CheckCircle2 } from 'lucide-react';
-import iconLogo from '@/assets/89c6c6b033fa0f92c4e3c1a320826a96a86b5469.png';
-import wordmarkLogo from '@/assets/008bdb4c58b9b740867427493f73689a3f551b75.png';
+import iconLogo from '@/assets/epic-global-mark.png';
+import wordmarkLogo from '@/assets/epic-global-wordmark.png';
 import { useEffect } from 'react';
 import { ACCENT_BG, INNER, LEAD, PAGE_BG } from '@/app/components/story/tokens';
 import { PopLink } from '@/app/components/story/StoryKit';

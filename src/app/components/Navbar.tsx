@@ -8,8 +8,8 @@ import { HubSpotModal } from '@/app/components/HubSpotModal';
 import { useAnalytics } from '@/hooks/useAnalytics';
 import { getDefaultCtaVariant, readOrCreateCtaVariant } from '@/site/cta-variant';
 import { siteConfig } from '@/site/site-config';
-import logo from '@/assets/89c6c6b033fa0f92c4e3c1a320826a96a86b5469.png';
-import epicLogo from '@/assets/008bdb4c58b9b740867427493f73689a3f551b75.png';
+import logo from '@/assets/epic-global-mark.png';
+import epicLogo from '@/assets/epic-global-wordmark.png';
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
