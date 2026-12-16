@@ -45,6 +45,8 @@ export const generatedArticles: KnowledgeArticle[] = [
     "status": "live-unreviewed",
     "hasContent": true,
     "related": [
+      "kpi-glossary",
+      "catalog-hygiene-what-it-is-why-it-matters",
       "why-epic-isnt-an-agency",
       "amazon-1p-vs-3p",
       "epic-operational-process",
@@ -701,7 +703,12 @@ export const generatedArticles: KnowledgeArticle[] = [
     "featured": false,
     "status": "live-unreviewed",
     "author": "Gary Hasson",
-    "hasContent": true
+    "hasContent": true,
+    "related": [
+      "catalog-hygiene-what-it-is-why-it-matters",
+      "kpi-glossary",
+      "how-our-model-works"
+    ]
   },
   {
     "slug": "amazon-marketplace-glossary",

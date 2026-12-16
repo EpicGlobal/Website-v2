@@ -10,7 +10,7 @@ updated: 2026-12-09
 published: 2026-01-22
 publishOn:
 tags: ["wholesale trade partner", "amazon wholesale", "marketplace operations", "buy sell advertise protect", "brand protection"]
-related: ["why-epic-isnt-an-agency", "amazon-1p-vs-3p", "epic-operational-process", "who-we-are-fit-for"]
+related: ["kpi-glossary", "catalog-hygiene-what-it-is-why-it-matters", "why-epic-isnt-an-agency", "amazon-1p-vs-3p", "epic-operational-process", "who-we-are-fit-for"]
 featured: true
 order: 2
 status: live-unreviewed
