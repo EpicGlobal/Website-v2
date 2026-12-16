@@ -13,6 +13,12 @@ export type FaqLink = { href: string; title: string };
 
 export const FAQS: Faq[] = [
   {
+    question: "What is Epic Global Inc.?",
+    answer:
+      "Epic Global Inc. is a wholesale trade partner, meaning an authorized Amazon reseller that buys inventory from established brands at a negotiated wholesale price and sells it as a 3P seller. Under our standard model, we pay for advertising, marketplace fees and fulfillment. Amazon is our main marketplace, and Epic sells in about 40 countries.",
+    learnMore: 'what-is-epic-global-inc',
+  },
+  {
     question: 'What is an Amazon trade partner?',
     answer:
       'An Amazon trade partner is a company a brand works with to sell its products on Amazon. It is not an official Amazon program, so the term covers different models. Epic Global Inc. is an Amazon wholesale trade partner and authorized reseller: we buy your inventory at a negotiated wholesale price, sell it as a 3P seller and, under our standard model, pay the advertising, marketplace fees and fulfillment on the stock we own. You keep your brand and Brand Registry.',
@@ -35,10 +41,20 @@ export const FAQS: Faq[] = [
       'Amazon is our main marketplace: we have been building partnerships on Amazon since 2015, including Amazon US, CA, EU and other regions. Epic sells in about 40 countries on Amazon, Walmart, Target, Kohl\'s, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, Shopee and Lazada in Southeast Asia, and JD and Tmall in China. We prioritize marketplaces based on your brand\'s category fit and regional opportunity. During assessment, we\'ll map which platforms make sense for your catalog.',
   },
   {
+    question: "Do you run Shopify stores as well as Amazon?",
+    answer:
+      "Yes. Alongside Amazon and our other marketplaces, Epic can run a brand's Shopify store, with orders fulfilled through Amazon Multi-Channel Fulfillment (MCF). What's included is set out in each partner agreement.",
+  },
+  {
     question: 'What do you need from us to get started?',
     answer:
       'To begin, we need four things: (1) Product data and SKU list with complete attributes, (2) Asset library access including images, packaging designs, and compliance docs, (3) Market and region priorities in order of importance, and (4) Constraints around pricing floors, inventory limits, and brand guidelines. We\'ll provide a detailed intake checklist during assessment.',
     learnMore: 'epic-operational-process',
+  },
+  {
+    question: "How is selling to Epic different from running Amazon ourselves?",
+    answer:
+      "When you run Amazon yourselves, your team carries the listings, advertising, inventory and fulfillment, along with their costs and risks. When you sell to Epic, an authorized Amazon reseller, we buy the inventory at a negotiated wholesale price and run the channel. The inventory we buy is prepped in our sister company's warehouse and shipped to Amazon fulfillment centers nationwide.",
   },
   {
     question: 'What is the difference between 1P and 3P on Amazon?',
@@ -88,6 +104,11 @@ export const FAQS: Faq[] = [
     learnMore: 'how-our-model-works',
   },
   {
+    question: "Do you buy excess or overstock inventory?",
+    answer:
+      "Yes, when it fits a partnership. If a brand we work with, or want to work with, has excess inventory, we review the products, their demand on Amazon and our other marketplaces, and how they fit before making an offer at a negotiated wholesale price.",
+  },
+  {
     question: 'Do you charge retainers, hourly rates or project fees?',
     answer:
       "Under Epic's standard wholesale partnership, brands do not pay an agency retainer. Epic earns its margin by purchasing inventory and reselling it through authorized marketplaces.",
@@ -103,6 +124,11 @@ export const FAQS: Faq[] = [
     answer:
       'Yes. You keep ownership of your trademarks and Brand Registry and authorize Epic as a reseller. Epic generally sells on your existing product pages, so their reviews stay with those listings. How listings, reviews and rank are handled is subject to each marketplace\'s policies.',
     learnMore: 'how-our-model-works',
+  },
+  {
+    question: "Can you take over an Amazon account that's already running?",
+    answer:
+      "Yes. Many brands come to us already selling on Amazon. Your listings, reviews and Brand Registry stay yours. Epic sells on those listings as an authorized reseller and takes over the day-to-day work, including inventory, advertising and fulfillment. We plan the handover with your team to keep disruption low.",
   },
   {
     question: 'What happens to our Subscribe & Save customers?',
