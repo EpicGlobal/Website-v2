@@ -493,7 +493,7 @@ export function LeadCaptureForm({
           I acknowledge Epic Global&apos;s <a className={`font-medium underline ${dark ? 'text-[var(--pop)]' : 'text-cyan-700'}`} href="/privacy" target="_blank" rel="noreferrer">Privacy Policy</a> and agree that my information may be used to respond to this request.
         </span>
       </label>
-      <div ref={turnstileContainerRef} className="w-full" aria-label="Security verification" />
+      <div ref={turnstileContainerRef} className="w-full" role="group" aria-label="Security verification" />
       {securityStatus === 'error' ? (
         <div className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900" role="alert">
           <p>The security check could not finish. Please try it again.</p>
