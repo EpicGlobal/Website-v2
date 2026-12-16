@@ -101,15 +101,12 @@ export function TrustLogosMarquee({ brands }: { brands: MarqueeBrand[] }) {
 
       groupWidthRef.current = width;
       // Start position, every screen size: the first logo (Nu Skin) sits just inside the left fade, fully visible, with
-      // the next logos after it (five on laptops and desktops, two on phones). The server HTML puts it in the same spot
-      // with a margin, so swapping the margin for the transform here moves nothing. The end of the list fills the fade.
+      // the next logos after it (five on laptops and desktops, two on phones). The server HTML puts it there with a
+      // margin; keep that margin and start the transform at 0, so no logo box moves when JavaScript takes over
+      // (Dec 16: swapping the margin for a negative transform counted as a 0.175 layout shift in PageSpeed).
       if (!placed) {
-        const view = wrap.parentElement?.clientWidth ?? 0;
-        if (view) {
-          offsetRef.current = Math.round(view * FADE) - width;
-          wrap.style.marginLeft = "0px";
-          placed = true;
-        }
+        offsetRef.current = 0;
+        placed = true;
       }
       offsetRef.current = normalizeOffset(offsetRef.current, width);
       applyOffset();
