@@ -232,7 +232,7 @@ export function About() {
               <div className="mt-8 flex flex-col items-center gap-6 sm:flex-row sm:justify-center lg:justify-start sm:gap-0">
                 <img
                   src="/about-globe.svg"
-                  alt=""
+                  alt="Dotted world map"
                   aria-hidden="true"
                   width={440}
                   height={470}

@@ -276,7 +276,7 @@ export function TrustLogosMarquee({ brands }: { brands: MarqueeBrand[] }) {
         <div className="marquee__group" aria-hidden="true">
           {brands.map((brand, index) => (
             <div key={`g2-${index}`} className="logo" data-tone={brand.tone} data-badge={brand.badge ? "" : undefined} style={logoSize(brand.logo)}>
-              <Image src={brand.logo} alt="" sizes="240px" className="object-contain" />
+              <Image src={brand.logo} alt={brand.name} sizes="240px" className="object-contain" />
             </div>
           ))}
         </div>
