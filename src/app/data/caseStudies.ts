@@ -113,6 +113,7 @@ export const caseStudies: readonly CaseStudy[] = [
   {
     slug: 'sutera-amazon-fees-conversion-brand-defense',
     status: 'published',
+    published: '2026-12-15',
     brand: 'Sutera',
     anonymous: false,
     logo: { src: suteraLogo, approved: true },
@@ -241,6 +242,7 @@ export const caseStudies: readonly CaseStudy[] = [
   {
     slug: 'auto-parts-amazon-1p-vs-epic-3p',
     status: 'published',
+    published: '2026-12-15',
     brand: 'Auto Parts Brand',
     anonymous: true,
     title: 'Auto Parts Brand: Amazon 1P vs Epic 3P',
@@ -329,6 +331,7 @@ export const caseStudies: readonly CaseStudy[] = [
     // anything that identifies the brand. Needs Darren's OK and the brand's approval before 'review'/'published'.
     slug: 'premium-skincare-amazon-conquesting-new-customers',
     status: 'published',
+    published: '2026-12-15',
     brand: 'Premium Skincare Brand',
     anonymous: true,
     title: 'Premium Skincare Brand: Winning New Customers on Competitors’ Pages',

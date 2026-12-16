@@ -314,6 +314,7 @@ export function getCaseStudySchema(
   datePublished: string | undefined,
   url: string,
   image?: string,
+  dateModified?: string,
 ) {
   return {
     '@context': 'https://schema.org',
@@ -321,6 +322,7 @@ export function getCaseStudySchema(
     headline: title,
     description,
     ...(datePublished ? { datePublished } : {}),
+    ...(dateModified ?? datePublished ? { dateModified: dateModified ?? datePublished } : {}),
     ...(image ? { image: [image] } : {}),
     mainEntityOfPage: reviewedPage(url),
     author: organizationReference,
