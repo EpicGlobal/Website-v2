@@ -237,6 +237,7 @@ export const caseStudies: readonly CaseStudy[] = [
     related: [
       { href: '/our-model', label: 'How the Buy-Sell-Advertise-Protect model works' },
       { href: '/intelligence', label: 'How Epic tests and optimizes listings' },
+      { href: '/knowledge-base/how-our-model-works', label: 'How our wholesale model works' },
     ],
   },
   {
@@ -321,7 +322,8 @@ export const caseStudies: readonly CaseStudy[] = [
     },
     related: [
       { href: '/our-model', label: 'How Epic buys inventory and pays the marketplace costs' },
-      { href: '/our-model', label: 'Epic vs an agency vs an aggregator' },
+      { href: '/knowledge-base/why-epic-isnt-an-agency', label: 'Epic vs an agency vs an aggregator' },
+      { href: '/knowledge-base/amazon-1p-vs-3p', label: 'Amazon 1P vs 3P explained' },
     ],
   },
   {
@@ -421,7 +423,7 @@ export const caseStudies: readonly CaseStudy[] = [
       ],
     },
     related: [
-      { href: '/our-model', label: 'Why Epic funds the advertising on inventory it owns' },
+      { href: '/knowledge-base/how-our-model-works', label: 'Why Epic funds the advertising on inventory it owns' },
       { href: '/intelligence', label: 'How Epic uses data to decide where ads run' },
     ],
   },
