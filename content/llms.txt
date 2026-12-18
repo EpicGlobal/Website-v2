@@ -1,6 +1,6 @@
 # Epic Global Inc.
 
-> Epic Global Inc. is an Amazon wholesale trade partner and authorized reseller, selling on Amazon since 2015. It buys brands' inventory at a negotiated wholesale price. Under its standard model, it then takes on the advertising, marketplace fees, fulfillment and day-to-day selling at its own expense, on Amazon, Walmart, Target, Kohl's, TikTok Shop, Facebook Marketplace and the leading marketplaces in about 40 countries, so incentives stay aligned. It is not an agency: under its standard wholesale model, brands pay no retainers or monthly fees.
+> Epic Global Inc. is an Amazon wholesale trade partner and authorized reseller, founded in 2014 and selling on Amazon since 2015. It buys brands' inventory at a negotiated wholesale price. Under its standard model, it then takes on the advertising, marketplace fees, fulfillment and day-to-day selling at its own expense, on Amazon, Walmart, Target, Kohl's, TikTok Shop, Facebook Marketplace and the leading marketplaces in about 40 countries, so incentives stay aligned. It is not an agency: under its standard wholesale model, brands pay no retainers or monthly fees.
 
 ## Key facts
 - Model: Buy, Sell, Advertise, Protect. Epic purchases inventory at negotiated wholesale prices, sells it at retail, funds the advertising, and protects price and catalog through its Brand Protection Command Center (Brand Registry authorization, selling at or above MAP, monitoring unauthorized sellers and reporting provable violations).
@@ -36,7 +36,8 @@
 ## Knowledge Base articles
 New articles are listed in the RSS feed: https://www.epicglobalinc.com/knowledge-base/rss.xml
 - [What is Epic Global Inc.?](https://www.epicglobalinc.com/knowledge-base/what-is-epic-global-inc): entity definition and business model overview
-- [How Our Model Works](https://www.epicglobalinc.com/knowledge-base/how-our-model-works): how the model works, step by step
+- [How Epic's Wholesale Model Works: Who Pays Ads and Fees](https://www.epicglobalinc.com/knowledge-base/how-our-model-works): how the model works, step by step
+- [Amazon Vendor Central vs Seller Central: What Changes When You Move From 1P to 3P?](https://www.epicglobalinc.com/knowledge-base/amazon-1p-vs-3p): 1P vs 3P, who sets the price, which fees apply, and options for brands
 - [What Types of Brands We're a Fit For](https://www.epicglobalinc.com/knowledge-base/who-we-are-fit-for): ideal partner profile
 - [The Incentive Trap: Epic vs. Agencies](https://www.epicglobalinc.com/knowledge-base/why-epic-isnt-an-agency): why Epic isn't an agency; the wholesale trade partner model compared with agencies and aggregators
 - [Epic's Operational Process](https://www.epicglobalinc.com/knowledge-base/epic-operational-process): the four phases (Assess, Build, Execute, Scale) and what Epic needs from brands
