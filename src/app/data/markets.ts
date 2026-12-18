@@ -317,9 +317,6 @@ export const countryData = [
   },
 ];
 
-/** Distinct marketplace platforms across all countries. */
-export const MARKETPLACE_COUNT = new Set(countryData.flatMap((c) => c.marketplaces)).size;
-
 /** Each marketplace platform once, main ones first, for the schema (Coupang Global Fulfillment is part of Coupang). */
 const PLATFORM_ORDER = ['Amazon', 'Walmart', 'Target', "Kohl's", 'TikTok Shop', 'Facebook Marketplace', 'eBay', 'Temu', 'Shopify', 'Mercado Libre', 'Coupang', 'Shopee', 'Lazada', 'Rakuten', 'JD', 'Tmall', 'Naver'];
 const rank = (name: string) => (PLATFORM_ORDER.indexOf(name) + 1 || PLATFORM_ORDER.length + 1);
@@ -327,8 +324,20 @@ export const MARKETPLACE_PLATFORMS = [...new Set(countryData.flatMap((c) => c.ma
   .filter((name) => name !== 'Coupang Global Fulfillment')
   .sort((a, b) => rank(a) - rank(b));
 
+/**
+ * Marketplaces we sell on (Dec 18 2026, Brex: 16). Each platform once, Coupang Global Fulfillment counted as Coupang, and
+ * Shopify left out: it's a store builder, not a marketplace (it stays in the Mexico list on the map).
+ */
+export const MARKETPLACE_COUNT = MARKETPLACE_PLATFORMS.filter((name) => name !== 'Shopify').length;
+
 // Dec 4 2026 (Darren Q5): public copy says "about 40 countries" (COUNTRY_COUNT is the literal map list).
 // Dec 7 2026 (Brex, operations OK): Target and Kohl's are live and named. Macy's, Nordstrom and Lowe's stay unnamed.
 
 /** Countries Epic sells in (the map list). */
 export const COUNTRY_COUNT = countryData.length;
+
+/**
+ * What the site shows for countries (Dec 18 2026, Brex): "~40" everywhere, the map included, because countries are added
+ * all the time and an exact count goes stale. Matches the public copy "about 40 countries".
+ */
+export const COUNTRY_LABEL = '~40';

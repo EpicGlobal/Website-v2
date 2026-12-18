@@ -4,7 +4,7 @@ import glenJensenPhoto from '@/assets/glen-jensen-founder-ceo.png';
 import Image from 'next/image';
 import { useRef } from 'react';
 import { Box, Flag, Globe2, Linkedin, MapPin, Megaphone, Star, Store, Warehouse, type LucideIcon } from 'lucide-react';
-import { COUNTRY_COUNT, MARKETPLACE_COUNT } from '@/app/data/markets';
+import { COUNTRY_LABEL, MARKETPLACE_COUNT } from '@/app/data/markets';
 import { CARD, ICON_TILE } from '@/app/components/home/homeStyles';
 import { StructuredData, founderSchema, getWebPageSchema, organizationSchema, organizationRef } from '@/app/components/StructuredData';
 import { GlobalReachMap } from '@/app/components/GlobalReachMap';
@@ -84,8 +84,8 @@ export function About() {
     { label: 'Building partnerships on Amazon since', value: '2015', icon: Flag },
     { label: 'Marketplaces we sell on', value: String(MARKETPLACE_COUNT), icon: Store },
     { label: 'Headquarters', value: 'Lindon, Utah', icon: MapPin },
-    // Dec 14 2026 (Brex): same number as the map below.
-    { label: 'Countries in our marketplace reach', value: String(COUNTRY_COUNT), icon: Globe2 },
+    // Dec 18 2026 (Brex): "~40" here and on the map, because countries are added all the time.
+    { label: 'Countries in our marketplace reach', value: COUNTRY_LABEL, icon: Globe2 },
   ];
 
   const aboutPageSchema = getWebPageSchema({
@@ -116,7 +116,7 @@ export function About() {
             A founder-led wholesale trade partner for global marketplaces
           </p>
           <p className={`text-lg sm:text-xl leading-relaxed max-w-3xl mb-12 ${BODY}`}>
-            Epic Global Inc. is a wholesale trade partner and authorized Amazon reseller, based in Lindon, Utah, building partnerships on Amazon since 2015. It purchases inventory from established brands and sells it on Amazon, Walmart and international marketplaces. Brand owners keep their businesses.
+            Epic Global Inc. is a wholesale trade partner and authorized Amazon reseller, based in Lindon, Utah. Founded in 2014, it has been building partnerships on Amazon since 2015. It purchases inventory from established brands and sells it on Amazon, Walmart and international marketplaces. Brand owners keep their businesses.
           </p>
           <dl className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {facts.map(({ label, value, icon: Icon, lit }) => (

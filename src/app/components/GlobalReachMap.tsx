@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { HEAD, RULE } from '@/app/components/story/tokens';
 import { MarketList } from '@/app/components/about/MarketList';
-import { countryData } from '@/app/data/markets';
+import { countryData, COUNTRY_LABEL, MARKETPLACE_COUNT } from '@/app/data/markets';
 import { motion } from 'framer-motion';
 import { geoPath, geoMercator } from 'd3-geo';
 import { feature } from 'topojson-client';
@@ -771,12 +771,12 @@ export function GlobalReachMap() {
       {/* Stats */}
       <div className="mt-8 grid grid-cols-3 gap-4">
         <div className="rounded-xl p-4 text-center border shadow-sm bg-white/5 border-white/10 dark:bg-white/5 dark:border-white/10 soft-dark:bg-white/80 soft-dark:border-gray-200 light:bg-white light:border-gray-200 orange:bg-white/80 orange:border-orange-200 water:bg-white/75 water:border-emerald-200 leaf:bg-white/75 leaf:border-sky-200">
-          <div className="text-3xl font-bold text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700">{countryData.length}</div>
+          <div className="text-3xl font-bold text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700">{COUNTRY_LABEL}</div>
           <div className="text-sm text-gray-400 dark:text-gray-400 soft-dark:text-gray-700 light:text-gray-700 orange:text-[#101828] water:text-[#101828] mt-1 leaf:text-[#101828]">Countries</div>
         </div>
         <div className="rounded-xl p-4 text-center border shadow-sm bg-white/5 border-white/10 dark:bg-white/5 dark:border-white/10 soft-dark:bg-white/80 soft-dark:border-gray-200 light:bg-white light:border-gray-200 orange:bg-white/80 orange:border-orange-200 water:bg-white/75 water:border-emerald-200 leaf:bg-white/75 leaf:border-sky-200">
           <div className="text-3xl font-bold text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700">
-            {new Set(countryData.flatMap((c) => c.marketplaces)).size}
+            {MARKETPLACE_COUNT}
           </div>
           <div className="text-sm text-gray-400 dark:text-gray-400 soft-dark:text-gray-700 light:text-gray-700 orange:text-[#101828] water:text-[#101828] mt-1 leaf:text-[#101828]">Marketplaces</div>
         </div>
@@ -790,7 +790,7 @@ export function GlobalReachMap() {
           The list layout lives in about/MarketList.tsx. */}
       <details className="mt-8 group">
         <summary className={`inline-flex cursor-pointer list-none items-center gap-2 rounded-full border px-4 py-1.5 text-sm font-medium hover:border-[var(--pop)] [&::-webkit-details-marker]:hidden ${RULE} ${HEAD}`}>
-          <span className="group-open:hidden">See all {countryData.length} countries and marketplaces</span>
+          <span className="group-open:hidden">See all countries and marketplaces</span>
           <span className="hidden group-open:inline">Hide the list</span>
           <span aria-hidden="true" className="text-base leading-none transition-transform group-open:rotate-45">+</span>
         </summary>

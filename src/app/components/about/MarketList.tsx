@@ -4,6 +4,7 @@
  * marketplace once (Europe: all on Amazon) and only the extras show per country. Brex's pick, Nov 5.
  */
 import { HEAD, MUTED } from '@/app/components/story/tokens';
+import { MARKETPLACE_COUNT } from '@/app/data/markets';
 
 export type Market = { country: string; region: string; marketplaces: string[] };
 
@@ -27,7 +28,7 @@ function common(countries: readonly Market[]) {
 
 const Title = ({ data }: { data: readonly Market[] }) => (
   <h3 className={`mt-8 mb-5 text-lg font-semibold ${HEAD}`}>
-    {data.length} countries and {new Set(data.flatMap((c) => c.marketplaces)).size} marketplaces
+    About 40 countries and {MARKETPLACE_COUNT} marketplaces
   </h3>
 );
 
