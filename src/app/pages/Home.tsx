@@ -56,7 +56,6 @@ import organoLogo from '@/assets/organo-logo.png';
 import nuSkinLogo from '@/assets/nu-skin-logo.png';
 import seroVitalLogo from '@/assets/serovital-logo.png';
 import suteraLogo from '@/assets/sutera-logo.png';
-import tranontLogo from '@/assets/tranont-logo.png';
 import thinkSmarterProductsLogo from '@/assets/think-smarter-products-logo.png';
 import relacoreLogo from '@/assets/relacore-logo.png';
 import rfLogo from '@/assets/rodan-and-fields-logo.png';
@@ -146,7 +145,6 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
     { name: 'Make Wellness', logo: makeWellnessLogo, tone: 'light' },
     { name: 'Think Smarter Products', logo: thinkSmarterProductsLogo, tone: 'deep' },
     { name: 'RapidLash', logo: rapidLashLogo, tone: 'dark' },
-    { name: 'Tranont', logo: tranontLogo, tone: 'dark' },
     { name: 'Organo', logo: organoLogo, tone: 'deep' },
     { name: 'Tidal', logo: tidalLogo, tone: 'light' },
     { name: 'Cardio Miracle', logo: cardioMiracleLogo },
@@ -273,7 +271,11 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
       {/* Brands we work with: the logo strip sits right under the hero, still on the first screen. Nu Skin, Young
           Living, Rodan + Fields and Bucked Up lead (phones show Nu Skin and Young Living first). */}
         <div className="relative z-10 mt-10 sm:mt-8 mb-2 px-4 sm:px-6 lg:px-8">
-          <p className={`${HOME_INNER} text-xs font-semibold uppercase tracking-[0.18em] mb-2 ${MUTED}`}>Brands we work with</p>
+          {/* Dec 18 2026 (Brex): label a little bigger and in the pop color with a short rule, so it reads as a heading. */}
+          <p className={`${HOME_INNER} flex items-center gap-3 text-sm sm:text-base font-semibold uppercase tracking-[0.2em] mb-3 text-[var(--pop)]`}>
+            <span aria-hidden="true" className="h-px w-8 bg-[var(--pop)]" />
+            Brands we work with
+          </p>
           {/* On TV-size screens (1880px+, e.g. the office screen) the strip widens to fill the hero, stopping short of
               the chapter dots on the right; smaller screens keep the content width. */}
           <div className="max-w-7xl min-[1880px]:max-w-[min(calc(100vw_-_280px),2200px)] mx-auto"><TrustLogosMarquee brands={brands} /></div>
