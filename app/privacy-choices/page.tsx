@@ -7,6 +7,8 @@ export const metadata: Metadata = createPageMetadata({
   description: 'Manage your privacy choices for epicglobalinc.com: decide whether optional analytics and advertising technologies may be used when you visit the website.',
   path: '/privacy-choices',
   keywords: ['privacy choices', 'do not sell or share', 'targeted advertising opt out'],
+  // A settings page, not something to rank: it was showing in Google for 'epic global' (Dec 18).
+  noindex: true,
 });
 
 export default function PrivacyChoicesPage() {

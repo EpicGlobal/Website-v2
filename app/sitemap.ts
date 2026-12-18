@@ -20,7 +20,6 @@ const staticRoutes = [
   { path: '/faq', priority: 0.7, updated: LAUNCH },
   { path: '/contact', priority: 0.6, updated: '2026-12-03' }, // new Contact page with the HubSpot form
   { path: '/privacy', priority: 0.4, updated: RELEASE },
-  { path: '/privacy-choices', priority: 0.4, updated: RELEASE },
   { path: '/terms', priority: 0.4, updated: RELEASE },
 ];
 
