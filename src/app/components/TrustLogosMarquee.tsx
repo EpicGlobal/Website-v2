@@ -81,7 +81,11 @@ export function TrustLogosMarquee({ brands }: { brands: MarqueeBrand[] }) {
     const wrap = wrapRef.current;
     if (!wrap) return;
 
-    wrap.style.transform = `translate3d(${offsetRef.current}px, 0, 0)`;
+    // Snap to whole screen pixels (Dec 18, TV judder): 80 px/s is ~1.33 px a frame, so unrounded the logos stepped
+    // 1, 2, 1 px and thin outlines shimmered between pixels, which shows most on big screens. The exact offset is
+    // kept in offsetRef, so the speed stays the same; only the drawn position is rounded.
+    const dpr = window.devicePixelRatio || 1;
+    wrap.style.transform = `translate3d(${Math.round(offsetRef.current * dpr) / dpr}px, 0, 0)`;
   }, []);
 
   React.useEffect(() => {
@@ -137,6 +141,13 @@ export function TrustLogosMarquee({ brands }: { brands: MarqueeBrand[] }) {
       if (entries.some((e) => e.intersectionRatio >= 0.5)) {
         startAt = performance.now() + HOLD_MS;
         io.disconnect();
+        // Load every logo now, in the background (Dec 18, TV glitch): lazy logos otherwise load and draw for the
+        // first time just before they slide in, which hitches on slow TV processors. Still lazy before the strip is
+        // seen, so the first screen loads no extra images.
+        group.parentElement?.querySelectorAll('img').forEach((img) => {
+          img.decoding = 'async';
+          img.loading = 'eager';
+        });
       }
     }, { threshold: 0.5 }); // half the strip on screen, not just its top edge
     io.observe(wrap.parentElement ?? wrap);
