@@ -1,6 +1,6 @@
 ---
-title: "How Our Model Works: Buy, Sell, Advertise, Protect"
-seoTitle: "Who Pays Ads and Fees in a Wholesale Model?"
+title: "How Epic's Wholesale Model Works: Who Pays Ads and Fees"
+seoTitle: "How Epic's Wholesale Model Works: Who Pays Ads and Fees"
 summary: "How Epic Global buys brand inventory at negotiated wholesale prices, manages Amazon and other authorized marketplace sales, funds selling costs and supports brand protection."
 seoDescription: "How a wholesale trade partner works: Epic buys your inventory at a negotiated wholesale price, then pays the ads, fees and fulfillment to sell it on Amazon."
 category: "Model and Process"

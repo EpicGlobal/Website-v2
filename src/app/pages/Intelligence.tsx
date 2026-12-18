@@ -146,7 +146,9 @@ export function Intelligence() {
           <ChapterMarker n={1} />
           <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] lg:gap-14 lg:items-center">
             <div>
-              <h1 className={`${H1} mb-8`}>Marketplace Intelligence. Real-World Execution.</h1>
+              {/* Dec 18 2026 (Brex): the H1 matches the page title; the old headline stays as the line under it. */}
+              <h1 className={`${H1} mb-4`}>Amazon Brand Protection and Analytics</h1>
+              <p className="mb-8 text-xl font-semibold text-[var(--pop)]">Marketplace intelligence. Real-world execution.</p>
               <p className={LEAD}>
                 Epic combines marketplace data, proprietary systems and experienced teams to optimize advertising, inventory, pricing and brand protection across Amazon and global marketplaces.
               </p>
