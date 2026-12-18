@@ -6,14 +6,15 @@ import { countryData } from '@/app/data/markets';
 import { motion } from 'framer-motion';
 import { geoPath, geoMercator } from 'd3-geo';
 import { feature } from 'topojson-client';
-import { ZoomIn, ZoomOut, Maximize2, Minimize2, RotateCcw } from 'lucide-react';
+import { ZoomIn, ZoomOut, Maximize2, RotateCcw, X } from 'lucide-react';
 
 // Country data with marketplaces
 
 export function GlobalReachMap() {
   const [hoveredCountry, setHoveredCountry] = useState<string | null>(null);
   // Which corner the country card opens in: away from the cursor (see handleHover).
-  // Dec 18 2026 (Brex): the expand button opens the map full screen inside the page (Esc or the button closes it).
+  // Dec 18 2026 (Brex): the expand button opens a bigger map in a window over the page (X, Esc or a click outside
+  // closes it). Inside it, plain scrolling zooms.
   const [expanded, setExpanded] = useState(false);
   const expandedRef = useRef(false);
   const [worldMapData, setWorldMapData] = useState<any>(null);
@@ -21,7 +22,6 @@ export function GlobalReachMap() {
   const [zoom, setZoom] = useState(1);
   const [pan, setPan] = useState({ x: 0, y: 0 });
   const [isDragging, setIsDragging] = useState(false);
-  const [dragStart, setDragStart] = useState({ x: 0, y: 0 });
   const svgRef = useRef<SVGSVGElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   
@@ -223,88 +223,87 @@ export function GlobalReachMap() {
     };
   }, []);
 
-  // Native wheel listener for smooth zoom without page scroll
+  // Zoom and pan (rewritten Dec 18 2026 after Brex found scroll zoom glitchy). Three bugs were fixed:
+  // 1. Units: the cursor position was read in screen pixels, but the map's transform is in viewBox units (900x450),
+  //    and the SVG is letterboxed inside its box, so the point under the cursor drifted on every wheel tick.
+  //    Now every position goes through the SVG's own screen matrix (toMapPoint).
+  // 2. Pan limits: they were centered on 0, but the transform scales from the top-left corner, so zooming toward the
+  //    right or bottom half got clamped and the map snapped back. The real range is [VIEW * (1 - zoom), 0].
+  // 3. Work per tick: each wheel event set state twice and redrew every country. Wheel input is now collected and
+  //    applied once per animation frame. Drag and the +/- buttons use the same math (they used pixels / the corner).
+  const VIEW_W = 900;
+  const VIEW_H = 450;
+  const MIN_ZOOM = 1;
+  const MAX_ZOOM = 8;
+
+  const constrainPan = (newPan: { x: number; y: number }, z: number) => ({
+    x: Math.min(0, Math.max(VIEW_W * (1 - z), newPan.x)),
+    y: Math.min(0, Math.max(VIEW_H * (1 - z), newPan.y)),
+  });
+
+  const toMapPoint = (clientX: number, clientY: number) => {
+    const svg = svgRef.current;
+    const ctm = svg?.getScreenCTM();
+    if (!svg || !ctm) return null;
+    const point = new DOMPoint(clientX, clientY).matrixTransform(ctm.inverse());
+    return { x: point.x, y: point.y };
+  };
+
+  const frameRef = useRef<number | null>(null);
+  const commitView = (z: number, p: { x: number; y: number }) => {
+    zoomRef.current = z;
+    panRef.current = p;
+    if (frameRef.current !== null) return;
+    frameRef.current = requestAnimationFrame(() => {
+      frameRef.current = null;
+      setZoom(zoomRef.current);
+      setPan(panRef.current);
+    });
+  };
+  useEffect(() => () => { if (frameRef.current !== null) cancelAnimationFrame(frameRef.current); }, []);
+
+  // Zoom to newZoom keeping the map point (ax, ay) fixed on screen.
+  const zoomAt = (newZoom: number, ax: number, ay: number) => {
+    const z = zoomRef.current;
+    const p = panRef.current;
+    const next = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, newZoom));
+    const px = (ax - p.x) / z;
+    const py = (ay - p.y) / z;
+    commitView(next, constrainPan({ x: ax - px * next, y: ay - py * next }, next));
+  };
+
+  // Native wheel listener (React's onWheel is passive, so it can't stop the page from scrolling).
   useEffect(() => {
     const container = containerRef.current;
-    const svg = svgRef.current;
-    if (!container || !svg) return;
-
-    const MIN_ZOOM = 0.6;
-    const MAX_ZOOM = 8;
-
-    // Tune this: smaller = slower zoom, larger = faster zoom
+    if (!container) return;
     const ZOOM_SENSITIVITY = 0.0018;
 
     const onWheel = (event: WheelEvent) => {
-      // Plain scrolling moves the page (Nov 19). Zoom only on Ctrl/Cmd + scroll or a trackpad pinch (sent as ctrlKey).
-      // Full screen: the page can't scroll, so plain scrolling zooms the map.
+      // On the page, plain scrolling moves the page (Nov 19): zoom only with Ctrl/Cmd + scroll or a trackpad pinch.
+      // In the big-map window the page can't scroll, so plain scrolling zooms.
       if (!expandedRef.current && !event.ctrlKey && !event.metaKey) return;
       event.preventDefault();
-      event.stopPropagation();
-
-      const rect = svg.getBoundingClientRect();
-      const mouseX = event.clientX - rect.left;
-      const mouseY = event.clientY - rect.top;
-
-      const currentZoom = zoomRef.current;
-      const currentPan = panRef.current;
-
-      // Normalize delta across devices
-      // deltaMode: 0=pixels, 1=lines, 2=pages
+      const anchor = toMapPoint(event.clientX, event.clientY);
+      if (!anchor) return;
       let deltaY = event.deltaY;
-      if (event.deltaMode === 1) deltaY *= 16;       // line -> px (approx)
-      else if (event.deltaMode === 2) deltaY *= 800; // page -> px (approx)
-
-      // Exponential zoom for smoothness
-      // Negative deltaY = zoom in, positive = zoom out
-      // Boost sensitivity for pinch-to-zoom (ctrlKey)
+      if (event.deltaMode === 1) deltaY *= 16;
+      else if (event.deltaMode === 2) deltaY *= 800;
+      deltaY = Math.max(-120, Math.min(120, deltaY)); // one notch at a time, however the mouse reports it
       const sensitivity = event.ctrlKey ? ZOOM_SENSITIVITY * 1.8 : ZOOM_SENSITIVITY;
-      const zoomFactor = Math.exp(-deltaY * sensitivity);
-      let newZoom = currentZoom * zoomFactor;
-
-      // Clamp
-      newZoom = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, newZoom));
-
-      // Keep the point under the cursor stationary
-      const pointX = (mouseX - currentPan.x) / currentZoom;
-      const pointY = (mouseY - currentPan.y) / currentZoom;
-
-      const newPan = {
-        x: mouseX - pointX * newZoom,
-        y: mouseY - pointY * newZoom,
-      };
-
-      // Constrain pan
-      const constrainedPan = constrainPan(newPan, newZoom);
-
-      zoomRef.current = newZoom;
-      panRef.current = constrainedPan;
-
-      setZoom(newZoom);
-      setPan(constrainedPan);
+      zoomAt(zoomRef.current * Math.exp(-deltaY * sensitivity), anchor.x, anchor.y);
     };
 
-    container.addEventListener("wheel", onWheel, { passive: false });
+    container.addEventListener('wheel', onWheel, { passive: false });
+    return () => container.removeEventListener('wheel', onWheel);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [expanded]); // the map box remounts when the big-map window opens or closes, so attach again
 
-    return () => {
-      container.removeEventListener("wheel", onWheel as any);
-    };
-  }, [expanded]); // the map box remounts when it opens or closes full screen, so attach again
+  const handleZoomIn = () => zoomAt(zoomRef.current * 1.4, VIEW_W / 2, VIEW_H / 2);
+  const handleZoomOut = () => zoomAt(zoomRef.current / 1.4, VIEW_W / 2, VIEW_H / 2);
 
-  const handleZoomIn = () => {
-    setZoom((prevZoom) => prevZoom * 1.2);
-  };
+  const handleReset = () => commitView(1, { x: 0, y: 0 });
 
-  const handleZoomOut = () => {
-    setZoom((prevZoom) => prevZoom / 1.2);
-  };
-
-  const handleReset = () => {
-    setZoom(1);
-    setPan({ x: 0, y: 0 });
-  };
-
-  // Full screen: lock the page scroll, close on Esc, and keep the wheel handler in step through a ref.
+  // Big-map window: lock the page scroll, close on Esc, and keep the wheel handler in step through a ref.
   useEffect(() => {
     expandedRef.current = expanded;
     if (!expanded) return;
@@ -320,23 +319,26 @@ export function GlobalReachMap() {
     };
   }, [expanded]);
 
+  // Drag to pan, in map units so the map moves exactly with the cursor.
+  const dragRef = useRef<{ x: number; y: number } | null>(null);
   const handleMouseDown = (event: React.MouseEvent<SVGSVGElement>) => {
+    if (zoomRef.current <= MIN_ZOOM) return; // nothing to pan at full view
+    dragRef.current = toMapPoint(event.clientX, event.clientY);
     setIsDragging(true);
-    setDragStart({ x: event.clientX, y: event.clientY });
   };
 
   const handleMouseMove = (event: React.MouseEvent<SVGSVGElement>) => {
-    if (isDragging) {
-      const currentPan = {
-        x: pan.x + event.clientX - dragStart.x,
-        y: pan.y + event.clientY - dragStart.y,
-      };
-      setPan(currentPan);
-      setDragStart({ x: event.clientX, y: event.clientY });
-    }
+    const start = dragRef.current;
+    if (!start) return;
+    const now = toMapPoint(event.clientX, event.clientY);
+    if (!now) return;
+    const p = panRef.current;
+    commitView(zoomRef.current, constrainPan({ x: p.x + now.x - start.x, y: p.y + now.y - start.y }, zoomRef.current));
+    dragRef.current = now;
   };
 
   const handleMouseUp = () => {
+    dragRef.current = null;
     setIsDragging(false);
   };
 
@@ -348,42 +350,22 @@ export function GlobalReachMap() {
     setHoveredCountry((prev) => (prev === code ? prev : code));
   };
 
-  // Constrain pan to keep map visible
-  const constrainPan = (newPan: { x: number; y: number }, currentZoom: number) => {
-    const viewWidth = 900;
-    const viewHeight = 450;
-    
-    // Calculate bounds based on zoom level
-    const maxPanX = (currentZoom - 1) * viewWidth * 0.5;
-    const maxPanY = (currentZoom - 1) * viewHeight * 0.5;
-    const minPanX = -maxPanX;
-    const minPanY = -maxPanY;
-    
-    return {
-      x: Math.max(minPanX, Math.min(maxPanX, newPan.x)),
-      y: Math.max(minPanY, Math.min(maxPanY, newPan.y)),
-    };
-  };
-
   return (
     <div className="bg-gradient-to-br from-white/5 to-white/[0.02] dark:from-white/5 dark:to-white/[0.02] soft-dark:from-white/70 soft-dark:to-white/60 light:from-gray-50 light:to-white orange:from-white/70 orange:to-white/60 leaf:from-white/70 leaf:to-white/60 water:from-white/70 water:to-white/60 backdrop-blur-xl rounded-2xl p-8 border border-white/10 dark:border-white/10 soft-dark:border-white/20 light:border-gray-200 orange:border-white/20 leaf:border-white/20 water:border-white/30">
       <p className="mb-6 text-sm text-gray-400 dark:text-gray-400 soft-dark:text-gray-700 light:text-gray-600 orange:text-[#101828] leaf:text-gray-700 water:text-gray-700"><span className="[@media(pointer:coarse)]:hidden">Hover over a country to see its marketplaces. Use +/− to zoom. Ctrl + scroll also zooms.</span><span className="hidden [@media(pointer:coarse)]:inline">Tap a country to see its marketplaces. Use +/− to zoom.</span></p>
 
       {/* Map Container. Full screen renders it at the top of the page (a portal): a parent section uses a transform
           for its scroll animation, which would otherwise trap position: fixed inside that section. A same-size
-          placeholder keeps the page from jumping while it is open. */}
+          placeholder keeps the page from jumping while the big-map window is open. */}
       {expanded ? <div aria-hidden="true" className="w-full rounded-xl" style={{ height: '600px' }} /> : null}
       {(() => {
         const mapBox = (
           <div 
             ref={containerRef}
             className={expanded
-              ? 'fixed inset-0 z-[100] w-full bg-[#06111c] overflow-hidden overscroll-contain'
+              ? 'relative w-full flex-1 min-h-0 bg-[#06111c] overflow-hidden overscroll-contain'
               : 'relative w-full bg-gradient-to-br from-slate-900/50 to-slate-800/30 rounded-xl overflow-hidden overscroll-contain'}
-            style={{ touchAction: expanded ? 'none' : 'pan-y', height: expanded ? '100dvh' : '600px' }}
-            role={expanded ? 'dialog' : undefined}
-            aria-modal={expanded ? true : undefined}
-            aria-label={expanded ? 'Marketplace map, full screen' : undefined} /* pan-y: a vertical swipe over the map still scrolls the page on phones */
+            style={{ touchAction: expanded ? 'none' : 'pan-y', height: expanded ? undefined : '600px' }} /* pan-y: a vertical swipe over the map still scrolls the page on phones */
           >
             {/* Animated Background Pulse Effects - Lime Green for soft-dark/LEAF theme */}
             <motion.div
@@ -729,18 +711,49 @@ export function GlobalReachMap() {
               <motion.button
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
-                onClick={() => setExpanded((open) => !open)}
+                onClick={() => setExpanded(true)}
                 className="bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-white/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-orange-600/30 water:border-emerald-600/30 rounded-lg p-2 hover:bg-cyan-500/10 soft-dark:hover:bg-lime-600/10 orange:hover:bg-orange-600/10 water:hover:bg-emerald-600/10 transition-colors leaf:bg-white/95 leaf:border-sky-600/30 leaf:hover:bg-sky-600/10"
-                title={expanded ? "Exit full screen (Esc)" : "Full screen"}
-                aria-label={expanded ? "Exit full screen" : "Full screen map"}
-                aria-pressed={expanded}
+                title="Open a bigger map"
+                aria-label="Open a bigger map"
+                hidden={expanded}
               >
-                {expanded ? <Minimize2 className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" /> : <Maximize2 className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />}
+                <Maximize2 className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />
               </motion.button>
             </div>
           </div>
         );
-        return expanded ? createPortal(mapBox, document.body) : mapBox;
+        if (!expanded) return mapBox;
+        return createPortal(
+          <div
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/70 p-3 backdrop-blur-sm sm:p-8"
+            onMouseDown={(event) => { if (event.target === event.currentTarget) setExpanded(false); }}
+          >
+            <div
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="map-dialog-title"
+              className="flex h-[min(88vh,860px)] w-full max-w-7xl flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#06111c] shadow-2xl"
+            >
+              <div className="flex items-center justify-between gap-4 border-b border-white/10 px-5 py-3">
+                <div>
+                  <h3 id="map-dialog-title" className="text-base font-semibold text-white">Where Epic sells</h3>
+                  <p className="text-xs text-gray-400">Scroll to zoom, drag to move, hover a country for its marketplaces.</p>
+                </div>
+                <button
+                  type="button"
+                  autoFocus
+                  onClick={() => setExpanded(false)}
+                  aria-label="Close map"
+                  className="rounded-lg border border-white/15 p-2 text-gray-300 transition-colors hover:border-[var(--pop)] hover:text-[var(--pop)]"
+                >
+                  <X className="h-5 w-5" />
+                </button>
+              </div>
+              {mapBox}
+            </div>
+          </div>,
+          document.body,
+        );
       })()}
 
       {/* Legend */}
