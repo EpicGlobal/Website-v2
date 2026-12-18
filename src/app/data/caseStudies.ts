@@ -443,3 +443,9 @@ export const legacyAnchors: Record<string, string> = {
   sutera: 'sutera-amazon-fees-conversion-brand-defense',
   'auto-parts-1p-vs-3p': 'auto-parts-amazon-1p-vs-epic-3p',
 };
+
+/** Newest published or updated date across the published studies: the /case-studies page's dateModified and sitemap date. */
+export const caseStudiesLastUpdated = publishedCaseStudies
+  .map((study) => study.updated ?? study.published ?? '')
+  .sort()
+  .pop() || undefined;

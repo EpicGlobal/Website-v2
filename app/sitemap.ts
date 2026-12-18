@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { isoDate, publishedArticles } from '@/app/data/knowledgeArticles';
-import { publishedCaseStudies } from '@/app/data/caseStudies';
+import { caseStudiesLastUpdated, publishedCaseStudies } from '@/app/data/caseStudies';
 import { siteConfig } from '@/site/site-config';
 
 // Change a page's date only when its content really changes, so search engines can trust lastModified.
@@ -33,7 +33,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .pop();
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: `${siteConfig.url}${route.path}`,
-    lastModified: route.path === '/knowledge-base' && newestArticle && newestArticle > route.updated ? newestArticle : route.updated,
+    lastModified:
+      route.path === '/knowledge-base' && newestArticle && newestArticle > route.updated ? newestArticle
+      : route.path === '/case-studies' && caseStudiesLastUpdated && caseStudiesLastUpdated > route.updated ? caseStudiesLastUpdated
+      : route.updated,
     changeFrequency: route.path === '/' ? 'weekly' : 'monthly',
     priority: route.priority,
   }));

@@ -9,7 +9,7 @@ import { ChapterMarker } from '@/app/components/story/StoryKit';
 import { ACCENT, BODY, CARD_HOVER, CHAPTER, H1, H2, HEAD, INNER, LEAD, MUTED, PAGE_BG, RULE } from '@/app/components/story/tokens';
 import '@/app/components/story/story.css';
 import { CARD, TAG } from '@/app/components/proof/proofTokens';
-import { legacyAnchors, publishedCaseStudies, type CaseStudy } from '@/app/data/caseStudies';
+import { caseStudiesLastUpdated, legacyAnchors, publishedCaseStudies, type CaseStudy } from '@/app/data/caseStudies';
 import { siteConfig } from '@/site/site-config';
 
 /*
@@ -53,6 +53,7 @@ export function CaseStudies() {
           name: 'Case Studies',
           url: `${siteConfig.url}/case-studies`,
           description: 'Results from brands Epic Global Inc. buys from and sells for on Amazon and other marketplaces.',
+          ...(caseStudiesLastUpdated ? { dateModified: caseStudiesLastUpdated } : {}),
         })}
       />
       <StructuredData
