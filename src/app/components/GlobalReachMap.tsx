@@ -5,14 +5,16 @@ import { countryData } from '@/app/data/markets';
 import { motion } from 'framer-motion';
 import { geoPath, geoMercator } from 'd3-geo';
 import { feature } from 'topojson-client';
-import { ZoomIn, ZoomOut, Maximize2 } from 'lucide-react';
+import { ZoomIn, ZoomOut, Maximize2, Minimize2, RotateCcw } from 'lucide-react';
 
 // Country data with marketplaces
 
 export function GlobalReachMap() {
   const [hoveredCountry, setHoveredCountry] = useState<string | null>(null);
   // Which corner the country card opens in: away from the cursor (see handleHover).
-  const [tooltipSide, setTooltipSide] = useState<'left' | 'right'>('left');
+  // Dec 18 2026 (Brex): the expand button opens the map full screen inside the page (Esc or the button closes it).
+  const [expanded, setExpanded] = useState(false);
+  const expandedRef = useRef(false);
   const [worldMapData, setWorldMapData] = useState<any>(null);
   const [allCountries, setAllCountries] = useState<any[]>([]);
   const [zoom, setZoom] = useState(1);
@@ -234,7 +236,8 @@ export function GlobalReachMap() {
 
     const onWheel = (event: WheelEvent) => {
       // Plain scrolling moves the page (Nov 19). Zoom only on Ctrl/Cmd + scroll or a trackpad pinch (sent as ctrlKey).
-      if (!event.ctrlKey && !event.metaKey) return;
+      // Full screen: the page can't scroll, so plain scrolling zooms the map.
+      if (!expandedRef.current && !event.ctrlKey && !event.metaKey) return;
       event.preventDefault();
       event.stopPropagation();
 
@@ -295,10 +298,26 @@ export function GlobalReachMap() {
     setZoom((prevZoom) => prevZoom / 1.2);
   };
 
-  const handleMaximize = () => {
+  const handleReset = () => {
     setZoom(1);
     setPan({ x: 0, y: 0 });
   };
+
+  // Full screen: lock the page scroll, close on Esc, and keep the wheel handler in step through a ref.
+  useEffect(() => {
+    expandedRef.current = expanded;
+    if (!expanded) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setExpanded(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [expanded]);
 
   const handleMouseDown = (event: React.MouseEvent<SVGSVGElement>) => {
     setIsDragging(true);
@@ -320,19 +339,12 @@ export function GlobalReachMap() {
     setIsDragging(false);
   };
 
-  // Dec 3 2026: one hover handler for the whole map; it reads the country under the cursor every time the cursor
-  // enters a new shape. North America used to flicker: the country card opened in the top-left corner, right over
-  // Alaska, Canada and the western US, so it landed under the cursor, the map lost the hover, the card closed, the
-  // map got the hover back, and so on. Now the card ignores the mouse (pointer-events-none) and opens in the corner
-  // away from the cursor: bottom-right when the cursor is on the left half of the map, top-left otherwise.
+  // One hover handler for the whole map (Dec 3). The country card ignores the mouse (pointer-events-none) so it
+  // never steals the hover, and since Dec 18 (Brex) it always sits in the bottom-right corner instead of jumping
+  // between corners.
   const handleHover = (event: React.MouseEvent<SVGSVGElement>) => {
     const code = (event.target as Element).closest('[data-country]')?.getAttribute('data-country') ?? null;
     setHoveredCountry((prev) => (prev === code ? prev : code));
-    const box = containerRef.current?.getBoundingClientRect();
-    if (code && box) {
-      const side = event.clientX - box.left < box.width / 2 ? 'right' : 'left';
-      setTooltipSide((prev) => (prev === side ? prev : side));
-    }
   };
 
   // Constrain pan to keep map visible
@@ -359,8 +371,13 @@ export function GlobalReachMap() {
       {/* Map Container */}
       <div 
         ref={containerRef}
-        className="relative w-full bg-gradient-to-br from-slate-900/50 to-slate-800/30 rounded-xl overflow-hidden overscroll-contain"
-        style={{ touchAction: "pan-y", height: "600px" }} /* pan-y: a vertical swipe over the map still scrolls the page on phones */
+        className={expanded
+          ? 'fixed inset-0 z-[100] w-full bg-[#06111c] overflow-hidden overscroll-contain'
+          : 'relative w-full bg-gradient-to-br from-slate-900/50 to-slate-800/30 rounded-xl overflow-hidden overscroll-contain'}
+        style={{ touchAction: expanded ? 'none' : 'pan-y', height: expanded ? '100dvh' : '600px' }}
+        role={expanded ? 'dialog' : undefined}
+        aria-modal={expanded ? true : undefined}
+        aria-label={expanded ? 'Marketplace map, full screen' : undefined} /* pan-y: a vertical swipe over the map still scrolls the page on phones */
       >
         {/* Animated Background Pulse Effects - Lime Green for soft-dark/LEAF theme */}
         <motion.div
@@ -645,9 +662,10 @@ export function GlobalReachMap() {
         {/* Tooltip */}
         {hoveredCountry && (
           <motion.div
-            initial={{ y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            className={`pointer-events-none absolute ${tooltipSide === 'right' ? 'bottom-4 right-4' : 'top-4 left-4'} z-50 bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-slate-900/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-cyan-500/30 water:border-emerald-600/30 rounded-lg p-4 shadow-xl shadow-cyan-500/20 soft-dark:shadow-lime-500/20 water:shadow-emerald-500/20 leaf:bg-white/95 leaf:border-sky-600/30`}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.15 }}
+            className={`pointer-events-none absolute bottom-4 right-4 max-w-[16rem] z-50 bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-slate-900/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-cyan-500/30 water:border-emerald-600/30 rounded-lg p-4 shadow-xl shadow-cyan-500/20 soft-dark:shadow-lime-500/20 water:shadow-emerald-500/20 leaf:bg-white/95 leaf:border-sky-600/30`}
           >
             {countryData
               .filter((c) => c.code === hoveredCountry)
@@ -695,11 +713,23 @@ export function GlobalReachMap() {
           <motion.button
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.9 }}
-            onClick={handleMaximize}
+            onClick={handleReset}
             className="bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-white/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-orange-600/30 water:border-emerald-600/30 rounded-lg p-2 hover:bg-cyan-500/10 soft-dark:hover:bg-lime-600/10 orange:hover:bg-orange-600/10 water:hover:bg-emerald-600/10 transition-colors leaf:bg-white/95 leaf:border-sky-600/30 leaf:hover:bg-sky-600/10"
-            title="Reset View"
+            title="Reset view"
+            aria-label="Reset view"
           >
-            <Maximize2 className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />
+            <RotateCcw className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />
+          </motion.button>
+          <motion.button
+            whileHover={{ scale: 1.1 }}
+            whileTap={{ scale: 0.9 }}
+            onClick={() => setExpanded((open) => !open)}
+            className="bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-white/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-orange-600/30 water:border-emerald-600/30 rounded-lg p-2 hover:bg-cyan-500/10 soft-dark:hover:bg-lime-600/10 orange:hover:bg-orange-600/10 water:hover:bg-emerald-600/10 transition-colors leaf:bg-white/95 leaf:border-sky-600/30 leaf:hover:bg-sky-600/10"
+            title={expanded ? "Exit full screen (Esc)" : "Full screen"}
+            aria-label={expanded ? "Exit full screen" : "Full screen map"}
+            aria-pressed={expanded}
+          >
+            {expanded ? <Minimize2 className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" /> : <Maximize2 className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />}
           </motion.button>
         </div>
       </div>
