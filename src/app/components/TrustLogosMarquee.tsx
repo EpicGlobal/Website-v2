@@ -19,7 +19,9 @@ type BrandLogo = StaticImageData;
  */
 export type LogoTone = "light" | "pale" | "dark" | "deep";
 
-const PX_PER_SECOND = 80;
+// 60 px/s = exactly 1 pixel per frame on a 60 Hz screen, so with the pixel snapping below every step is the same
+// size (Dec 18, Brex: TV judder). At 80 the steps went 1, 2, 1 px.
+const PX_PER_SECOND = 60;
 /** Width of the soft fade at each end, as a share of the strip. The first logo starts just inside it, fully visible. */
 const FADE = 0.12;
 const FADE_MASK = `linear-gradient(to right, transparent, #000 ${FADE * 100}%, #000 ${100 - FADE * 100}%, transparent)`;
