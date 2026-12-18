@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import { HEAD, RULE } from '@/app/components/story/tokens';
 import { MarketList } from '@/app/components/about/MarketList';
 import { countryData } from '@/app/data/markets';
@@ -288,7 +289,7 @@ export function GlobalReachMap() {
     return () => {
       container.removeEventListener("wheel", onWheel as any);
     };
-  }, []);
+  }, [expanded]); // the map box remounts when it opens or closes full screen, so attach again
 
   const handleZoomIn = () => {
     setZoom((prevZoom) => prevZoom * 1.2);
@@ -368,371 +369,379 @@ export function GlobalReachMap() {
     <div className="bg-gradient-to-br from-white/5 to-white/[0.02] dark:from-white/5 dark:to-white/[0.02] soft-dark:from-white/70 soft-dark:to-white/60 light:from-gray-50 light:to-white orange:from-white/70 orange:to-white/60 leaf:from-white/70 leaf:to-white/60 water:from-white/70 water:to-white/60 backdrop-blur-xl rounded-2xl p-8 border border-white/10 dark:border-white/10 soft-dark:border-white/20 light:border-gray-200 orange:border-white/20 leaf:border-white/20 water:border-white/30">
       <p className="mb-6 text-sm text-gray-400 dark:text-gray-400 soft-dark:text-gray-700 light:text-gray-600 orange:text-[#101828] leaf:text-gray-700 water:text-gray-700"><span className="[@media(pointer:coarse)]:hidden">Hover over a country to see its marketplaces. Use +/− to zoom. Ctrl + scroll also zooms.</span><span className="hidden [@media(pointer:coarse)]:inline">Tap a country to see its marketplaces. Use +/− to zoom.</span></p>
 
-      {/* Map Container */}
-      <div 
-        ref={containerRef}
-        className={expanded
-          ? 'fixed inset-0 z-[100] w-full bg-[#06111c] overflow-hidden overscroll-contain'
-          : 'relative w-full bg-gradient-to-br from-slate-900/50 to-slate-800/30 rounded-xl overflow-hidden overscroll-contain'}
-        style={{ touchAction: expanded ? 'none' : 'pan-y', height: expanded ? '100dvh' : '600px' }}
-        role={expanded ? 'dialog' : undefined}
-        aria-modal={expanded ? true : undefined}
-        aria-label={expanded ? 'Marketplace map, full screen' : undefined} /* pan-y: a vertical swipe over the map still scrolls the page on phones */
-      >
-        {/* Animated Background Pulse Effects - Lime Green for soft-dark/LEAF theme */}
-        <motion.div
-          className="absolute top-0 left-0 h-full soft-dark:block hidden"
-          style={{
-            background: 'linear-gradient(to right, transparent 0%, transparent 48%, rgba(173, 243, 45, 0.08) 49%, rgba(173, 243, 45, 0.12) 50%, rgba(173, 243, 45, 0.08) 51%, transparent 52%, transparent 100%)',
-            width: '200%',
-          }}
-          animate={{
-            x: ['-100%', '0%'],
-          }}
-          transition={{
-            duration: 8,
-            repeat: Infinity,
-            ease: "linear",
-          }}
-        />
-        
-        {/* Animated Background Pulse Effects - Cyan for dark/moon theme */}
-        <motion.div
-          className="absolute top-0 left-0 h-full dark:block soft-dark:hidden light:hidden orange:hidden water:hidden"
-          style={{
-            background: 'linear-gradient(to right, transparent 0%, transparent 48%, rgba(6, 182, 212, 0.08) 49%, rgba(6, 182, 212, 0.12) 50%, rgba(6, 182, 212, 0.08) 51%, transparent 52%, transparent 100%)',
-            width: '200%',
-          }}
-          animate={{
-            x: ['-100%', '0%'],
-          }}
-          transition={{
-            duration: 8,
-            repeat: Infinity,
-            ease: "linear",
-          }}
-        />
-        
-        {/* Animated Background Pulse Effects - Orange for fire/orange theme */}
-        <motion.div
-          className="absolute top-0 left-0 h-full orange:block hidden"
-          style={{
-            background: 'linear-gradient(to right, transparent 0%, transparent 48%, rgba(255, 153, 0, 0.08) 49%, rgba(255, 153, 0, 0.12) 50%, rgba(255, 153, 0, 0.08) 51%, transparent 52%, transparent 100%)',
-            width: '200%',
-          }}
-          animate={{
-            x: ['-100%', '0%'],
-          }}
-          transition={{
-            duration: 8,
-            repeat: Infinity,
-            ease: "linear",
-          }}
-        />
-        
-        {/* Animated Background Pulse Effects - Emerald for WATER theme */}
-        <motion.div
-          className="absolute top-0 left-0 h-full water:block hidden"
-          style={{
-            background: 'linear-gradient(to right, transparent 0%, transparent 48%, rgba(16, 185, 129, 0.08) 49%, rgba(16, 185, 129, 0.12) 50%, rgba(16, 185, 129, 0.08) 51%, transparent 52%, transparent 100%)',
-            width: '200%',
-          }}
-          animate={{
-            x: ['-100%', '0%'],
-          }}
-          transition={{
-            duration: 8,
-            repeat: Infinity,
-            ease: "linear",
-          }}
-        />
-        
-        <svg
-          viewBox="0 0 900 450"
-          className="w-full h-full relative z-10"
-          ref={svgRef}
-          onMouseDown={handleMouseDown}
-          onMouseMove={handleMouseMove}
-          onMouseUp={handleMouseUp}
-          onMouseOver={handleHover}
-          onMouseLeave={() => {
-            handleMouseUp();
-            setHoveredCountry(null);
-          }}
-          style={{ cursor: isDragging ? 'grabbing' : 'grab' }}
-        >
-          {/* Background */}
-          <rect x="0" y="0" width="900" height="450" fill="transparent" />
-
-          <g transform={`translate(${pan.x}, ${pan.y}) scale(${zoom})`}>
-            {/* Grid lines for visual appeal */}
-            <g opacity="0.1">
-              {[...Array(18)].map((_, i) => (
-                <line
-                  key={`h-${i}`}
-                  x1="0"
-                  y1={i * 25}
-                  x2="900"
-                  y2={i * 25}
-                  stroke="white"
-                  strokeWidth="0.5"
-                />
-              ))}
-              {[...Array(36)].map((_, i) => (
-                <line
-                  key={`v-${i}`}
-                  x1={i * 25}
-                  y1="0"
-                  x2={i * 25}
-                  y2="450"
-                  stroke="white"
-                  strokeWidth="0.5"
-                />
-              ))}
-            </g>
-
-            {/* Country Paths */}
-            {worldMapData && (
-              <g>
-                {worldMapData.features.map((feature: any, index: number) => {
-                  const country = countryData.find((c) => c.code === countryCodeMap[feature.id]);
-                  const isHovered = hoveredCountry === countryCodeMap[feature.id];
-                  const pathData = pathGenerator(feature);
-                  
-                  // Skip if path generation failed
-                  if (!pathData) return null;
-                  
-                  // Filter out French Guiana (France's overseas territory in South America)
-                  // French Guiana shares country code 250 with France but is in South America
-                  if (feature.id === '254' || feature.id === '250') {
-                    try {
-                      const bounds = pathGenerator.bounds(feature);
-                      if (bounds) {
-                        const [[x1, y1], [x2, y2]] = bounds;
-                        // French Guiana appears in the western hemisphere on the map (x < 450)
-                        // and is relatively small, while mainland France is much larger
-                        const width = x2 - x1;
-                        const isFrenchGuiana = x1 < 450 && x2 < 500 && width < 40;
-                        if (isFrenchGuiana) {
-                          return null;
+      {/* Map Container. Full screen renders it at the top of the page (a portal): a parent section uses a transform
+          for its scroll animation, which would otherwise trap position: fixed inside that section. A same-size
+          placeholder keeps the page from jumping while it is open. */}
+      {expanded ? <div aria-hidden="true" className="w-full rounded-xl" style={{ height: '600px' }} /> : null}
+      {(() => {
+        const mapBox = (
+          <div 
+            ref={containerRef}
+            className={expanded
+              ? 'fixed inset-0 z-[100] w-full bg-[#06111c] overflow-hidden overscroll-contain'
+              : 'relative w-full bg-gradient-to-br from-slate-900/50 to-slate-800/30 rounded-xl overflow-hidden overscroll-contain'}
+            style={{ touchAction: expanded ? 'none' : 'pan-y', height: expanded ? '100dvh' : '600px' }}
+            role={expanded ? 'dialog' : undefined}
+            aria-modal={expanded ? true : undefined}
+            aria-label={expanded ? 'Marketplace map, full screen' : undefined} /* pan-y: a vertical swipe over the map still scrolls the page on phones */
+          >
+            {/* Animated Background Pulse Effects - Lime Green for soft-dark/LEAF theme */}
+            <motion.div
+              className="absolute top-0 left-0 h-full soft-dark:block hidden"
+              style={{
+                background: 'linear-gradient(to right, transparent 0%, transparent 48%, rgba(173, 243, 45, 0.08) 49%, rgba(173, 243, 45, 0.12) 50%, rgba(173, 243, 45, 0.08) 51%, transparent 52%, transparent 100%)',
+                width: '200%',
+              }}
+              animate={{
+                x: ['-100%', '0%'],
+              }}
+              transition={{
+                duration: 8,
+                repeat: Infinity,
+                ease: "linear",
+              }}
+            />
+            
+            {/* Animated Background Pulse Effects - Cyan for dark/moon theme */}
+            <motion.div
+              className="absolute top-0 left-0 h-full dark:block soft-dark:hidden light:hidden orange:hidden water:hidden"
+              style={{
+                background: 'linear-gradient(to right, transparent 0%, transparent 48%, rgba(6, 182, 212, 0.08) 49%, rgba(6, 182, 212, 0.12) 50%, rgba(6, 182, 212, 0.08) 51%, transparent 52%, transparent 100%)',
+                width: '200%',
+              }}
+              animate={{
+                x: ['-100%', '0%'],
+              }}
+              transition={{
+                duration: 8,
+                repeat: Infinity,
+                ease: "linear",
+              }}
+            />
+            
+            {/* Animated Background Pulse Effects - Orange for fire/orange theme */}
+            <motion.div
+              className="absolute top-0 left-0 h-full orange:block hidden"
+              style={{
+                background: 'linear-gradient(to right, transparent 0%, transparent 48%, rgba(255, 153, 0, 0.08) 49%, rgba(255, 153, 0, 0.12) 50%, rgba(255, 153, 0, 0.08) 51%, transparent 52%, transparent 100%)',
+                width: '200%',
+              }}
+              animate={{
+                x: ['-100%', '0%'],
+              }}
+              transition={{
+                duration: 8,
+                repeat: Infinity,
+                ease: "linear",
+              }}
+            />
+            
+            {/* Animated Background Pulse Effects - Emerald for WATER theme */}
+            <motion.div
+              className="absolute top-0 left-0 h-full water:block hidden"
+              style={{
+                background: 'linear-gradient(to right, transparent 0%, transparent 48%, rgba(16, 185, 129, 0.08) 49%, rgba(16, 185, 129, 0.12) 50%, rgba(16, 185, 129, 0.08) 51%, transparent 52%, transparent 100%)',
+                width: '200%',
+              }}
+              animate={{
+                x: ['-100%', '0%'],
+              }}
+              transition={{
+                duration: 8,
+                repeat: Infinity,
+                ease: "linear",
+              }}
+            />
+            
+            <svg
+              viewBox="0 0 900 450"
+              className="w-full h-full relative z-10"
+              ref={svgRef}
+              onMouseDown={handleMouseDown}
+              onMouseMove={handleMouseMove}
+              onMouseUp={handleMouseUp}
+              onMouseOver={handleHover}
+              onMouseLeave={() => {
+                handleMouseUp();
+                setHoveredCountry(null);
+              }}
+              style={{ cursor: isDragging ? 'grabbing' : 'grab' }}
+            >
+              {/* Background */}
+              <rect x="0" y="0" width="900" height="450" fill="transparent" />
+    
+              <g transform={`translate(${pan.x}, ${pan.y}) scale(${zoom})`}>
+                {/* Grid lines for visual appeal */}
+                <g opacity="0.1">
+                  {[...Array(18)].map((_, i) => (
+                    <line
+                      key={`h-${i}`}
+                      x1="0"
+                      y1={i * 25}
+                      x2="900"
+                      y2={i * 25}
+                      stroke="white"
+                      strokeWidth="0.5"
+                    />
+                  ))}
+                  {[...Array(36)].map((_, i) => (
+                    <line
+                      key={`v-${i}`}
+                      x1={i * 25}
+                      y1="0"
+                      x2={i * 25}
+                      y2="450"
+                      stroke="white"
+                      strokeWidth="0.5"
+                    />
+                  ))}
+                </g>
+    
+                {/* Country Paths */}
+                {worldMapData && (
+                  <g>
+                    {worldMapData.features.map((feature: any, index: number) => {
+                      const country = countryData.find((c) => c.code === countryCodeMap[feature.id]);
+                      const isHovered = hoveredCountry === countryCodeMap[feature.id];
+                      const pathData = pathGenerator(feature);
+                      
+                      // Skip if path generation failed
+                      if (!pathData) return null;
+                      
+                      // Filter out French Guiana (France's overseas territory in South America)
+                      // French Guiana shares country code 250 with France but is in South America
+                      if (feature.id === '254' || feature.id === '250') {
+                        try {
+                          const bounds = pathGenerator.bounds(feature);
+                          if (bounds) {
+                            const [[x1, y1], [x2, y2]] = bounds;
+                            // French Guiana appears in the western hemisphere on the map (x < 450)
+                            // and is relatively small, while mainland France is much larger
+                            const width = x2 - x1;
+                            const isFrenchGuiana = x1 < 450 && x2 < 500 && width < 40;
+                            if (isFrenchGuiana) {
+                              return null;
+                            }
+                          }
+                        } catch (e) {
+                          // If bounds calculation fails, continue rendering
                         }
                       }
-                    } catch (e) {
-                      // If bounds calculation fails, continue rendering
-                    }
-                  }
-
+    
+                      return (
+                        <motion.path
+                          key={`${feature.id || 'country'}-${index}`}
+                          d={pathData}
+                          fill={country ? (isHovered ? themeColors.countryFillHover : themeColors.countryFillOpacity) : 'rgba(100, 116, 139, 0.3)'}
+                          stroke={country ? themeColors.countryStroke : 'rgba(148, 163, 184, 0.4)'}
+                          strokeWidth={country ? '1.5' : '0.5'}
+                          className={country ? 'cursor-pointer transition-all duration-300' : ''}
+                          data-country={country ? countryCodeMap[feature.id] : undefined}
+                          initial={false}
+                          animate={{ opacity: 1 }}
+                          transition={{ delay: 0.05 + index * 0.002 }}
+                          style={{
+                            filter: isHovered && country ? `drop-shadow(0 0 10px ${themeColors.glowColor})` : 'none',
+                          }}
+                        />
+                      );
+                    })}
+                  </g>
+                )}
+    
+                {/* Markers for countries */}
+                {countryData.map((country, index) => {
+                  // Calculate marker positions based on lat/lng with the same projection
+                  const markerPositions: Record<string, { lat: number; lng: number }> = {
+                    // North America
+                    USA: { lat: 40.7608, lng: -111.8910 },
+                    CAN: { lat: 56.1304, lng: -106.3468 },
+                    
+                    // Central America
+                    GTM: { lat: 15.7835, lng: -90.2308 },
+                    MEX: { lat: 23.6345, lng: -102.5528 },
+                    
+                    // South America
+                    ARG: { lat: -38.4161, lng: -63.6167 },
+                    COL: { lat: 4.5709, lng: -74.2973 },
+                    CHL: { lat: -33.4489, lng: -70.6693 },
+                    PER: { lat: -12.0464, lng: -77.0428 },
+                    
+                    // Europe
+                    AUT: { lat: 47.5162, lng: 14.5501 },
+                    BEL: { lat: 50.5039, lng: 4.4699 },
+                    BGR: { lat: 42.7339, lng: 25.4858 },
+                    HRV: { lat: 45.1000, lng: 15.2000 },
+                    CYP: { lat: 35.1264, lng: 33.4299 },
+                    CZE: { lat: 49.8175, lng: 15.4729 },
+                    DNK: { lat: 56.0057, lng: 10.0904 },
+                    EST: { lat: 58.5953, lng: 25.0136 },
+                    FIN: { lat: 61.9241, lng: 25.7482 },
+                    FRA: { lat: 48.8566, lng: 2.3522 },
+                    DEU: { lat: 52.5200, lng: 13.4050 },
+                    GRC: { lat: 39.0742, lng: 21.8243 },
+                    HUN: { lat: 47.1625, lng: 19.5033 },
+                    IRL: { lat: 53.4129, lng: -8.2439 },
+                    ITA: { lat: 41.9028, lng: 12.4964 },
+                    LVA: { lat: 56.8796, lng: 24.6032 },
+                    LTU: { lat: 55.1694, lng: 23.8813 },
+                    LUX: { lat: 49.6116, lng: 6.1300 },
+                    MLT: { lat: 35.9375, lng: 14.3754 },
+                    NLD: { lat: 52.1326, lng: 5.2913 },
+                    POL: { lat: 51.9194, lng: 19.1451 },
+                    PRT: { lat: 39.3999, lng: -8.2245 },
+                    ROU: { lat: 45.9432, lng: 24.9668 },
+                    SVK: { lat: 48.6690, lng: 19.6990 },
+                    SVN: { lat: 46.1512, lng: 14.9955 },
+                    ESP: { lat: 40.4168, lng: -3.7038 },
+                    SWE: { lat: 60.1282, lng: 18.6435 },
+                    CHE: { lat: 46.8182, lng: 8.2275 },
+                    TUR: { lat: 38.9637, lng: 35.2433 },
+                    GBR: { lat: 51.5074, lng: -0.1278 },
+                    
+                    // APAC
+                    AUS: { lat: -25.2744, lng: 133.7751 },
+                    IND: { lat: 20.5937, lng: 78.9629 },
+                    JPN: { lat: 36.2048, lng: 138.2529 },
+                    MYS: { lat: 4.2105, lng: 101.9758 },
+                    PHL: { lat: 12.8797, lng: 121.7740 },
+                    SGP: { lat: 1.3521, lng: 103.8198 },
+                    KOR: { lat: 37.5665, lng: 126.9780 },
+                    CHN: { lat: 35.8617, lng: 104.1954 },
+                    
+                    // Middle East & Africa
+                    EGY: { lat: 26.8206, lng: 30.8025 },
+                    SAU: { lat: 23.8859, lng: 45.0792 },
+                    ZAF: { lat: -30.5595, lng: 22.9375 },
+                    ARE: { lat: 23.4241, lng: 53.8478 },
+                  };
+    
+                  const coords = markerPositions[country.code];
+                  if (!coords) return null;
+    
+                  const projected = projection([coords.lng, coords.lat]);
+                  if (!projected) return null;
+    
+                  // Round to 2 decimals: the server and the browser round the last digits of this math differently,
+                  // which React reports as a hydration mismatch.
+                  const x = Math.round(projected[0] * 100) / 100;
+                  const y = Math.round(projected[1] * 100) / 100;
+    
                   return (
-                    <motion.path
-                      key={`${feature.id || 'country'}-${index}`}
-                      d={pathData}
-                      fill={country ? (isHovered ? themeColors.countryFillHover : themeColors.countryFillOpacity) : 'rgba(100, 116, 139, 0.3)'}
-                      stroke={country ? themeColors.countryStroke : 'rgba(148, 163, 184, 0.4)'}
-                      strokeWidth={country ? '1.5' : '0.5'}
-                      className={country ? 'cursor-pointer transition-all duration-300' : ''}
-                      data-country={country ? countryCodeMap[feature.id] : undefined}
-                      initial={false}
-                      animate={{ opacity: 1 }}
-                      transition={{ delay: 0.05 + index * 0.002 }}
-                      style={{
-                        filter: isHovered && country ? `drop-shadow(0 0 10px ${themeColors.glowColor})` : 'none',
-                      }}
-                    />
+                    <g key={`marker-${country.code}`}>
+                      <motion.circle
+                        cx={x}
+                        cy={y}
+                        r={hoveredCountry === country.code ? 6 / zoom : 4 / zoom}
+                        fill={themeColors.markerFill}
+                        stroke="white"
+                        strokeWidth={2 / zoom}
+                        className="cursor-pointer"
+                        data-country={country.code}
+                        initial={{ scale: 0 }}
+                        animate={{ scale: 1 }}
+                        transition={{ delay: 0.2 + index * 0.05 }}
+                      />
+                      <motion.circle
+                        cx={x}
+                        cy={y}
+                        r={12 / zoom}
+                        fill={themeColors.markerPulse}
+                        stroke="none"
+                        className="pointer-events-none"
+                        animate={{
+                          scale: [1, 1.5, 1],
+                          opacity: [0.3, 0, 0.3],
+                        }}
+                        transition={{
+                          duration: 2,
+                          repeat: Infinity,
+                          delay: index * 0.2,
+                        }}
+                      />
+                    </g>
                   );
                 })}
               </g>
-            )}
-
-            {/* Markers for countries */}
-            {countryData.map((country, index) => {
-              // Calculate marker positions based on lat/lng with the same projection
-              const markerPositions: Record<string, { lat: number; lng: number }> = {
-                // North America
-                USA: { lat: 40.7608, lng: -111.8910 },
-                CAN: { lat: 56.1304, lng: -106.3468 },
-                
-                // Central America
-                GTM: { lat: 15.7835, lng: -90.2308 },
-                MEX: { lat: 23.6345, lng: -102.5528 },
-                
-                // South America
-                ARG: { lat: -38.4161, lng: -63.6167 },
-                COL: { lat: 4.5709, lng: -74.2973 },
-                CHL: { lat: -33.4489, lng: -70.6693 },
-                PER: { lat: -12.0464, lng: -77.0428 },
-                
-                // Europe
-                AUT: { lat: 47.5162, lng: 14.5501 },
-                BEL: { lat: 50.5039, lng: 4.4699 },
-                BGR: { lat: 42.7339, lng: 25.4858 },
-                HRV: { lat: 45.1000, lng: 15.2000 },
-                CYP: { lat: 35.1264, lng: 33.4299 },
-                CZE: { lat: 49.8175, lng: 15.4729 },
-                DNK: { lat: 56.0057, lng: 10.0904 },
-                EST: { lat: 58.5953, lng: 25.0136 },
-                FIN: { lat: 61.9241, lng: 25.7482 },
-                FRA: { lat: 48.8566, lng: 2.3522 },
-                DEU: { lat: 52.5200, lng: 13.4050 },
-                GRC: { lat: 39.0742, lng: 21.8243 },
-                HUN: { lat: 47.1625, lng: 19.5033 },
-                IRL: { lat: 53.4129, lng: -8.2439 },
-                ITA: { lat: 41.9028, lng: 12.4964 },
-                LVA: { lat: 56.8796, lng: 24.6032 },
-                LTU: { lat: 55.1694, lng: 23.8813 },
-                LUX: { lat: 49.6116, lng: 6.1300 },
-                MLT: { lat: 35.9375, lng: 14.3754 },
-                NLD: { lat: 52.1326, lng: 5.2913 },
-                POL: { lat: 51.9194, lng: 19.1451 },
-                PRT: { lat: 39.3999, lng: -8.2245 },
-                ROU: { lat: 45.9432, lng: 24.9668 },
-                SVK: { lat: 48.6690, lng: 19.6990 },
-                SVN: { lat: 46.1512, lng: 14.9955 },
-                ESP: { lat: 40.4168, lng: -3.7038 },
-                SWE: { lat: 60.1282, lng: 18.6435 },
-                CHE: { lat: 46.8182, lng: 8.2275 },
-                TUR: { lat: 38.9637, lng: 35.2433 },
-                GBR: { lat: 51.5074, lng: -0.1278 },
-                
-                // APAC
-                AUS: { lat: -25.2744, lng: 133.7751 },
-                IND: { lat: 20.5937, lng: 78.9629 },
-                JPN: { lat: 36.2048, lng: 138.2529 },
-                MYS: { lat: 4.2105, lng: 101.9758 },
-                PHL: { lat: 12.8797, lng: 121.7740 },
-                SGP: { lat: 1.3521, lng: 103.8198 },
-                KOR: { lat: 37.5665, lng: 126.9780 },
-                CHN: { lat: 35.8617, lng: 104.1954 },
-                
-                // Middle East & Africa
-                EGY: { lat: 26.8206, lng: 30.8025 },
-                SAU: { lat: 23.8859, lng: 45.0792 },
-                ZAF: { lat: -30.5595, lng: 22.9375 },
-                ARE: { lat: 23.4241, lng: 53.8478 },
-              };
-
-              const coords = markerPositions[country.code];
-              if (!coords) return null;
-
-              const projected = projection([coords.lng, coords.lat]);
-              if (!projected) return null;
-
-              // Round to 2 decimals: the server and the browser round the last digits of this math differently,
-              // which React reports as a hydration mismatch.
-              const x = Math.round(projected[0] * 100) / 100;
-              const y = Math.round(projected[1] * 100) / 100;
-
-              return (
-                <g key={`marker-${country.code}`}>
-                  <motion.circle
-                    cx={x}
-                    cy={y}
-                    r={hoveredCountry === country.code ? 6 / zoom : 4 / zoom}
-                    fill={themeColors.markerFill}
-                    stroke="white"
-                    strokeWidth={2 / zoom}
-                    className="cursor-pointer"
-                    data-country={country.code}
-                    initial={{ scale: 0 }}
-                    animate={{ scale: 1 }}
-                    transition={{ delay: 0.2 + index * 0.05 }}
-                  />
-                  <motion.circle
-                    cx={x}
-                    cy={y}
-                    r={12 / zoom}
-                    fill={themeColors.markerPulse}
-                    stroke="none"
-                    className="pointer-events-none"
-                    animate={{
-                      scale: [1, 1.5, 1],
-                      opacity: [0.3, 0, 0.3],
-                    }}
-                    transition={{
-                      duration: 2,
-                      repeat: Infinity,
-                      delay: index * 0.2,
-                    }}
-                  />
-                </g>
-              );
-            })}
-          </g>
-        </svg>
-
-        {/* Tooltip */}
-        {hoveredCountry && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.15 }}
-            className={`pointer-events-none absolute bottom-4 right-4 max-w-[16rem] z-50 bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-slate-900/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-cyan-500/30 water:border-emerald-600/30 rounded-lg p-4 shadow-xl shadow-cyan-500/20 soft-dark:shadow-lime-500/20 water:shadow-emerald-500/20 leaf:bg-white/95 leaf:border-sky-600/30`}
-          >
-            {countryData
-              .filter((c) => c.code === hoveredCountry)
-              .map((country) => (
-                <div key={country.code}>
-                  <h3 className="text-lg font-bold text-white dark:text-white soft-dark:text-gray-900 light:text-gray-900 orange:text-white water:text-[#101828] mb-1 leaf:text-[#101828]">{country.country}</h3>
-                  <p className="text-xs text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-cyan-400 water:text-emerald-800 mb-3 leaf:text-sky-700">{country.region}</p>
-                  <div className="space-y-1">
-                    <p className="text-xs text-gray-400 dark:text-gray-400 soft-dark:text-gray-700 light:text-gray-700 orange:text-gray-400 water:text-[#101828] font-semibold mb-2 leaf:text-[#101828]">Available Marketplaces:</p>
-                    {country.marketplaces.map((marketplace) => (
-                      <div
-                        key={marketplace}
-                        className="flex items-center gap-2 text-sm text-gray-300 dark:text-gray-300 soft-dark:text-gray-800 light:text-gray-800 orange:text-gray-300 water:text-[#101828] leaf:text-[#101828]"
-                      >
-                        <div className="w-1.5 h-1.5 rounded-full bg-cyan-400 dark:bg-cyan-400 soft-dark:bg-lime-600 light:bg-cyan-600 orange:bg-cyan-400 water:bg-emerald-600 leaf:bg-sky-600" />
-                        {marketplace}
+            </svg>
+    
+            {/* Tooltip */}
+            {hoveredCountry && (
+              <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.15 }}
+                className={`pointer-events-none absolute bottom-4 right-4 max-w-[16rem] z-50 bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-slate-900/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-cyan-500/30 water:border-emerald-600/30 rounded-lg p-4 shadow-xl shadow-cyan-500/20 soft-dark:shadow-lime-500/20 water:shadow-emerald-500/20 leaf:bg-white/95 leaf:border-sky-600/30`}
+              >
+                {countryData
+                  .filter((c) => c.code === hoveredCountry)
+                  .map((country) => (
+                    <div key={country.code}>
+                      <h3 className="text-lg font-bold text-white dark:text-white soft-dark:text-gray-900 light:text-gray-900 orange:text-white water:text-[#101828] mb-1 leaf:text-[#101828]">{country.country}</h3>
+                      <p className="text-xs text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-cyan-400 water:text-emerald-800 mb-3 leaf:text-sky-700">{country.region}</p>
+                      <div className="space-y-1">
+                        <p className="text-xs text-gray-400 dark:text-gray-400 soft-dark:text-gray-700 light:text-gray-700 orange:text-gray-400 water:text-[#101828] font-semibold mb-2 leaf:text-[#101828]">Available Marketplaces:</p>
+                        {country.marketplaces.map((marketplace) => (
+                          <div
+                            key={marketplace}
+                            className="flex items-center gap-2 text-sm text-gray-300 dark:text-gray-300 soft-dark:text-gray-800 light:text-gray-800 orange:text-gray-300 water:text-[#101828] leaf:text-[#101828]"
+                          >
+                            <div className="w-1.5 h-1.5 rounded-full bg-cyan-400 dark:bg-cyan-400 soft-dark:bg-lime-600 light:bg-cyan-600 orange:bg-cyan-400 water:bg-emerald-600 leaf:bg-sky-600" />
+                            {marketplace}
+                          </div>
+                        ))}
                       </div>
-                    ))}
-                  </div>
-                </div>
-              ))}
-          </motion.div>
-        )}
-
-        {/* Zoom Controls */}
-        <div className="absolute top-4 right-4 z-50 flex flex-col gap-2">
-          <motion.button
-            whileHover={{ scale: 1.1 }}
-            whileTap={{ scale: 0.9 }}
-            onClick={handleZoomIn}
-            className="bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-white/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-orange-600/30 water:border-emerald-600/30 rounded-lg p-2 hover:bg-cyan-500/10 soft-dark:hover:bg-lime-600/10 orange:hover:bg-orange-600/10 water:hover:bg-emerald-600/10 transition-colors leaf:bg-white/95 leaf:border-sky-600/30 leaf:hover:bg-sky-600/10"
-            title="Zoom In"
-          >
-            <ZoomIn className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />
-          </motion.button>
-          <motion.button
-            whileHover={{ scale: 1.1 }}
-            whileTap={{ scale: 0.9 }}
-            onClick={handleZoomOut}
-            className="bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-white/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-orange-600/30 water:border-emerald-600/30 rounded-lg p-2 hover:bg-cyan-500/10 soft-dark:hover:bg-lime-600/10 orange:hover:bg-orange-600/10 water:hover:bg-emerald-600/10 transition-colors leaf:bg-white/95 leaf:border-sky-600/30 leaf:hover:bg-sky-600/10"
-            title="Zoom Out"
-          >
-            <ZoomOut className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />
-          </motion.button>
-          <motion.button
-            whileHover={{ scale: 1.1 }}
-            whileTap={{ scale: 0.9 }}
-            onClick={handleReset}
-            className="bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-white/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-orange-600/30 water:border-emerald-600/30 rounded-lg p-2 hover:bg-cyan-500/10 soft-dark:hover:bg-lime-600/10 orange:hover:bg-orange-600/10 water:hover:bg-emerald-600/10 transition-colors leaf:bg-white/95 leaf:border-sky-600/30 leaf:hover:bg-sky-600/10"
-            title="Reset view"
-            aria-label="Reset view"
-          >
-            <RotateCcw className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />
-          </motion.button>
-          <motion.button
-            whileHover={{ scale: 1.1 }}
-            whileTap={{ scale: 0.9 }}
-            onClick={() => setExpanded((open) => !open)}
-            className="bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-white/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-orange-600/30 water:border-emerald-600/30 rounded-lg p-2 hover:bg-cyan-500/10 soft-dark:hover:bg-lime-600/10 orange:hover:bg-orange-600/10 water:hover:bg-emerald-600/10 transition-colors leaf:bg-white/95 leaf:border-sky-600/30 leaf:hover:bg-sky-600/10"
-            title={expanded ? "Exit full screen (Esc)" : "Full screen"}
-            aria-label={expanded ? "Exit full screen" : "Full screen map"}
-            aria-pressed={expanded}
-          >
-            {expanded ? <Minimize2 className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" /> : <Maximize2 className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />}
-          </motion.button>
-        </div>
-      </div>
+                    </div>
+                  ))}
+              </motion.div>
+            )}
+    
+            {/* Zoom Controls */}
+            <div className="absolute top-4 right-4 z-50 flex flex-col gap-2">
+              <motion.button
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.9 }}
+                onClick={handleZoomIn}
+                className="bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-white/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-orange-600/30 water:border-emerald-600/30 rounded-lg p-2 hover:bg-cyan-500/10 soft-dark:hover:bg-lime-600/10 orange:hover:bg-orange-600/10 water:hover:bg-emerald-600/10 transition-colors leaf:bg-white/95 leaf:border-sky-600/30 leaf:hover:bg-sky-600/10"
+                title="Zoom In"
+              >
+                <ZoomIn className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />
+              </motion.button>
+              <motion.button
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.9 }}
+                onClick={handleZoomOut}
+                className="bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-white/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-orange-600/30 water:border-emerald-600/30 rounded-lg p-2 hover:bg-cyan-500/10 soft-dark:hover:bg-lime-600/10 orange:hover:bg-orange-600/10 water:hover:bg-emerald-600/10 transition-colors leaf:bg-white/95 leaf:border-sky-600/30 leaf:hover:bg-sky-600/10"
+                title="Zoom Out"
+              >
+                <ZoomOut className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />
+              </motion.button>
+              <motion.button
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.9 }}
+                onClick={handleReset}
+                className="bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-white/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-orange-600/30 water:border-emerald-600/30 rounded-lg p-2 hover:bg-cyan-500/10 soft-dark:hover:bg-lime-600/10 orange:hover:bg-orange-600/10 water:hover:bg-emerald-600/10 transition-colors leaf:bg-white/95 leaf:border-sky-600/30 leaf:hover:bg-sky-600/10"
+                title="Reset view"
+                aria-label="Reset view"
+              >
+                <RotateCcw className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />
+              </motion.button>
+              <motion.button
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.9 }}
+                onClick={() => setExpanded((open) => !open)}
+                className="bg-slate-900/95 dark:bg-slate-900/95 soft-dark:bg-white/95 light:bg-white orange:bg-white/95 water:bg-white/95 backdrop-blur-xl border border-cyan-500/30 dark:border-cyan-500/30 soft-dark:border-lime-600/30 light:border-cyan-500/30 orange:border-orange-600/30 water:border-emerald-600/30 rounded-lg p-2 hover:bg-cyan-500/10 soft-dark:hover:bg-lime-600/10 orange:hover:bg-orange-600/10 water:hover:bg-emerald-600/10 transition-colors leaf:bg-white/95 leaf:border-sky-600/30 leaf:hover:bg-sky-600/10"
+                title={expanded ? "Exit full screen (Esc)" : "Full screen"}
+                aria-label={expanded ? "Exit full screen" : "Full screen map"}
+                aria-pressed={expanded}
+              >
+                {expanded ? <Minimize2 className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" /> : <Maximize2 className="w-5 h-5 text-cyan-400 dark:text-cyan-400 soft-dark:text-lime-700 light:text-cyan-600 orange:text-orange-700 water:text-emerald-800 leaf:text-sky-700" />}
+              </motion.button>
+            </div>
+          </div>
+        );
+        return expanded ? createPortal(mapBox, document.body) : mapBox;
+      })()}
 
       {/* Legend */}
       <div className="mt-6 flex items-center justify-center gap-8 text-sm">
