@@ -10,10 +10,11 @@ export type AuthorBio = {
 };
 
 export const AUTHOR_BIOS: Record<string, AuthorBio> = {
+  // Dec 18 2026 (Brex): "one of the largest third-party sellers on Amazon" removed; nothing on the site backs it up.
   // From Darren's own bio (Drive: 09 Darren Deliveries/Answers). Dec 4 2026: "one of the largest third-party sellers on
   // Amazon" is Public OK (Darren, Q14) and Epic owning Univera Brands is OK to say (Brex). The brand count stays out.
   'Darren Jensen': {
     jobTitle: 'Chief Operating Officer',
-    bio: 'Darren Jensen is Chief Operating Officer of Epic Global Inc., one of the largest third-party sellers on Amazon. He has spent more than 30 years as an executive in direct selling, serving as CEO, president, COO and chief sales officer. At Epic he oversees supply chain, warehousing, brand protection and international operations across North America, Europe and Asia Pacific, and he leads Univera Brands, Epic’s in-house brands division.',
+    bio: 'Darren Jensen is Chief Operating Officer of Epic Global Inc. He has spent more than 30 years as an executive in direct selling, serving as CEO, president, COO and chief sales officer. At Epic he oversees supply chain, warehousing, brand protection and international operations across North America, Europe and Asia Pacific, and he leads Univera Brands, Epic’s in-house brands division.',
   },
 };
