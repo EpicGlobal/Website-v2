@@ -107,7 +107,15 @@ These numbers cover counterfeits and intellectual property violations. Unauthori
 
 ## Can I use these statistics?
 
-Yes. You may use any statistic on this page in your article, class or report. Please credit the original source shown next to it, and link to this page so readers can find the latest numbers: "Source: Epic Global Inc., Amazon Seller Statistics 2026."
+Yes. You may use any statistic on this page in your article, class or report. Please credit the original source shown next to it, and link to this page so readers can find the latest numbers.
+
+Copy this link:
+
+`https://www.epicglobalinc.com/knowledge-base/amazon-seller-statistics`
+
+Or copy this credit line:
+
+`Source: Epic Global Inc., Amazon Seller Statistics 2026, https://www.epicglobalinc.com/knowledge-base/amazon-seller-statistics`
 
 ## Frequently asked questions
 
