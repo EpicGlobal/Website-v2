@@ -843,5 +843,34 @@ export const generatedArticles: KnowledgeArticle[] = [
       "amazon-1p-vs-3p",
       "unauthorized-seller-monitoring-workflow"
     ]
+  },
+  {
+    "slug": "amazon-seller-statistics",
+    "title": "Amazon Seller Statistics 2026",
+    "seoTitle": "Amazon Seller Statistics 2026: Sellers, Ads and Counterfeits",
+    "summary": "The latest public numbers on Amazon third-party sellers, Amazon advertising, e-commerce growth, other marketplaces and counterfeits, each linked to its original source.",
+    "seoDescription": "Amazon seller statistics for 2026 from Amazon, the US Census Bureau and other public sources: third-party sales, ads, e-commerce growth and counterfeits.",
+    "category": "Data and Reporting",
+    "type": "Answer Page",
+    "difficulty": "Intro",
+    "lastUpdated": "December 21, 2026",
+    "published": "2026-12-21",
+    "tags": [
+      "amazon seller statistics",
+      "amazon statistics",
+      "ecommerce statistics",
+      "third-party sellers",
+      "amazon advertising",
+      "counterfeits"
+    ],
+    "status": "review",
+    "author": "Brexton Hansen",
+    "hasContent": true,
+    "related": [
+      "what-is-an-amazon-trade-partner",
+      "amazon-1p-vs-3p",
+      "unauthorized-seller-monitoring-workflow",
+      "amazon-marketplace-glossary"
+    ]
   }
 ];
