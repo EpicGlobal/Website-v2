@@ -29,6 +29,8 @@ const SECTION = 'px-4 sm:px-6 lg:px-8';
 const ARTICLE_WIDTH = 'max-w-4xl';
 
 type KnowledgeArticleProps = {
+  /** Preview branch only: the article is still in review (not approved, not on the live site). */
+  inReview?: boolean;
   /** The published article (card fields only; the server never passes drafts or the publishing calendar). */
   article: KnowledgeArticleType;
   /** Up to three published articles for Related Articles. */
@@ -37,7 +39,7 @@ type KnowledgeArticleProps = {
   body: ReactNode;
 };
 
-export function KnowledgeArticle({ article, related: relatedArticles, body }: KnowledgeArticleProps) {
+export function KnowledgeArticle({ article, related: relatedArticles, body, inReview = false }: KnowledgeArticleProps) {
   const updated = isoDate(article.lastUpdated);
   const published = article.published ?? updated;
   const publishedText = new Date(`${published}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
@@ -110,6 +112,12 @@ export function KnowledgeArticle({ article, related: relatedArticles, body }: Kn
               </span>
             ))}
           </p>
+
+          {inReview && (
+            <p role="note" className="mb-4 inline-block rounded-md border border-amber-400/40 bg-amber-400/10 px-3 py-1 text-sm text-amber-200">
+              In review: preview only. Not approved and not on the live site.
+            </p>
+          )}
 
           {/* Title */}
           <h1 className={`${H1} max-w-4xl mb-6`}>{article.title}</h1>

@@ -5,6 +5,7 @@ import { articleBodies } from '@/app/data/articleBodies.generated';
 import { getPublishedArticle, isoDate, relatedArticles, toArticleCard } from '@/app/data/knowledgeArticles';
 import { LEGACY_LIVE_ARTICLES } from '@/app/data/legacyLiveArticles';
 import { createPageMetadata } from '@/site/site-config';
+import { isWebsitePreview } from '@/site/preview-mode';
 
 type KnowledgeArticlePageProps = {
   params: Promise<{ slug: string }>;
@@ -61,6 +62,7 @@ export default async function KnowledgeArticlePage({ params }: KnowledgeArticleP
       article={toArticleCard(article)}
       related={relatedArticles(article).map(toArticleCard)}
       body={<ArticleMarkdown markdown={markdown} />}
+      inReview={isWebsitePreview && article.status === 'review'}
     />
   );
 }

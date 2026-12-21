@@ -8,6 +8,7 @@
  * through publishedArticles() and toArticleCard(), never the full list.
  */
 import { generatedArticles } from './knowledgeArticles.generated';
+import { isWebsitePreview } from '@/site/preview-mode';
 
 export type ArticleStatus = 'draft' | 'review' | 'approved' | 'live-unreviewed';
 
@@ -67,7 +68,11 @@ export function utahToday(now: Date = new Date()): string {
 
 /** Written, approved (or live before reviews began) and its publish date has arrived in Utah. */
 export function isPublished(article: KnowledgeArticle, today: string = utahToday()): boolean {
-  const publishable = article.status === 'approved' || article.status === 'live-unreviewed';
+  // The password-protected, noindex preview branch also shows articles in review, so Brex can read them in place.
+  // The production build can never have the preview flag (scripts/check-deploy-env.mjs stops it), so the live site
+  // still shows only approved and live-unreviewed articles.
+  const publishable =
+    article.status === 'approved' || article.status === 'live-unreviewed' || (isWebsitePreview && article.status === 'review');
   return Boolean(article.hasContent) && publishable && (!article.publishOn || article.publishOn <= today);
 }
 
