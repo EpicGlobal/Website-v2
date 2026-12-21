@@ -1,12 +1,13 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowLeft, Calendar, Tag, Download, Share2 } from 'lucide-react';
+import { ArrowLeft, Calendar, Tag, Download } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { isoDate, type KnowledgeArticle as KnowledgeArticleType } from '@/app/data/knowledgeArticles';
 import { StructuredData, articleAuthor, getBreadcrumbSchema, organizationRef, reviewedPage } from '@/app/components/StructuredData';
 import { Byline } from '@/app/components/reading/Byline';
 import { ArticleFeedback } from '@/app/components/reading/ArticleFeedback';
+import { ShareButton } from '@/app/components/reading/ShareButton';
 import { ReadingProgressRing } from '@/app/components/scroll/ScrollEffects';
 import { CtaButton } from '@/app/components/CtaButton';
 import { GatedDownloadButton } from '@/app/components/GatedDownloadButton';
@@ -140,10 +141,7 @@ export function KnowledgeArticle({ article, related: relatedArticles, body }: Kn
                 <span>Download Template</span>
               </GatedDownloadButton>
             )}
-            <button className="flex items-center gap-2 underline-offset-4 decoration-1 hover:underline">
-              <Share2 className="w-4 h-4" aria-hidden="true" />
-              <span>Share</span>
-            </button>
+            <ShareButton url={articleUrl} title={article.title} className="flex items-center gap-2 underline-offset-4 decoration-1 hover:underline" />
           </div>
         </div>
       </header>
