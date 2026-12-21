@@ -276,9 +276,8 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
             <span aria-hidden="true" className="h-px w-8 bg-[var(--pop)]" />
             Brands we work with
           </p>
-          {/* On TV-size screens (1880px+, e.g. the office screen) the strip widens to fill the hero, stopping short of
-              the chapter dots on the right; smaller screens keep the content width. */}
-          <div className="max-w-7xl min-[1880px]:max-w-[min(calc(100vw_-_280px),2200px)] mx-auto"><TrustLogosMarquee brands={brands} /></div>
+          {/* Same width as the rest of the page; big screens scale the whole site up (theme.css), so no TV-only width. */}
+          <div className="max-w-7xl mx-auto"><TrustLogosMarquee brands={brands} /></div>
         </div>
 
       {/* 04 Buy, Sell, Advertise, Protect: each card lights up on hover (ScrollHighlightSteps). */}

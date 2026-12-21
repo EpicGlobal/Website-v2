@@ -416,6 +416,17 @@
     font-size: var(--font-size);
   }
 
+  /* Big screens (Dec 21 2026, Brex: office TV showed empty bars on the sides). From 1472px wide the whole site
+     scales up like a zoom: every rem size (text, spacing, the 80rem content width, nav, footer) grows with the
+     screen, so a TV or 4K monitor shows the same layout as a laptop, just bigger, with no empty side bars.
+     The height term keeps short, wide windows from getting too tall to read; 16px is the floor (laptops and
+     phones are unchanged) and 48px the ceiling. Breakpoints use the browser default, so layouts switch as before. */
+  @media (min-width: 1472px) {
+    html {
+      font-size: clamp(16px, min(100vw / 92, 100vh / 48), 48px);
+    }
+  }
+
   h1 {
     font-size: var(--text-2xl);
     font-weight: var(--font-weight-medium);
