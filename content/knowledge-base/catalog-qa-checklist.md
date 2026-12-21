@@ -1,46 +1,51 @@
 ---
-title: "Catalog QA Checklist"
-seoTitle: "Amazon Catalog Audit Checklist"
+title: "How Do You Audit an Amazon Catalog? (Checklist)"
+seoTitle: "Amazon Catalog Audit Checklist: Find What Costs Sales"
 summary: "A catalog-level audit checklist for finding suppressed listings, broken variations, bad data and price conflicts that cost sales."
-seoDescription: "A catalog-wide QA checklist for marketplace brands: suppressed listings, variations, attributes, images, content, pricing and brand control."
+seoDescription: "An Amazon catalog audit checklist: find suppressed listings, broken variations, bad attributes, weak images and offer problems, then fix them in severity order."
 category: "Templates and Downloads"
 pillar: "Sell"
 type: "Checklist"
 difficulty: "Operator"
-updated: 2026-11-05
-tags: ["catalog", "qa", "checklist", "template"]
+updated: 2026-12-21
+tags: ["amazon catalog audit", "catalog", "qa", "checklist"]
 related: ["catalog-hygiene-what-it-is-why-it-matters", "listing-qa-checklist", "variation-strategy-basics", "catalog-integrity-controls"]
 featured: false
-downloadable: true
 order: 21
 status: review
 ---
 
-The Catalog QA Checklist is an audit of a brand's whole marketplace catalog at once, looking for problems that only show up across many listings: suppressed or duplicate listings, broken [variation families](/knowledge-base/variation-strategy-basics), inconsistent attributes, missing content and price conflicts.
+An Amazon catalog audit checklist reviews a brand's whole marketplace catalog at once, looking for problems that only show up across many listings: suppressed or duplicate listings, broken [variation families](/knowledge-base/variation-strategy-basics), inconsistent attributes, missing content and price conflicts.
 
-Use it when you take over a catalog, before a major sales event, after a large catalog upload, and on a regular schedule, because catalogs drift as marketplaces, sellers and automated systems change listing data.
+Use it when you take over a catalog, before a major sales event, after a large catalog upload, and on a regular schedule, because catalogs drift as marketplaces, sellers and automated systems change listing data. Keeping the catalog clean between audits is [catalog hygiene](/knowledge-base/catalog-hygiene-what-it-is-why-it-matters).
 
-## How is this different from the Listing QA Checklist?
+## How is a catalog audit different from a listing check?
 
-The [Listing QA](/knowledge-base/listing-qa-checklist) Checklist checks one listing in depth before it goes live: title, bullets, images, keywords. This checklist works at catalog level. It asks whether the full set of listings is complete, consistent and under the brand's control. Run the Listing QA Checklist on any individual listing this audit flags.
+A listing check goes deep on one listing; a catalog audit looks across every listing at once. The [listing QA checklist](/knowledge-base/listing-qa-checklist) checks one listing in depth before it goes live: title, bullets, images, keywords. This checklist asks whether the full set of listings is complete, consistent and under the brand's control. Run the listing QA checklist on any individual listing this audit flags.
 
-## How do I run a catalog audit?
+## How do you run an Amazon catalog audit?
 
-1. **Export the catalog.** Pull a full listings report from each marketplace (on Amazon, an All Listings report plus the Category Listings report or a flat-file export), along with suppressed and inactive listings reports.
+Export the catalog, build one master sheet, work through the checklist section by section, and fix problems in severity order. Then re-export to confirm the fixes held.
+
+1. **Export the catalog.** Pull a full listings report from each marketplace. On Amazon, use the All Listings report and the suppressed and inactive listings views in Seller Central.
 2. **Build one master sheet.** One row per SKU and marketplace, with ASIN or item ID, parent, status, price, inventory and key attributes.
 3. **Work section by section** through the checklist below, logging each issue with its SKU, severity and owner.
 4. **Fix in severity order.** Anything stopping a product from being bought comes first; content improvements come last.
 5. **Re-export and confirm.** Marketplaces can take time to reflect changes, and some edits get overwritten by other contributors. Check again after fixes are submitted.
 
-## How should I rank what I find?
+## How should you rank what you find?
+
+Rank each issue by what it costs: blocking issues stop sales, revenue leaks shrink them, and quality issues weaken them over time. Fix in that order.
 
 | Severity | Meaning | Examples |
 |---|---|---|
-| 1. Blocking | Product cannot be bought or found | Suppressed listing, stranded inventory, missing Buy Box, wrong category gating |
-| 2. Revenue leak | Product sells less than it should | Split reviews from broken variations, duplicate listings, wrong browse node, out of stock |
+| 1. Blocking | Product cannot be bought or found | Suppressed listing, stranded inventory, wrong category gating |
+| 2. Revenue leak | Product sells less than it should | Missing Buy Box, split reviews from broken variations, duplicate listings, wrong browse node, out of stock |
 | 3. Quality | Weak or inconsistent content | Missing A+ content, low image count, incomplete attributes |
 
-## The checklist
+## What should an Amazon catalog audit check?
+
+Check six areas: listing status, catalog structure, attributes, images and content, pricing and offers, and customer signals. The sections below list what to look for in each.
 
 ### 1. Listing status and availability
 
@@ -79,10 +84,10 @@ The [Listing QA](/knowledge-base/listing-qa-checklist) Checklist checks one list
 
 ### 5. Pricing and offers
 
-- Prices are at or above MAP on every channel the brand controls.
+- Where the brand has a MAP policy, the brand's own offers are priced at or above MAP. Amazon doesn't enforce MAP, so offers from other sellers below MAP are logged and flagged to the brand, whose own MAP or reseller policy handles any follow-up.
 - No unintended price conflicts between marketplaces (the same item far cheaper on one channel can trigger pricing alerts or Buy Box loss on another).
 - Coupons, promotions and deals have end dates and are intentional.
-- Unknown sellers on the brand's listings are logged for the Unauthorized Seller Monitoring Workflow.
+- Unknown sellers on the brand's listings are logged for the [unauthorized seller monitoring workflow](/knowledge-base/unauthorized-seller-monitoring-workflow). Reselling genuine product is not by itself a violation; a report needs evidence of a counterfeit, intellectual property or policy issue.
 
 ### 6. Reviews and customer signals
 
@@ -90,16 +95,22 @@ The [Listing QA](/knowledge-base/listing-qa-checklist) Checklist checks one list
 - Return reasons and customer questions are checked for listing errors (wrong size chart, missing info).
 - Any listing with a quality or safety complaint pattern is escalated.
 
-### Issue log template
+## How do you log what you find?
+
+Log every issue in one table, one row per problem, with a severity, an owner and two dates: when the fix was submitted and when it was verified live. Copy this layout into your master sheet.
 
 | SKU / ASIN | Marketplace | Section | Issue | Severity (1-3) | Owner | Fix submitted | Verified live |
 |---|---|---|---|---|---|---|---|
+| | | | | | | | |
+| | | | | | | | |
 
-## How Epic handles this
+## How does Epic handle catalog audits?
 
-As a wholesale trade partner and authorized Amazon reseller, Epic buys the brand's inventory, so a broken listing costs Epic sales on stock it owns. Pricing and seller checks from section 5 feed Epic's MAP monitoring and its work on [unauthorized sellers](/knowledge-base/unauthorized-seller-monitoring-workflow).
+Epic Global Inc. is a wholesale trade partner and authorized Amazon reseller that buys inventory at negotiated wholesale prices, so a broken listing costs Epic sales on stock it owns. Where applicable, Epic prices its own offers at or above the brand's MAP. Epic doesn't set or control other sellers' prices; it monitors them and flags offers below MAP to the brand.
 
-## FAQ
+Unknown sellers found in section 5 feed Epic's Brand Protection Command Center, which reports evidence-based violations through the brand's Brand Registry with the brand's authorization. What Amazon removes depends on the evidence, so removal is never guaranteed.
+
+## Frequently asked questions
 
 ### How often should I audit my catalog?
 
@@ -115,4 +126,4 @@ If they are truly the same product, yes. Work through Seller Support or the bran
 
 ### What is the most expensive catalog error?
 
-Usually a suppressed or stranded listing on a top seller, because the product cannot sell at all while inventory still incurs storage fees.
+Usually a suppressed or stranded listing on a top seller, because the product cannot sell at all. If the stock is held at Amazon (FBA), it also keeps incurring storage fees while it sits unsold.

@@ -1,21 +1,24 @@
 ---
 title: "Amazon and Marketplace Glossary"
 seoTitle: "Amazon Seller Glossary: Key Terms Explained"
-summary: "Plain-English definitions of the Amazon, Walmart, TikTok Shop and wholesale terms brand owners run into, and how a wholesale trade partner differs from other models."
-seoDescription: "Plain-English definitions of Amazon, Walmart, TikTok Shop and wholesale terms brand owners need, from 1P and FBA to MAP and landed cost."
+summary: "Plain-English definitions of the Amazon, Walmart, TikTok Shop, product data and wholesale terms brand owners run into, with notes on how Epic handles each in practice."
+seoDescription: "An Amazon seller glossary in plain English: 1P vs 3P, FBA, Buy Box, MAP, Brand Registry and product data terms like SKU, browse node and backend search terms."
 category: "Glossary"
 type: "Glossary"
 difficulty: "Intro"
-updated: 2026-11-10
-published: 2026-11-10
+updated: 2026-12-21
 publishOn:
-tags: ["glossary", "amazon", "marketplace terms", "definitions"]
+tags: ["glossary", "amazon seller glossary", "product data glossary", "marketplace terms", "definitions"]
 related: ["kpi-glossary", "how-our-model-works", "what-is-epic-global-inc", "unauthorized-seller-monitoring-workflow"]
 order: 29
 status: review
 ---
 
-This glossary defines the Amazon, Walmart, TikTok Shop and wholesale terms brand owners run into when they sell through online marketplaces, in one or two plain sentences each. Where it matters, we also say how Epic Global Inc., a wholesale trade partner and authorized Amazon reseller that buys a brand's inventory and sells it on Amazon first, plus Walmart and other marketplaces, handles that term in practice.
+This Amazon seller glossary defines the Amazon, Walmart, TikTok Shop and wholesale terms brand owners run into when they sell through online marketplaces, in one or two plain sentences each. Where it matters, we also say how Epic Global Inc. handles that term in practice. Epic is a wholesale trade partner and authorized Amazon reseller that buys inventory at negotiated wholesale prices and sells it in about 40 countries on Amazon, Walmart, Target, Kohl's, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region.
+
+## What are the key terms in an Amazon seller glossary?
+
+The terms below are the ones brand owners hear most when they sell on Amazon and other marketplaces, in alphabetical order. Product data terms, such as SKU and browse node, have their own section after this list.
 
 ::term[1P (First Party)]
 
@@ -23,7 +26,7 @@ This glossary defines the Amazon, Walmart, TikTok Shop and wholesale terms brand
 
 ::term[3P (Third Party)]
 
-3P means an independent seller lists products on Amazon's marketplace, sets its own prices and pays Amazon fees on each sale. Sellers manage 3P accounts through Seller Central. Epic buys a brand's inventory at negotiated wholesale prices and sells it at retail as a marketplace seller, paying the fees, advertising and fulfillment itself.
+3P means an independent seller lists products on Amazon's marketplace, sets its own prices and pays Amazon fees on each sale. Sellers manage 3P accounts through Seller Central. Epic buys a brand's inventory at negotiated wholesale prices and sells it at retail as a 3P seller. Under our standard model, Epic pays the fees, advertising and fulfillment itself.
 
 ::term[A+ Content]
 
@@ -39,11 +42,11 @@ Affiliates and creators are publishers, influencers and video creators who promo
 
 ::term[Agency]
 
-An agency is a service firm a brand pays (through retainers, hourly fees or a percentage of sales) to run its marketplace accounts, ads or creative. The brand still owns the inventory, pays the ad spend and fees, and carries the risk if products don't sell. Epic is not an agency. It does not charge retainers or hourly fees; it earns its margin by buying inventory at negotiated wholesale prices and selling it at retail.
+An agency is a service firm a brand pays (through retainers, hourly fees or a percentage of sales) to run its marketplace accounts, ads or creative. The brand still owns the inventory, pays the ad spend and fees, and carries the risk if products don't sell. Epic is not an agency. Under our standard model, it does not charge retainers or hourly fees; it earns its margin by buying inventory at negotiated wholesale prices and selling it at retail.
 
 ::term[Aggregator]
 
-An aggregator is a company that buys Amazon brands outright, taking ownership or equity in the business itself, and runs them as part of a portfolio. The founder sells the company and usually exits. Epic does not buy brands or take equity. The brand stays with its owner; Epic buys the products, not the company.
+An aggregator is a company that buys whole Amazon businesses and runs them as part of a portfolio. The founder sells the company and usually exits.
 
 ::term[ASIN (Amazon Standard Identification Number)]
 
@@ -51,11 +54,11 @@ An ASIN is the 10-character ID Amazon assigns to each product in its catalog. Ev
 
 ::term[Authorized Seller]
 
-An authorized seller is a reseller the brand has formally approved, usually in writing, to sell its products on a given channel or marketplace. Authorization is what lets a brand tell [unauthorized sellers](/knowledge-base/unauthorized-seller-monitoring-workflow) apart and respond when a seller commits a real violation, such as selling counterfeits or misusing the brand's trademark. Epic operates as an authorized seller for the brands it buys from. Where an agreement makes Epic the exclusive authorized seller, that covers only the marketplaces and countries named in the agreement.
+An authorized seller is a reseller the brand has formally approved, usually in writing, to sell its products on a given channel or marketplace. Authorization is what lets a brand tell [unauthorized sellers](/knowledge-base/unauthorized-seller-monitoring-workflow) apart and respond when a seller commits a real violation, such as selling counterfeits or misusing the brand's trademark. Epic operates as an authorized seller for the brands it buys from.
 
 ::term[Brand Registry]
 
-Amazon Brand Registry is a free program for brand owners with a registered or pending trademark. It gives the brand more control over its listings plus access to tools such as A+ Content, Brand Stores, Sponsored Brands and the brand protection reporting tools. Check Amazon's current eligibility rules before enrolling. The brand keeps ownership of its Brand Registry and authorizes Epic in it, so Epic can manage the listings and report violations on the brand's behalf.
+Amazon Brand Registry is a free program for brand owners with a registered or pending trademark. It gives the brand more control over its listings plus access to tools such as A+ Content, Brand Stores, Sponsored Brands and the brand protection reporting tools. Check Amazon's current eligibility rules before enrolling. The brand keeps ownership of its Brand Registry and authorizes Epic in it, so Epic can manage the listings and report violations on the brand's behalf, with the brand's authorization.
 
 ::term[Brand Store]
 
@@ -63,11 +66,11 @@ A Brand Store is a free, multi-page storefront on Amazon with its own URL, avail
 
 ::term[Buy Box (Featured Offer)]
 
-The Buy Box is the "Add to Cart" and "Buy Now" area on an Amazon product page. When a shopper uses those buttons, the purchase goes to the seller whose offer is featured, so winning it matters for sales. Amazon awards it based on factors like price, fulfillment, delivery speed and seller performance. The share of time you hold it is Buy Box %; see Epic's KPI Glossary. Where applicable, pricing your own offers at or above MAP and acting on unauthorized sellers (through Brand Registry, where a violation can be shown) helps keep the Buy Box from going to off-price or gray-market offers.
+The Buy Box is the "Add to Cart" and "Buy Now" area on an Amazon product page. When a shopper uses those buttons, the purchase goes to the seller whose offer is featured, so winning it matters for sales. Amazon awards it based on factors like price, fulfillment, delivery speed and seller performance. The share of time you hold it is Buy Box %; see Epic's KPI Glossary. Off-price or gray-market offers can win the Buy Box on price. Where applicable, Epic prices its own offers at or above the brand's MAP, monitors other offers and, through its Brand Protection Command Center, reports evidence-based violations through the brand's Brand Registry with the brand's authorization. Removal is never guaranteed.
 
 ::term[Consignment]
 
-Consignment is an arrangement where a retailer or seller lists a brand's goods but only pays the brand after they sell; the brand owns the stock until then and carries the risk of unsold inventory. In Epic's standard model, Epic buys the inventory, so the brand is paid for the goods on agreed payment terms rather than waiting on sell-through.
+Consignment is an arrangement where a retailer or seller lists a brand's goods but only pays the brand after they sell; the brand owns the stock until then. In Epic's standard model, Epic buys the inventory rather than taking it on consignment. Commercial terms vary by brand and are set in each agreement.
 
 ::term[Contribution Margin]
 
@@ -95,7 +98,7 @@ Amazon DSP lets advertisers buy display, video and streaming ads programmaticall
 
 ::term[FBA (Fulfillment by Amazon)]
 
-With FBA, a seller ships inventory to Amazon's warehouses, and Amazon stores, picks, packs, ships and handles returns and customer service for those orders for a fee. FBA offers usually qualify for Prime. Epic pays fulfillment costs itself, so FBA fees are not billed to the brand. Epic uses both FBA and FBM, mostly FBA, and ships FBM orders from its own US warehouse.
+With FBA, a seller ships inventory to Amazon's warehouses, and Amazon stores, picks, packs, ships and handles returns and customer service for those orders for a fee. FBA offers usually qualify for Prime. Under our standard model, Epic pays fulfillment costs itself, so FBA fees are not billed to the brand. Epic uses both FBA and FBM, mostly FBA, and ships FBM orders from its own US warehouse.
 
 ::term[FBM (Fulfilled by Merchant)]
 
@@ -107,7 +110,7 @@ Gating is Amazon's restriction on selling certain categories, brands or products
 
 ::term[Gray Market]
 
-Gray-market goods are genuine products sold through channels the brand did not authorize, often diverted from other regions, retailers or liquidation. They are not counterfeit, but they can undercut pricing, confuse customers and fall outside the brand's warranty or quality control. Epic's brand protection work monitors for unauthorized offers and reports those that break marketplace rules or the brand's intellectual property rights.
+Gray-market goods are genuine products sold through channels the brand did not authorize, often diverted from other regions, retailers or liquidation. They are not counterfeit, but they can undercut pricing, confuse customers and fall outside the brand's warranty or quality control. Through its Brand Protection Command Center, Epic monitors for unauthorized offers and reports those that break marketplace rules or the brand's intellectual property rights, through the brand's Brand Registry with the brand's authorization. Removal is never guaranteed.
 
 ::term[GTIN, UPC and EAN]
 
@@ -119,7 +122,7 @@ The importer of record is the party legally responsible for bringing goods into 
 
 ::term[IPI (Inventory Performance Index)]
 
-IPI is Amazon's score for how well a seller manages FBA inventory, based on factors like excess stock, sell-through and stranded inventory. A low score can bring storage limits or extra fees. Check Seller Central for the current threshold and how Amazon applies it.
+IPI is Amazon's score for how well a seller manages FBA inventory, based on factors like excess stock, sell-through and stranded inventory. Amazon sets FBA storage mainly through capacity limits, and IPI is one of the inputs it looks at. Check Seller Central for how Amazon currently uses it for your account.
 
 ::term[Landed Cost]
 
@@ -127,11 +130,11 @@ Landed cost is the total cost of getting a product to the point of sale: the uni
 
 ::term[MAP (Minimum Advertised Price)]
 
-MAP is the lowest price a brand allows resellers to advertise for its products, set out in a written MAP policy. It protects brand value and keeps resellers from racing each other to the bottom on price. Marketplaces such as Amazon do not enforce MAP; a brand applies its policy through its own agreements with its resellers. Where applicable, Epic prices its own offers at or above the brand's MAP and monitors advertised prices, flagging issues to the brand as part of the Protect pillar of its Buy-Sell-Advertise-Protect model.
+MAP is the lowest price a brand allows resellers to advertise for its products, set out in a written MAP policy. It protects brand value and keeps resellers from racing each other to the bottom on price. Marketplaces such as Amazon do not enforce MAP; a brand applies its policy through its own agreements with its resellers. Where applicable, Epic prices its own offers at or above the brand's MAP. Through its Brand Protection Command Center, Epic monitors advertised prices and flags below-MAP offers to the brand; it doesn't set or control other sellers' prices, so any follow-up runs through the brand's own MAP policy.
 
 ::term[Marketplace Operator]
 
-A marketplace operator is a company that runs the day-to-day selling on online marketplaces: listings, pricing, advertising, inventory and customer service. The term describes what a company does, not how it is paid, so an operator can be a seller that owns the inventory or a service provider. Epic is a marketplace operator that owns the inventory it sells, on Amazon first, plus Walmart, eBay, TikTok Shop and other marketplaces.
+A marketplace operator is a company that runs the day-to-day selling on online marketplaces: listings, pricing, advertising, inventory and customer service. The term describes what a company does, not how it is paid, so an operator can be a seller that owns the inventory or a service provider. Epic is a marketplace operator that owns the inventory it sells, in about 40 countries on Amazon, Walmart, Target, Kohl's, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region.
 
 ::term[Multichannel Fulfillment (MCF)]
 
@@ -139,7 +142,7 @@ Multichannel fulfillment is using one inventory pool to ship orders from several
 
 ::term[Net Terms]
 
-Net terms are payment terms that give a buyer a set number of days to pay an invoice. They are common in wholesale and affect a brand's cash flow. Epic pays for the inventory it buys on payment terms agreed in each supply agreement.
+Net terms are payment terms that give a buyer a set number of days to pay an invoice. They are common in wholesale and affect a brand's cash flow. For Epic, commercial terms vary by brand and are set in each agreement.
 
 ::term[Parent and Child Variations]
 
@@ -183,7 +186,7 @@ Shopify is a platform brands use to run their own online store. Unlike a marketp
 
 ::term[Sponsored Brands]
 
-Sponsored Brands are Amazon ads that show a brand's logo, headline and several products (or a video) at the top of and within search results. They require Brand Registry. Epic pays for advertising itself, including Amazon ad campaigns, as part of the Buy-Sell-Advertise-Protect model.
+Sponsored Brands are Amazon ads that show a brand's logo, headline and several products (or a video) at the top of and within search results. They require Brand Registry. Under our standard model, Epic pays for advertising itself, including Amazon ad campaigns, as part of the Buy-Sell-Advertise-Protect model.
 
 ::term[Sponsored Display]
 
@@ -191,7 +194,7 @@ Sponsored Display ads target shoppers by product, category or audience, and appe
 
 ::term[Sponsored Products]
 
-Sponsored Products are cost-per-click Amazon ads for individual listings that appear in search results and on product pages. They are usually the largest share of an Amazon ad budget. Epic funds the ad spend; the brand does not pay for clicks.
+Sponsored Products are cost-per-click Amazon ads for individual listings that appear in search results and on product pages. They are usually the largest share of an Amazon ad budget. Under our standard model, Epic funds the ad spend; the brand does not pay for clicks.
 
 ::term[Stranded Inventory]
 
@@ -211,7 +214,7 @@ Transparency is Amazon's product serialization program: brands put a unique code
 
 ::term[Unauthorized Seller]
 
-An unauthorized seller is anyone selling a brand's products without the brand's approval, often below MAP and sometimes with old, damaged or diverted stock. They can take the Buy Box, erode price and hurt reviews. Monitoring unauthorized sellers and reporting the violations Amazon acts on is part of Epic's brand protection work; Amazon generally won't remove a seller of genuine, new goods just for being unauthorized.
+An unauthorized seller is anyone selling a brand's products without the brand's approval, often below MAP and sometimes with old, damaged or diverted stock. They can take the Buy Box, erode price and hurt reviews. Through its Brand Protection Command Center, Epic monitors unauthorized sellers and reports evidence-based violations (such as counterfeits or IP misuse) through the brand's Brand Registry, with the brand's authorization. Removal is never guaranteed, and Amazon generally won't remove a seller of genuine, new goods just for being unauthorized.
 
 ::term[VAT (Value-Added Tax)]
 
@@ -239,13 +242,58 @@ Wholesale is selling products in bulk to a business that resells them, at a pric
 
 ::term[Wholesale Trade Partner]
 
-A wholesale trade partner buys a brand's inventory at negotiated wholesale prices and sells it directly to consumers on online marketplaces, paying for the advertising, marketplace fees and fulfillment itself. The brand keeps its company and gets paid for its products, while the partner earns its margin only by selling them at retail. This is Epic's model: Epic buys the inventory and funds the ads, fees and fulfillment.
+A wholesale trade partner buys a brand's inventory at negotiated wholesale prices and sells it directly to consumers on online marketplaces, typically paying for the advertising, marketplace fees and fulfillment itself. The brand keeps its company and gets paid for its products, while the partner earns its margin only by selling them at retail. This is Epic's model: Epic buys the inventory and, under our standard model, funds the ads, fees and fulfillment.
 
-## How the four models compare
+## What do Amazon product data terms mean?
 
-| Model | Who owns the inventory | Who pays ads and fees | How it gets paid | Owns your company? |
-|---|---|---|---|---|
-| Agency | The brand | The brand | Retainers, hourly or service fees, or a percentage of sales | No |
-| Aggregator | The aggregator, after buying the business | The aggregator | Profits of the brands it owns | Yes, it buys the company |
-| Distributor | The distributor | Usually the retailers it sells to | Margin on reselling to other businesses | No |
-| Wholesale trade partner (Epic) | The partner | The partner | Margin on selling to consumers at retail | No |
+Product data terms describe how a listing is built in Amazon's catalog: the IDs, category placement and hidden fields that decide where a product shows up and whether it can be bought. Getting them right is the core of [catalog hygiene](/knowledge-base/catalog-hygiene-what-it-is-why-it-matters).
+
+::term[Backend Search Terms]
+
+Backend search terms are keywords a seller enters in a listing's hidden search terms field. Shoppers don't see them, but Amazon can use them to match the product to searches. Amazon limits their length, so check the current limit for your marketplace in Seller Central.
+
+::term[Browse Node]
+
+A browse node is a category in Amazon's browse tree, such as a department and its subcategories. A product's browse node decides where it appears when shoppers browse by category and which category rules apply to it.
+
+::term[Detail Page]
+
+The detail page is the single product page for an ASIN, with its title, images, bullets, description and offers. Several sellers can offer the same product on one detail page, and a brand enrolled in Brand Registry has more control over its content.
+
+::term[Flat File (Listing Template)]
+
+A flat file is Amazon's category spreadsheet template for creating or updating many listings at once. Each category template has its own required fields, so download the current one from Seller Central rather than reusing an old file.
+
+::term[Item Type Keyword]
+
+The item type keyword is a listing attribute that tells Amazon exactly what kind of product it is. It helps place the product in the right browse node, so a wrong value can hide the product from the category shoppers browse.
+
+::term[Listing Suppression]
+
+A suppressed listing is hidden from search and can't be bought because it is missing required information or breaks a listing rule, for example a missing main image. Seller Central shows the reason; fix it before advertising the product. The [listing QA checklist](/knowledge-base/listing-qa-checklist) covers what to check.
+
+::term[SKU (Stock Keeping Unit)]
+
+A SKU is the seller's own ID for a product it sells. Each seller assigns its own SKU, while the ASIN is shared by every seller of the same product on Amazon.
+
+## How do marketplace partner models compare?
+
+Agencies, aggregators, distributors and wholesale trade partners differ in who owns the inventory, who pays the costs and how they get paid. For a side-by-side comparison, see [What Is an Amazon Trade Partner?](/knowledge-base/what-is-an-amazon-trade-partner) and [Why Epic Isn't an Agency](/knowledge-base/why-epic-isnt-an-agency).
+
+## FAQ
+
+### What is the difference between 1P and 3P on Amazon?
+
+In 1P, the brand sells to Amazon as a supplier through Vendor Central, and Amazon sets the retail price. In 3P, an independent seller lists on Amazon's marketplace through Seller Central and sets its own prices. Epic sells as a 3P seller.
+
+### What is the Buy Box?
+
+The Buy Box is the "Add to Cart" and "Buy Now" area on a product page. The seller whose offer is featured there gets the sale when a shopper uses those buttons. Amazon awards it based on factors like price, fulfillment, delivery speed and seller performance.
+
+### Is an unauthorized seller breaking Amazon's rules?
+
+Not by itself. Reselling genuine, new products without the brand's authorization isn't, on its own, a marketplace violation. Amazon acts on evidence of counterfeits, intellectual property misuse or other policy violations, and removal is never guaranteed.
+
+### What is a wholesale trade partner?
+
+A wholesale trade partner buys a brand's inventory at negotiated wholesale prices and sells it to consumers on online marketplaces, paying the selling costs on that stock under its standard model. It earns its margin when the inventory sells, rather than charging the brand fees.

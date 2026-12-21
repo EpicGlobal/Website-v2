@@ -57,7 +57,7 @@ const gap: { icon: LucideIcon; title: string; description: string }[] = [
 const intelligencePillars = [
   { icon: TrendingUp, title: 'Demand forecasting', description: 'Forecasts demand by marketplace and region, so stock sits where it sells.' },
   { icon: Zap, title: 'Pricing, listings and ads', description: 'Adjusts prices, listings and ad spend across marketplaces as conditions change.' },
-  { icon: Shield, title: 'Brand protection', description: 'Spots unauthorized sellers, price violations and hijacked listings early, so we act fast.' },
+  { icon: Shield, title: 'Brand protection', description: 'Spots unauthorized sellers, below-MAP offers and hijacked listings early, so we can flag them to the brand fast.' },
 ];
 
 const SIGNALS = ['Prices and Buy Box', 'Sales and demand', 'New sellers', 'Ads and rankings'];
