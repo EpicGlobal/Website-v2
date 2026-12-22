@@ -131,6 +131,16 @@ export const FAQS: Faq[] = [
       "Yes. Many brands come to us already selling on Amazon. Your listings, reviews and Brand Registry stay yours. Epic sells on those listings as an authorized reseller and takes over the day-to-day work, including inventory, advertising and fulfillment. We plan the handover with your team to keep disruption low.",
   },
   {
+    question: 'Who can take over my Amazon 3PL or 3P services?',
+    answer:
+      "Epic can help with both. For 3PL, Epic Global Fulfillment provides distribution and logistics for brands and can be bought on its own. For 3P, we buy your inventory at a negotiated wholesale price and sell it on Amazon as an authorized reseller. Under our standard model, we pay for the advertising, marketplace fees and fulfillment on the stock we buy.",
+  },
+  {
+    question: 'What is the difference between a 3PL and a 3P seller?',
+    answer:
+      "A 3PL (third-party logistics company) stores, preps and ships products for a fee, and the brand usually still owns them. A 3P (third-party) seller sells products to shoppers on Amazon's marketplace. Epic sells as a 3P seller, and Epic Global Fulfillment handles logistics for brands that only need fulfillment.",
+  },
+  {
     question: 'What happens to our Subscribe & Save customers?',
     answer:
       'Subscribe & Save subscriptions do not simply move from one seller to another. Whether existing subscribers continue depends on Amazon\'s Subscribe & Save processes for the listing and offer, and there is no set completion time. Epic works through those processes during onboarding, and you can follow Subscribe & Save numbers in your monthly reports.',
