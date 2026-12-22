@@ -3,7 +3,8 @@
 import { useRef } from 'react';
 import Link from 'next/link';
 import {
-  Activity, ArrowDown, ArrowRight, Check, LayoutGrid, LineChart, RefreshCw, Shield, TrendingUp, UserRound, Users, Zap,
+  Activity, ArrowDown, ArrowRight, Check, ClipboardCheck, Eye, FileSearch, KeyRound, LayoutGrid, LineChart, RefreshCw, Send, Shield,
+  TrendingUp, UserRound, Users, Zap,
   type LucideIcon,
 } from 'lucide-react';
 import { MarkTable } from '@/app/components/home/SkimSections';
@@ -75,20 +76,47 @@ const SHIFT = [
 /**
  * Dec 22 2026: Google filed this page as a duplicate of the homepage, so it now says in detail what only this page covers:
  * how brand protection runs and what each report contains. Every line restates an approved /faq answer.
+ * Same day (Brex: too wordy): one short line per step on a track, and the reports as cards with chips.
  */
-const PROTECTION_STEPS = [
-  { title: 'Get authorized', body: 'You authorize Epic under your Brand Registry. You keep ownership of it.' },
-  { title: 'Monitor', body: 'Epic watches for new unauthorized sellers, advertised prices, the Buy Box and changes to your catalog.' },
-  { title: 'Document', body: 'Potential violations are recorded with evidence before anything is reported.' },
-  { title: 'Follow up', body: 'Epic reports eligible violations through your Brand Registry and follows up on MAP through your reseller policy.' },
-  { title: 'Report back', body: 'You receive brand protection reports by marketplace, with every enforcement action tracked.' },
+const PROTECTION_STEPS: { icon: LucideIcon; title: string; body: string }[] = [
+  { icon: KeyRound, title: 'Authorize', body: 'You approve Epic in your Brand Registry and keep ownership.' },
+  { icon: Eye, title: 'Monitor', body: 'We watch sellers, prices, the Buy Box and your catalog.' },
+  { icon: FileSearch, title: 'Document', body: 'Evidence is saved before anything is reported.' },
+  { icon: Send, title: 'Report', body: 'Eligible violations go through your Brand Registry.' },
+  { icon: ClipboardCheck, title: 'Update you', body: 'You see every enforcement action, by marketplace.' },
 ];
 
-const REPORTING: { when: string; title: string; body: string }[] = [
-  { when: 'Shared', title: 'Epic Insights dashboard', body: 'Sales, advertising and inventory for each SKU.' },
-  { when: 'Monthly', title: 'Performance report', body: 'Sales, rank, advertising, Subscribe & Save and inventory.' },
-  { when: 'Quarterly', title: 'Business review', body: 'Your team and Epic go through results and agree what comes next.' },
+const REPORTING: { when: string; title: string; covers: string[]; art: 'bars' | 'line' | 'plan' }[] = [
+  { when: 'Shared', title: 'Epic Insights dashboard', covers: ['Sales', 'Advertising', 'Inventory', 'By SKU'], art: 'bars' },
+  { when: 'Monthly', title: 'Performance report', covers: ['Sales', 'Rank', 'Advertising', 'Subscribe & Save', 'Inventory'], art: 'line' },
+  { when: 'Quarterly', title: 'Business review', covers: ['Results', 'Next steps', 'Your team + ours'], art: 'plan' },
 ];
+
+/** Small decorative drawings for the report cards: shapes only, no figures, hidden from screen readers. */
+function ReportArt({ kind }: { kind: 'bars' | 'line' | 'plan' }) {
+  return (
+    <svg viewBox="0 0 240 84" aria-hidden="true" className={`h-24 w-full ${HEAD}`} fill="none">
+      {[20, 48, 76].map((y) => <line key={y} x1="0" x2="240" y1={y} y2={y} stroke="currentColor" strokeOpacity="0.1" />)}
+      {kind === 'bars' && [30, 42, 36, 52, 46, 64].map((h, i) => (
+        <rect key={i} x={12 + i * 38} y={76 - h} width="24" height={h} rx="4" fill={i === 5 ? 'var(--pop)' : 'currentColor'} fillOpacity={i === 5 ? 1 : 0.18} />
+      ))}
+      {kind === 'line' && (
+        <>
+          <path d="M6 66 C40 60 52 44 82 48 S130 40 152 30 S204 24 232 12 V76 H6 Z" fill="var(--pop)" fillOpacity="0.12" />
+          <path d="M6 66 C40 60 52 44 82 48 S130 40 152 30 S204 24 232 12" stroke="var(--pop)" strokeWidth="3" strokeLinecap="round" />
+          <circle cx="232" cy="12" r="5" fill="var(--pop)" />
+        </>
+      )}
+      {kind === 'plan' && [18, 42, 66].map((y, i) => (
+        <g key={y}>
+          <circle cx="16" cy={y} r="8" fill={i < 2 ? 'var(--pop)' : 'none'} stroke={i < 2 ? 'var(--pop)' : 'currentColor'} strokeOpacity={i < 2 ? 1 : 0.4} strokeWidth="2" />
+          {i < 2 ? <path d={`M12 ${y} l3 3 l5 -6`} stroke="var(--on-pop)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /> : null}
+          <rect x="36" y={y - 5} width={[170, 130, 150][i]} height="10" rx="5" fill="currentColor" fillOpacity="0.18" />
+        </g>
+      ))}
+    </svg>
+  );
+}
 
 const CHIP = `${CARD} flex items-center gap-3 px-4 py-3 text-sm ${BODY}`;
 
@@ -267,41 +295,42 @@ export function Intelligence() {
       <section id="what-you-see" data-chapter className={CHAPTER}>
         <div className={INNER}>
           <ChapterMarker n={4} />
-          <div className="grid gap-14 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)]">
-            <div>
-              <h2 className={`${H2} mb-4`}>How Epic runs Amazon brand protection</h2>
-              <p className={`leading-relaxed mb-8 ${BODY}`}>
-                Amazon does not enforce MAP, and no one can guarantee that a seller will be removed. What Epic does is run
-                the same documented process every time.
-              </p>
-              <ol>
-                {PROTECTION_STEPS.map(({ title, body }, i) => (
-                  <li key={title} className={`flex gap-5 border-t py-4 ${GAP_HAIR}`}>
-                    <span aria-hidden="true" className={`pt-1 text-xs font-semibold tabular-nums tracking-[0.16em] ${ACCENT}`}>{String(i + 1).padStart(2, '0')}</span>
-                    <div>
-                      <h3 className={`font-semibold mb-1 ${HEAD}`}>{title}</h3>
-                      <p className={`leading-relaxed ${BODY}`}>{body}</p>
-                    </div>
-                  </li>
-                ))}
-              </ol>
-            </div>
-            <div>
-              <h2 className={`${H2} mb-4`}>The analytics you get</h2>
-              <p className={`leading-relaxed mb-8 ${BODY}`}>
-                You see how your products are selling without having to ask for it.
-              </p>
-              <ul>
-                {REPORTING.map(({ when, title, body }) => (
-                  <li key={title} className={`border-t py-4 ${GAP_HAIR}`}>
-                    <p className={`mb-1 text-xs font-bold uppercase tracking-[0.16em] ${MUTED}`}>{when}</p>
-                    <h3 className={`font-semibold mb-1 ${HEAD}`}>{title}</h3>
-                    <p className={`leading-relaxed ${BODY}`}>{body}</p>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
+          <h2 className={`${H2} mb-10`}>How Epic runs Amazon brand protection</h2>
+          {/* The track: a line through five icons, sideways on wide screens and down the left on phones. */}
+          <ol className="relative grid gap-8 lg:grid-cols-5 lg:gap-6">
+            <span aria-hidden="true" className="absolute left-7 top-4 bottom-10 w-px bg-current opacity-20 lg:left-0 lg:right-[16%] lg:top-7 lg:bottom-auto lg:h-px lg:w-auto" />
+            {PROTECTION_STEPS.map(({ icon: Icon, title, body }, i) => (
+              <li key={title} className="relative flex gap-5 lg:block">
+                <span
+                  aria-hidden="true"
+                  className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-full ${i === 0 ? 'bg-[var(--pop)] text-[var(--on-pop)]' : 'border border-white/20 bg-slate-900 text-white orange:border-[#101828]/20 orange:bg-white orange:text-[#101828] light:border-gray-300 light:bg-white light:text-gray-900 soft-dark:border-gray-300 soft-dark:bg-white soft-dark:text-gray-900 leaf:border-gray-300 leaf:bg-white leaf:text-gray-900 water:border-gray-300 water:bg-white water:text-gray-900'}`}
+                >
+                  <Icon className="h-6 w-6" />
+                </span>
+                <div className="lg:mt-5">
+                  <h3 className={`${H3} mb-1.5`}>{title}</h3>
+                  <p className={`text-[15px] leading-relaxed ${BODY}`}>{body}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <p className={`mt-8 text-sm ${MUTED}`}>Amazon doesn&apos;t enforce MAP, and no one can guarantee a seller will be removed.</p>
+
+          <h2 className={`${H2} mt-20 mb-8`}>The analytics you get</h2>
+          <ul className="grid gap-5 md:grid-cols-3">
+            {REPORTING.map(({ when, title, covers, art }) => (
+              <li key={title} className={`${CARD} flex flex-col p-6`}>
+                <ReportArt kind={art} />
+                <p className={`mt-6 text-xs font-bold uppercase tracking-[0.16em] ${ACCENT}`}>{when}</p>
+                <h3 className={`${H3} mt-1 mb-4`}>{title}</h3>
+                <ul className="flex flex-wrap gap-2">
+                  {covers.map((item) => (
+                    <li key={item} className={`rounded-full border border-current/20 px-3 py-1 text-sm ${BODY}`}>{item}</li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
