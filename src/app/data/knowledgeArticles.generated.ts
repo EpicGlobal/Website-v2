@@ -858,7 +858,7 @@ export const generatedArticles: KnowledgeArticle[] = [
       "amazon advertising",
       "counterfeits"
     ],
-    "status": "review",
+    "status": "approved",
     "author": "Brexton Hansen",
     "hasContent": true,
     "related": [

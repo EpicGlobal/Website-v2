@@ -11,8 +11,12 @@ publishOn:
 tags: ["amazon seller statistics", "amazon statistics", "ecommerce statistics", "third-party sellers", "amazon advertising", "counterfeits"]
 related: ["what-is-an-amazon-trade-partner", "amazon-1p-vs-3p", "unauthorized-seller-monitoring-workflow", "amazon-marketplace-glossary"]
 order: 34
-status: review
+status: approved
 author: "Brexton Hansen"
+reviewedBy: "Brexton Hansen"
+reviewerRole: "Administrative Assistant"
+reviewedOn: 2026-12-22
+reviewRecord: "https://docs.google.com/document/d/1J9DlHHHluH0ZO-Y-G3yHRWBaArF3FwrbuQgsKiliWAs/edit"
 ---
 
 Amazon seller statistics show how big third-party selling has become: third-party sellers accounted for 61% of the units sold in Amazon's store worldwide in Q3 2026, and Amazon's third-party seller services brought in $46.5 billion in that quarter alone. This page collects the latest public numbers on Amazon sellers, Amazon advertising, e-commerce growth, other marketplaces and counterfeits. Every number links to its original source, and none of them are Epic's own figures. We update the page every quarter, after Amazon and the US Census Bureau release new data.
