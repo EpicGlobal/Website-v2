@@ -279,9 +279,9 @@ export function GlobalReachMap() {
     const ZOOM_SENSITIVITY = 0.0018;
 
     const onWheel = (event: WheelEvent) => {
-      // On the page, plain scrolling moves the page (Nov 19): zoom only with Ctrl/Cmd + scroll or a trackpad pinch.
-      // In the big-map window the page can't scroll, so plain scrolling zooms.
-      if (!expandedRef.current && !event.ctrlKey && !event.metaKey) return;
+      // Dec 22 2026 (Brex): on the page, scrolling over the map only ever scrolls the page and never zooms the map.
+      // In the big-map window the page can't scroll, so scrolling zooms.
+      if (!expandedRef.current) return;
       event.preventDefault();
       const anchor = toMapPoint(event.clientX, event.clientY);
       if (!anchor) return;
@@ -352,7 +352,7 @@ export function GlobalReachMap() {
 
   return (
     <div className="bg-gradient-to-br from-white/5 to-white/[0.02] dark:from-white/5 dark:to-white/[0.02] soft-dark:from-white/70 soft-dark:to-white/60 light:from-gray-50 light:to-white orange:from-white/70 orange:to-white/60 leaf:from-white/70 leaf:to-white/60 water:from-white/70 water:to-white/60 backdrop-blur-xl rounded-2xl p-8 border border-white/10 dark:border-white/10 soft-dark:border-white/20 light:border-gray-200 orange:border-white/20 leaf:border-white/20 water:border-white/30">
-      <p className="mb-6 text-sm text-gray-400 dark:text-gray-400 soft-dark:text-gray-700 light:text-gray-600 orange:text-[#101828] leaf:text-gray-700 water:text-gray-700"><span className="[@media(pointer:coarse)]:hidden">Hover over a country to see its marketplaces. Use +/− to zoom. Ctrl + scroll also zooms.</span><span className="hidden [@media(pointer:coarse)]:inline">Tap a country to see its marketplaces. Use +/− to zoom.</span></p>
+      <p className="mb-6 text-sm text-gray-400 dark:text-gray-400 soft-dark:text-gray-700 light:text-gray-600 orange:text-[#101828] leaf:text-gray-700 water:text-gray-700"><span className="[@media(pointer:coarse)]:hidden">Hover over a country to see its marketplaces. Use +/− to zoom, or open the bigger map.</span><span className="hidden [@media(pointer:coarse)]:inline">Tap a country to see its marketplaces. Use +/− to zoom.</span></p>
 
       {/* Map Container. Full screen renders it at the top of the page (a portal): a parent section uses a transform
           for its scroll animation, which would otherwise trap position: fixed inside that section. A same-size
@@ -364,7 +364,7 @@ export function GlobalReachMap() {
             ref={containerRef}
             className={expanded
               ? 'relative w-full flex-1 min-h-0 bg-[#06111c] overflow-hidden overscroll-contain'
-              : 'relative w-full bg-gradient-to-br from-slate-900/50 to-slate-800/30 rounded-xl overflow-hidden overscroll-contain'}
+              : 'relative w-full bg-gradient-to-br from-slate-900/50 to-slate-800/30 rounded-xl overflow-hidden'} /* no overscroll-contain here: it stopped the page from scrolling over the map */
             style={{ touchAction: expanded ? 'none' : 'pan-y', height: expanded ? undefined : '600px' }} /* pan-y: a vertical swipe over the map still scrolls the page on phones */
           >
             {/* Animated Background Pulse Effects - Lime Green for soft-dark/LEAF theme */}
