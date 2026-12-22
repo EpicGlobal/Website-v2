@@ -371,7 +371,10 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
           <CompareTable />
           <p className={`mt-6 max-w-3xl leading-relaxed ${BODY}`}>
             <strong className={`font-semibold ${HEAD}`}>What makes Epic different?</strong>{' '}
-            Epic combines wholesale inventory purchasing with marketplace advertising, catalog management, fulfillment and brand protection. You keep your brand. We buy and operate the inventory.
+            Epic combines wholesale inventory purchasing with marketplace advertising, catalog management, fulfillment and brand protection. You keep your brand. We buy and operate the inventory.{' '}
+            <Link href="/intelligence" className={`font-semibold underline underline-offset-4 ${HEAD}`}>
+              See how brand protection and analytics work
+            </Link>
           </p>
         </div>
       </section>

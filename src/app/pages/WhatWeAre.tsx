@@ -236,6 +236,9 @@ export function WhatWeAre() {
               ))}
             </ul>
           </div>
+          <Link href="/intelligence" className={`mt-6 inline-block text-sm font-semibold underline-offset-4 hover:underline ${ACCENT}`}>
+            See how Epic runs brand protection and analytics →
+          </Link>
         </div>
       </section>
 

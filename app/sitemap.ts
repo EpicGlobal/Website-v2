@@ -13,7 +13,7 @@ const staticRoutes = [
   { path: '/', priority: 1, updated: LAUNCH },
   { path: '/about', priority: 0.9, updated: LAUNCH },
   { path: '/our-model', priority: 0.9, updated: LAUNCH },
-  { path: '/intelligence', priority: 0.8, updated: LAUNCH },
+  { path: '/intelligence', priority: 0.8, updated: '2026-12-22' }, // brand protection steps and reporting added
   { path: '/case-studies', priority: 0.8, updated: LAUNCH },
   // /knowledge-base gets the newest published article's date in sitemap() below.
   { path: '/knowledge-base', priority: 0.8, updated: LAUNCH },

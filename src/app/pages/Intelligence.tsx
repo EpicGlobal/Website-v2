@@ -18,9 +18,9 @@ import '@/app/components/story/story.css';
 import { siteConfig } from '@/site/site-config';
 
 /*
- * AI Intelligence page, redesigned Nov 6 (Brex) in five chapters: the claim beside a "what the system does" panel
+ * AI Intelligence page, redesigned Nov 6 (Brex), now six chapters: the claim beside a "what the system does" panel
  * (laid out like the homepage and Our Model heroes), the gap brands face (2x2 cards), how the system works (signals in,
- * Epic's three systems, actions out; the one lit moment), the Epic advantage (manual management vs integrated execution), and
+ * Epic's three systems, actions out; the one lit moment), what you see (brand protection steps and reports), the Epic advantage (manual management vs integrated execution), and
  * the next step, which carries the old point-of-view line. Plain claims only, no hype, no made-up numbers.
  */
 
@@ -28,6 +28,7 @@ const CHAPTERS = [
   { id: 'intelligence-layer', label: 'The Epic intelligence layer' },
   { id: 'the-gap', label: 'The gap' },
   { id: 'how-it-works', label: 'How the system works' },
+  { id: 'what-you-see', label: 'What you see' },
   { id: 'the-shift', label: 'The Epic Advantage' },
   { id: 'next', label: 'Next step' },
 ] as const;
@@ -69,6 +70,24 @@ const SHIFT = [
   { q: 'Pricing', epic: 'Ongoing price monitoring', old: 'Periodic or disconnected reviews' },
   { q: 'Brand protection', epic: 'Continuous offer monitoring', old: 'Separate monitoring and follow-up' },
   { q: 'Inventory', epic: 'Demand-informed planning', old: 'Historical or manual planning' },
+];
+
+/**
+ * Dec 22 2026: Google filed this page as a duplicate of the homepage, so it now says in detail what only this page covers:
+ * how brand protection runs and what each report contains. Every line restates an approved /faq answer.
+ */
+const PROTECTION_STEPS = [
+  { title: 'Get authorized', body: 'You authorize Epic under your Brand Registry. You keep ownership of it.' },
+  { title: 'Monitor', body: 'Epic watches for new unauthorized sellers, advertised prices, the Buy Box and changes to your catalog.' },
+  { title: 'Document', body: 'Potential violations are recorded with evidence before anything is reported.' },
+  { title: 'Follow up', body: 'Epic reports eligible violations through your Brand Registry and follows up on MAP through your reseller policy.' },
+  { title: 'Report back', body: 'You receive brand protection reports by marketplace, with every enforcement action tracked.' },
+];
+
+const REPORTING: { when: string; title: string; body: string }[] = [
+  { when: 'Shared', title: 'Epic Insights dashboard', body: 'Sales, advertising and inventory for each SKU.' },
+  { when: 'Monthly', title: 'Performance report', body: 'Sales, rank, advertising, Subscribe & Save and inventory.' },
+  { when: 'Quarterly', title: 'Business review', body: 'Your team and Epic go through results and agree what comes next.' },
 ];
 
 const CHIP = `${CARD} flex items-center gap-3 px-4 py-3 text-sm ${BODY}`;
@@ -244,10 +263,52 @@ export function Intelligence() {
         </div>
       </section>
 
-      {/* 04 Manual management against integrated execution, row by row. */}
-      <section id="the-shift" data-chapter className={CHAPTER}>
+      {/* 04 What you see: brand protection step by step, and what each report covers. */}
+      <section id="what-you-see" data-chapter className={CHAPTER}>
         <div className={INNER}>
           <ChapterMarker n={4} />
+          <div className="grid gap-14 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)]">
+            <div>
+              <h2 className={`${H2} mb-4`}>How Epic runs Amazon brand protection</h2>
+              <p className={`leading-relaxed mb-8 ${BODY}`}>
+                Amazon does not enforce MAP, and no one can guarantee that a seller will be removed. What Epic does is run
+                the same documented process every time.
+              </p>
+              <ol>
+                {PROTECTION_STEPS.map(({ title, body }, i) => (
+                  <li key={title} className={`flex gap-5 border-t py-4 ${GAP_HAIR}`}>
+                    <span aria-hidden="true" className={`pt-1 text-xs font-semibold tabular-nums tracking-[0.16em] ${ACCENT}`}>{String(i + 1).padStart(2, '0')}</span>
+                    <div>
+                      <h3 className={`font-semibold mb-1 ${HEAD}`}>{title}</h3>
+                      <p className={`leading-relaxed ${BODY}`}>{body}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <div>
+              <h2 className={`${H2} mb-4`}>The analytics you get</h2>
+              <p className={`leading-relaxed mb-8 ${BODY}`}>
+                You see how your products are selling without having to ask for it.
+              </p>
+              <ul>
+                {REPORTING.map(({ when, title, body }) => (
+                  <li key={title} className={`border-t py-4 ${GAP_HAIR}`}>
+                    <p className={`mb-1 text-xs font-bold uppercase tracking-[0.16em] ${MUTED}`}>{when}</p>
+                    <h3 className={`font-semibold mb-1 ${HEAD}`}>{title}</h3>
+                    <p className={`leading-relaxed ${BODY}`}>{body}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 05 Manual management against integrated execution, row by row. */}
+      <section id="the-shift" data-chapter className={CHAPTER}>
+        <div className={INNER}>
+          <ChapterMarker n={5} />
           <h2 className={`${H2} mb-8`}>From Manual Management to Integrated Execution</h2>
           <div data-story="rise">
             <MarkTable
@@ -259,10 +320,10 @@ export function Intelligence() {
         </div>
       </section>
 
-      {/* 05 Next step: the point-of-view line becomes the closing headline. */}
+      {/* 06 Next step: the point-of-view line becomes the closing headline. */}
       <section id="next" data-chapter className="scroll-mt-20 pt-16 pb-24 px-4 sm:px-6 lg:px-8">
         <div data-story="fade-up" className={INNER}>
-          <ChapterMarker n={5} />
+          <ChapterMarker n={6} />
           <QuickAnswers
             id="intelligence-answers"
             previews={{
