@@ -45,12 +45,14 @@ export const useAnalytics = () => {
     fireAnalyticsEvent(eventName, eventParams, { adsOnly: true });
   }, []);
 
+  /** Google Ads only (Dec 22 2026): GA4's enhanced measurement already records a page_view on every in-site page
+   * change, so sending ours to GA4 as well counted each one twice. */
   const trackPageView = useCallback((pagePath: string, pageTitle: string) => {
     fireAnalyticsEvent('page_view', {
       page_path: pagePath,
       page_title: pageTitle,
       page_location: typeof window !== 'undefined' ? window.location.href : undefined,
-    });
+    }, { adsOnly: true });
   }, []);
 
   const trackClick = useCallback(
@@ -103,6 +105,9 @@ export const useAnalytics = () => {
       event_category: 'Conversion',
       ...additionalParams,
     });
+    // The clean "a lead came in" event (Dec 22 2026). GA4's own form tracking also sends form_submit, including on
+    // failed attempts, so form_submit can't be the key event; generate_lead only fires after a confirmed submission.
+    fireAnalyticsEvent('generate_lead', { form_name: formName, ...additionalParams });
   }, []);
 
   const trackDownload = useCallback((fileName: string, fileType: string) => {

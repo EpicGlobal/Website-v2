@@ -11,7 +11,7 @@ import { ExitIntentPopup } from '@/app/components/ExitIntentPopup';
 import { useAnalytics } from '@/hooks/useAnalytics';
 import { captureLeadAttribution } from '@/site/lead-attribution';
 import { PrivacyConsentBanner } from '@/app/components/PrivacyConsentBanner';
-import { allowsNonEssentialTracking } from '@/site/privacy-preferences';
+import { allowsNonEssentialTracking, PRIVACY_PREFERENCE_EVENT } from '@/site/privacy-preferences';
 import { siteConfig } from '@/site/site-config';
 import { isWebsitePreview } from '@/site/preview-mode';
 
@@ -19,8 +19,13 @@ function LeadAttributionTracker() {
   const pathname = usePathname();
 
   useEffect(() => {
-    if (!allowsNonEssentialTracking()) return;
-    captureLeadAttribution();
+    const capture = () => {
+      if (allowsNonEssentialTracking()) captureLeadAttribution();
+    };
+    capture();
+    // Also the moment a visitor allows tracking, while the landing page's campaign tags are still in the address.
+    window.addEventListener(PRIVACY_PREFERENCE_EVENT, capture);
+    return () => window.removeEventListener(PRIVACY_PREFERENCE_EVENT, capture);
   }, [pathname]);
 
   return null;
