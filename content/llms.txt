@@ -22,15 +22,16 @@
 - How long is a typical contract? Epic enters into multi-year agreements with the brands it represents.
 - Who handles fulfillment? Epic does, and pays for it, mostly through Fulfillment by Amazon (FBA); some orders ship from its sister company's warehouse in Springville, Utah.
 - Do you have a warehouse? Yes. Sister company Epic Warehouse Operations runs a 100,000 sq ft flow-through facility in Springville, Utah: inventory is prepped, labeled and shipped out to the marketplaces, not stored long term.
+- Who can take over my Amazon 3PL or 3P services? Epic can help with both. For 3PL, Epic Global Fulfillment provides distribution and logistics for brands and can be bought on its own. For 3P, Epic buys the inventory at a negotiated wholesale price and sells it on Amazon as an authorized reseller.
 - Full list: [FAQ](https://www.epicglobalinc.com/faq)
 
 ## Main pages
 - [Home](https://www.epicglobalinc.com/): company overview and the Buy, Sell, Advertise, Protect model
 - [About](https://www.epicglobalinc.com/about): who we are, the founder and where we operate; why Epic runs marketplace growth as operations, not a marketing service
 - [Our Model](https://www.epicglobalinc.com/our-model): plain-language explanation of what Epic does, who it is for, how the model works and what Epic does not do
-- [AI Intelligence](https://www.epicglobalinc.com/intelligence): the automation, decisioning and systems layer behind Epic's marketplace operations
+- [Amazon Brand Protection and Analytics](https://www.epicglobalinc.com/intelligence): how Epic runs brand protection step by step, what each report covers (shared dashboard, monthly report, quarterly review), and the systems behind its marketplace operations
 - [Case Studies](https://www.epicglobalinc.com/case-studies): marketplace results for partner brands (a premium skincare brand winning new customers on Amazon; Sutera on Amazon US; an auto parts brand's Amazon 1P vs Epic 3P comparison)
-- [FAQ](https://www.epicglobalinc.com/faq): Epic's model, timelines, fit, pricing structure and execution scope
+- [FAQ](https://www.epicglobalinc.com/faq): Epic's model, fit, who pays for what, 3PL and 3P services, Shopify orders, overstock, brand protection and reporting
 - [Knowledge Base](https://www.epicglobalinc.com/knowledge-base): operator-grade playbooks, checklists, templates and definitions for running marketplaces as a system
 
 ## Knowledge Base articles
