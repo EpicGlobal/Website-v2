@@ -107,18 +107,9 @@ export function articleAuthor(name?: string) {
   return { '@type': 'Person', name, ...(bio ? { jobTitle: bio.jobTitle, description: bio.bio } : {}), worksFor: organizationReference };
 }
 
-/**
- * The WebPage around an article or case study. reviewedBy and lastReviewed appear only when a review is recorded
- * (front matter reviewedBy, reviewerRole, reviewedOn and reviewRecord), the same rule as the visible Byline.
- */
-export function reviewedPage(url: string, review?: { by: string; role: string; on: string }) {
-  return {
-    '@type': 'WebPage',
-    '@id': url,
-    ...(review
-      ? { reviewedBy: { '@type': 'Person', name: review.by, jobTitle: review.role, worksFor: organizationReference }, lastReviewed: review.on }
-      : {}),
-  };
+/** The WebPage around an article or case study. It never names a reviewer (Brex, Dec 22 2026). */
+export function articlePage(url: string) {
+  return { '@type': 'WebPage', '@id': url };
 }
 
 export const founderSchema = {
@@ -324,7 +315,7 @@ export function getCaseStudySchema(
     ...(datePublished ? { datePublished } : {}),
     ...(dateModified ?? datePublished ? { dateModified: dateModified ?? datePublished } : {}),
     ...(image ? { image: [image] } : {}),
-    mainEntityOfPage: reviewedPage(url),
+    mainEntityOfPage: articlePage(url),
     author: organizationReference,
     publisher: {
       '@type': 'Organization',

@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { ArrowLeft, Calendar, Tag, Download } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { isoDate, type KnowledgeArticle as KnowledgeArticleType } from '@/app/data/knowledgeArticles';
-import { StructuredData, articleAuthor, getBreadcrumbSchema, organizationRef, reviewedPage } from '@/app/components/StructuredData';
+import { StructuredData, articleAuthor, getBreadcrumbSchema, organizationRef, articlePage } from '@/app/components/StructuredData';
 import { Byline } from '@/app/components/reading/Byline';
 import { ArticleFeedback } from '@/app/components/reading/ArticleFeedback';
 import { ShareButton } from '@/app/components/reading/ShareButton';
@@ -53,8 +53,7 @@ export function KnowledgeArticle({ article, related: relatedArticles, body, inRe
     description: article.seoDescription ?? article.summary,
     datePublished: published,
     dateModified: updated,
-    // A reviewer appears only when the approval is recorded in the article's front matter.
-    mainEntityOfPage: reviewedPage(articleUrl, article.review),
+    mainEntityOfPage: articlePage(articleUrl),
     image: [`${articleUrl}/opengraph-image`],
     author: articleAuthor(article.author),
     publisher: organizationRef,
@@ -137,7 +136,7 @@ export function KnowledgeArticle({ article, related: relatedArticles, body, inRe
                 </span>
               )}
             </div>
-            <Byline author={article.author} review={article.review} />
+            <Byline author={article.author} />
             {siteConfig.downloadsEnabled && article.downloadable && article.downloadUrl && (
               <GatedDownloadButton
                 href={article.downloadUrl}

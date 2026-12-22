@@ -201,8 +201,7 @@ for (const file of files) {
     ...(data.downloadUrl ? { downloadUrl: data.downloadUrl } : {}),
     status,
     ...(author ? { author } : {}),
-    // Only an approved article carries its reviewer; the link to the approval stays in the Markdown file.
-    ...(status === 'approved' && reviewedBy && reviewedOn ? { review: { by: reviewedBy, role: reviewerRole, on: reviewedOn } } : {}),
+    // The reviewer and the link to the approval stay in the Markdown file; the website never gets them.
     hasContent: body.length > 0,
     ...(data.related ? { related: data.related } : {}),
     order: Number(data.order),

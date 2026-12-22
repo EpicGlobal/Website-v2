@@ -4,7 +4,7 @@ Every article is one Markdown file in this folder. The file name is the web addr
 `weekly-executive-dashboard.md` becomes `/knowledge-base/weekly-executive-dashboard`.
 
 Brex writes the articles (with AI help). A designated Epic team member reviews and approves each one before it
-goes live. Nobody is credited as a reviewer unless their approval is recorded (see "Review" below).
+goes live. The website never says who reviewed an article; the approval is only recorded in its file (see "Review" below).
 
 ## The short version (what to tell Claude)
 
@@ -50,7 +50,7 @@ featured: false                     # optional: show in Popular on the Knowledge
 order: 30                           # position in the list (each article a different number)
 status: approved                    # draft, review, approved (or live-unreviewed for pre-Nov 12 articles)
 author: "Brexton Hansen"            # who wrote it; shown as "Written by ..." (leave out for "the Epic team")
-reviewedBy: "Reviewer Name"         # approved only: exactly as they agreed to be credited
+reviewedBy: "Reviewer Name"         # approved only: who approved it (record only, never shown)
 reviewerRole: "Brand Manager"       # approved only: their role at Epic
 reviewedOn: 2026-11-14              # approved only: the day they approved the final text
 reviewRecord: "https://github.com/EpicGlobal/Website-v2/pull/123#pullrequestreview-456"  # approved only: link to the approval
@@ -59,8 +59,9 @@ recordConfirmation: "https://github.com/EpicGlobal/Website-v2/pull/123#pullreque
 ---
 ```
 
-Readers see "Published (first day) · Updated (last edit)", and on an approved article "Reviewed by (name),
-(role), (date)". The page's search data (Open Graph and Article schema) uses the same author, reviewer and dates.
+Readers see "Published (first day) · Updated (last edit)" and the author. The page's search data (Open Graph and
+Article schema) uses the same author and dates. The reviewer is never shown, on the page or in the search data
+(Brex, Dec 22, 2026).
 
 ## Review
 

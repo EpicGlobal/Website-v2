@@ -12,15 +12,6 @@ import { isWebsitePreview } from '@/site/preview-mode';
 
 export type ArticleStatus = 'draft' | 'review' | 'approved' | 'live-unreviewed';
 
-export interface ArticleReview {
-  /** Reviewer's name, exactly as they agreed to be credited. */
-  by: string;
-  /** Their role at Epic, e.g. "Brand Manager". */
-  role: string;
-  /** YYYY-MM-DD they approved the final text. */
-  on: string;
-}
-
 export interface KnowledgeArticle {
   slug: string;
   title: string;
@@ -50,8 +41,6 @@ export interface KnowledgeArticle {
   status?: ArticleStatus;
   /** Who wrote it (front matter "author"); without it the byline says "the Epic team". */
   author?: string;
-  /** The recorded approval. Present only on approved articles; the byline and schema show a reviewer only then. */
-  review?: ArticleReview;
   /** Whether the article is written (and, from articlesAsOf, already published). */
   hasContent?: boolean;
   /** Slugs to show under Related Articles first (only published ones are shown). */

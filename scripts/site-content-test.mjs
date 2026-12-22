@@ -40,11 +40,12 @@ for (const m of studies.matchAll(/basis: '(\w+)'/g)) {
 
 const byline = await read('src/app/components/reading/Byline.tsx');
 const schema = await read('src/app/components/StructuredData.tsx');
-if (/founderName|founderRef|Glen/.test(byline)) problems.push('Byline.tsx names the founder; reviewers come only from a recorded review');
-if (/reviewedBy:\s*founder/.test(schema)) problems.push('StructuredData.tsx sets the founder as reviewer');
+if (/founderName|founderRef|Glen/.test(byline)) problems.push('Byline.tsx names the founder');
+if (/Reviewed by|review\?/.test(byline)) problems.push('Byline.tsx shows a reviewer; articles never say who reviewed them (Brex, Dec 22 2026)');
+if (/reviewedBy|lastReviewed/.test(schema)) problems.push('StructuredData.tsx names a reviewer; articles never say who reviewed them (Brex, Dec 22 2026)');
 for (const file of [...pages, 'src/app/data/caseStudies.ts']) {
-  if (/Reviewed by (Glen|\{siteConfig\.founderName)/.test(await read(file))) problems.push(`${file}: hard-coded "Reviewed by" credit`);
+  if (/Reviewed by /.test(await read(file))) problems.push(`${file}: hard-coded "Reviewed by" credit`);
 }
 
 assert.deepEqual(problems, [], `\n  - ${problems.join('\n  - ')}`);
-console.log(`Public content checks passed: ${publicFiles.length} files have no named competitors or internal figures, case studies show no prices, and no reviewer is credited without a recorded review.`);
+console.log(`Public content checks passed: ${publicFiles.length} files have no named competitors or internal figures, case studies show no prices, and no page says who reviewed it.`);

@@ -765,11 +765,6 @@ export const generatedArticles: KnowledgeArticle[] = [
     "featured": false,
     "status": "approved",
     "author": "Darren Jensen",
-    "review": {
-      "by": "Brexton Hansen",
-      "role": "Administrative Assistant",
-      "on": "2026-12-10"
-    },
     "hasContent": true,
     "related": [
       "how-our-model-works",

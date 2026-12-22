@@ -1,38 +1,22 @@
 import { UserCheck } from 'lucide-react';
-import type { ArticleReview } from '@/app/data/knowledgeArticles';
 import { AUTHOR_BIOS } from '@/app/data/authors';
 
 /**
- * Who stands behind a page (Google: "Is it obvious who wrote the content?"). Shows the writer, and a reviewer only
- * when the review is recorded (an approved article's front matter: reviewedBy, reviewerRole, reviewedOn and a link
- * to the approval). Nobody is ever shown as a reviewer by default. The matching schema is reviewedPage() and
- * articleAuthor() in StructuredData.tsx.
+ * Who stands behind a page (Google: "Is it obvious who wrote the content?"). Shows the writer only.
+ * Dec 22 2026 (Brex): articles never say who reviewed them, on the page or in the schema. The approval stays recorded
+ * in the article's front matter. The matching schema is articleAuthor() in StructuredData.tsx.
  */
 export function Byline({
   author,
   writer,
-  review,
   className = '',
 }: {
   /** The writer's name from the front matter; without it the line says "Written by the Epic team". */
   author?: string;
   /** Override the whole first half, e.g. "Prepared by the Epic team" on case studies. */
   writer?: string;
-  review?: ArticleReview;
   className?: string;
 }) {
-  const reviewedText = review
-    ? new Date(`${review.on}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
-    : '';
-  const reviewPart = review ? (
-    <>
-      {' · Reviewed by '}
-      <span className="font-semibold">{review.by}</span>
-      {review.role ? `, ${review.role}` : ''}
-      {', '}
-      <time dateTime={review.on}>{reviewedText}</time>
-    </>
-  ) : null;
   const bio = !writer && author ? AUTHOR_BIOS[author] : undefined;
 
   // Dec 3 2026 (Brex): an author with a bio gets a subtle toggle on their name; the bio is in the HTML either way.
@@ -46,7 +30,6 @@ export function Byline({
             <span className="underline decoration-dotted underline-offset-4 group-open:decoration-solid hover:text-[var(--pop)]">
               {author}
             </span>
-            {reviewPart}
           </span>
         </summary>
         <div className="absolute left-0 top-full z-30 mt-2 w-[min(34rem,85vw)] rounded-xl border border-white/15 bg-slate-900/95 p-4 text-sm leading-6 text-slate-200 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.6)] backdrop-blur">
@@ -62,15 +45,6 @@ export function Byline({
       <UserCheck className="w-4 h-4 flex-shrink-0" aria-hidden="true" />
       <span>
         {writer ?? (author ? `Written by ${author}` : 'Written by the Epic team')}
-        {review ? (
-          <>
-            {' · Reviewed by '}
-            <span className="font-semibold">{review.by}</span>
-            {review.role ? `, ${review.role}` : ''}
-            {', '}
-            <time dateTime={review.on}>{reviewedText}</time>
-          </>
-        ) : null}
       </span>
     </p>
   );
