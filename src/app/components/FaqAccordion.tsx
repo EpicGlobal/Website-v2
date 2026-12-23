@@ -39,12 +39,18 @@ export function FaqAccordion({
             {faq.answer}
             {faq.sources && (
               <span className="flex flex-wrap gap-x-6 gap-y-2 mt-3">
-                {faq.sources.map((s) => (
-                  <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" className="font-medium underline underline-offset-4">
-                    {s.label}
-                    <span className="sr-only"> (opens in a new tab)</span>
-                  </a>
-                ))}
+                {faq.sources.map((s) =>
+                  s.href.startsWith('/') ? (
+                    <Link key={s.href} href={s.href} className="font-medium underline underline-offset-4">
+                      {s.label}
+                    </Link>
+                  ) : (
+                    <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" className="font-medium underline underline-offset-4">
+                      {s.label}
+                      <span className="sr-only"> (opens in a new tab)</span>
+                    </a>
+                  ),
+                )}
               </span>
             )}
             {faq.learnMore && links[faq.learnMore] && (

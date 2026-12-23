@@ -10,7 +10,7 @@ export type Faq = {
   question: string;
   answer: string;
   learnMore?: string;
-  /** Pages outside the site shown under the answer (our seller pages). */
+  /** Links shown under the answer: outside pages (seller pages, ratings) open a new tab; paths on this site don't. */
   sources?: { label: string; href: string }[];
 };
 
@@ -185,6 +185,8 @@ export const FAQS: Faq[] = [
     sources: [
       { label: 'Epic Global on Amazon', href: 'https://www.amazon.com/sp?seller=A36Z6L3RI4IXSS' },
       { label: 'Epic Global Inc. on Walmart', href: 'https://www.walmart.com/seller/13412' },
+      { label: 'Independent ratings on SellerRatings', href: 'https://www.sellerratings.com/amazon/usa/epic-global' },
+      { label: 'Our case studies', href: '/case-studies' },
     ],
   },
 ];
