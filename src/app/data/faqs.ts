@@ -170,7 +170,7 @@ export const FAQS: Faq[] = [
   {
     question: 'Who handles fulfillment?',
     answer:
-      'Epic does, and pays for it. Most orders ship through Fulfillment by Amazon (FBA). The inventory we buy is prepped in our sister company’s warehouse in Springville, Utah, and shipped to Amazon fulfillment centers nationwide. Shopify orders ship through Amazon Multi-Channel Fulfillment (MCF).',
+      'Epic does, and pays for it. Most orders ship through Fulfillment by Amazon (FBA). The inventory we buy is prepped in our sister company’s warehouse in Springville, Utah, and shipped to Amazon fulfillment centers nationwide. Some orders ship directly from that warehouse. Shopify orders ship through Amazon Multi-Channel Fulfillment (MCF).',
   },
   {
     question: 'What types of brands and categories do you work with?',

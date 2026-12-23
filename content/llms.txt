@@ -31,6 +31,9 @@
 - [Our Model](https://www.epicglobalinc.com/our-model): plain-language explanation of what Epic does, who it is for, how the model works and what Epic does not do
 - [Amazon Brand Protection and Analytics](https://www.epicglobalinc.com/intelligence): how Epic runs brand protection step by step, what each report covers (shared dashboard, monthly report, quarterly review), and the systems behind its marketplace operations
 - [Case Studies](https://www.epicglobalinc.com/case-studies): marketplace results for partner brands (a premium skincare brand winning new customers on Amazon; Sutera on Amazon US; an auto parts brand's Amazon 1P vs Epic 3P comparison)
+- [Sutera case study](https://www.epicglobalinc.com/case-studies/sutera-amazon-fees-conversion-brand-defense): lower Amazon FBA fees, higher conversion and branded search won back
+- [Auto parts case study](https://www.epicglobalinc.com/case-studies/auto-parts-amazon-1p-vs-epic-3p): what one brand netted per unit under Amazon 1P compared with Epic's 3P offer
+- [Premium skincare case study](https://www.epicglobalinc.com/case-studies/premium-skincare-amazon-conquesting-new-customers): winning new customers with ads on other brands' product pages
 - [FAQ](https://www.epicglobalinc.com/faq): Epic's model, fit, who pays for what, 3PL and 3P services, Shopify orders, overstock, brand protection and reporting
 - [Knowledge Base](https://www.epicglobalinc.com/knowledge-base): operator-grade playbooks, checklists, templates and definitions for running marketplaces as a system
 
