@@ -129,9 +129,9 @@ function RatingRing() {
           <CountUp value={RATING} decimals={1} /> / 5
         </span>
         <span className={`mt-3 text-sm sm:text-base leading-snug ${BODY}`}>
-          from {RATING_COUNT}
+          from {RATING_COUNT} ratings
           <br />
-          Amazon seller ratings
+          on our Amazon stores
         </span>
       </div>
     </div>

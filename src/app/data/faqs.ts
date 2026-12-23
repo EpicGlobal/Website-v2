@@ -183,9 +183,9 @@ export const FAQS: Faq[] = [
     answer:
       'Across all of Epic’s Amazon stores, customers rate us 4.9 out of 5 from 265,000+ ratings (December 2026). Our main Amazon US store is "Epic Global," and on Walmart we sell as Epic Global Inc. That total combines several Amazon stores, so each store page shows only its own ratings. Our case studies show results for partner brands.',
     sources: [
-      { label: 'Epic Global on Amazon', href: 'https://www.amazon.com/sp?seller=A36Z6L3RI4IXSS' },
+      { label: 'Epic Global on Amazon (main US store)', href: 'https://www.amazon.com/sp?seller=A36Z6L3RI4IXSS' },
       { label: 'Epic Global Inc. on Walmart', href: 'https://www.walmart.com/seller/13412' },
-      { label: 'Independent ratings on SellerRatings', href: 'https://www.sellerratings.com/amazon/usa/epic-global' },
+      { label: 'Independent ratings on SellerRatings (main US store only)', href: 'https://www.sellerratings.com/amazon/usa/epic-global' },
       { label: 'Our case studies', href: '/case-studies' },
     ],
   },
