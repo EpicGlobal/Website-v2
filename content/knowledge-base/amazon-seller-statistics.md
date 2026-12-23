@@ -25,9 +25,9 @@ Epic Global Inc. is a wholesale trade partner and authorized Amazon reseller tha
 
 ## What are the key Amazon seller statistics for 2026?
 
-- Third-party sellers' share of Amazon's worldwide paid units was 61% in Q3 2026 ([Amazon Q3 2026 results](https://www.financialcontent.com/article/bizwire-2026-10-29-amazoncom-announces-third-quarter-results)).
+- Third-party sellers' share of Amazon's worldwide paid units was 61% in Q3 2026 ([Amazon Q3 2026 results](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/)).
 - Amazon reports that more than 75,000 independent sellers passed $1 million in sales in 2025, up 36% from 2024 ([Amazon 2025 Small Business Empowerment Report](https://www.aboutamazon.com/news/small-business/amazon-2025-small-business-empowerment-report)).
-- Amazon's advertising services brought in $19.6 billion in Q3 2026, up 11% year over year ([Amazon Q3 2026 results](https://www.financialcontent.com/article/bizwire-2026-10-29-amazoncom-announces-third-quarter-results)).
+- Amazon's advertising services brought in $19.6 billion in Q3 2026, up 11% year over year ([Amazon Q3 2026 results](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/)).
 - E-commerce was 17.9% of all US retail sales in Q3 2026 ([US Census Bureau](https://www.census.gov/retail/ecommerce.html)).
 - Amazon reports it identified, seized and disposed of more than 15 million counterfeit products in 2025 ([Amazon Trustworthy Shopping Experience Report](https://www.aboutamazon.com/news/policy-news-views/amazon-trustworthy-shopping-experience-report-2025)).
 
@@ -35,8 +35,8 @@ Epic Global Inc. is a wholesale trade partner and authorized Amazon reseller tha
 
 | Statistic | Period | Source |
 |---|---|---|
-| Third-party sellers' share of Amazon's worldwide paid units: 61% (62% a year earlier) | Q3 2026 | [Amazon Q3 2026 results](https://www.financialcontent.com/article/bizwire-2026-10-29-amazoncom-announces-third-quarter-results) |
-| Amazon third-party seller services net sales: $46.5 billion, up 9% year over year | Q3 2026 | [Amazon Q3 2026 results](https://www.financialcontent.com/article/bizwire-2026-10-29-amazoncom-announces-third-quarter-results) |
+| Third-party sellers' share of Amazon's worldwide paid units: 61% (62% a year earlier) | Q3 2026 | [Amazon Q3 2026 results](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/) |
+| Amazon third-party seller services net sales: $46.5 billion, up 9% year over year | Q3 2026 | [Amazon Q3 2026 results](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/) |
 | Amazon third-party seller services net sales: $52.8 billion, up from $47.5 billion | Q4 2025 | [Amazon Q4 2025 results](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx) |
 | Independent sellers account for more than 60% of sales in Amazon's store | 2025 | [Amazon Small Business Empowerment Report](https://www.aboutamazon.com/news/small-business/amazon-2025-small-business-empowerment-report) |
 | More than 75,000 independent sellers passed $1 million in sales, up 36% | 2025 | [Amazon Small Business Empowerment Report](https://www.aboutamazon.com/news/small-business/amazon-2025-small-business-empowerment-report) |
@@ -55,7 +55,7 @@ Marketplace Pulse figures are independent estimates. Amazon publishes its own fi
 
 | Statistic | Period | Source |
 |---|---|---|
-| Amazon advertising services net sales: $19.6 billion, up 11% year over year | Q3 2026 | [Amazon Q3 2026 results](https://www.financialcontent.com/article/bizwire-2026-10-29-amazoncom-announces-third-quarter-results) |
+| Amazon advertising services net sales: $19.6 billion, up 11% year over year | Q3 2026 | [Amazon Q3 2026 results](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/) |
 | Amazon advertising services net sales: $21.3 billion, up from $17.3 billion | Q4 2025 | [Amazon Q4 2025 results](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx) |
 | Amazon expects advertising revenue growth "in the high teens" year over year | Q4 2026 outlook | [Amazon Q3 2026 earnings](https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report) |
 | 32% of sellers name growing advertising costs as a top challenge | January 2025 survey | [Jungle Scout State of the Amazon Seller 2025](https://www.junglescout.com/resources/reports/amazon-seller-report-2025/) |
@@ -74,12 +74,12 @@ Marketplace Pulse figures are independent estimates. Amazon publishes its own fi
 | Statistic | Period | Source |
 |---|---|---|
 | Estimated US marketplace sales: eBay $39 billion, Temu $22 billion, TikTok Shop $15 billion, Walmart $15 billion (estimates) | 2025 | [Marketplace Pulse](https://www.marketplacepulse.com/articles/top-10-e-commerce-marketplaces-in-2026) |
-| Walmart US eCommerce sales grew 23%; global eCommerce grew 17% | Quarter ended Oct 31, 2026 | [Walmart Q3 FY27 results](https://www.earningswhispers.com/article/WMT/2611197417) |
-| Walmart US advertising grew 37% | Quarter ended Oct 31, 2026 | [Walmart Q3 FY27 results](https://www.earningswhispers.com/article/WMT/2611197417) |
+| Walmart US eCommerce sales grew 23%; global eCommerce grew 17% | Quarter ended Oct 31, 2026 | [Walmart Q3 FY27 results](https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings) |
+| Walmart US advertising grew 37% | Quarter ended Oct 31, 2026 | [Walmart Q3 FY27 results](https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings) |
 | US businesses on TikTok Shop saw 84% year-over-year sales growth during Black Friday and Cyber Monday | Nov 11 to 30, 2026 | [TikTok Newsroom](https://newsroom.tiktok.com/tiktok-shop-sales-growth-black-friday-cyber-monday-event?lang=en) |
 | More than 2.5 million creators drove over $1 billion in TikTok Shop sales over the Black Friday and Cyber Monday weekend | 2026 | [TikTok Newsroom](https://newsroom.tiktok.com/tiktok-shop-sales-growth-black-friday-cyber-monday-event?lang=en) |
-| Mercado Libre gross merchandise volume: $23 billion, up 33% (FX-neutral) | Q3 2026 | [Mercado Libre Q3 2026 results](https://www.webull.com/news/15867779112672256) |
-| Coupang product commerce active customers: 25.2 million | Q3 2026 | [Coupang Q3 2026 results](https://www.earningswhispers.com/article/CPNG/2611039824) |
+| Mercado Libre gross merchandise volume: $23 billion, up 33% (FX-neutral) | Q3 2026 | [Mercado Libre Q3 2026 results](https://www.businesswire.com/news/home/20261104770721/en/Mercado-Libre-Revenue-Reaches-$10.75-Billion-in-Q3-2026-up-45-Year-Over-Year) |
+| Coupang product commerce active customers: 25.2 million | Q3 2026 | [Coupang Q3 2026 results](https://ir.aboutcoupang.com/news-events/news/news-details/2026/Coupang-Announces-Results-for-Third-Quarter-2026/default.aspx) |
 
 ## How many counterfeits does Amazon stop?
 
@@ -91,7 +91,7 @@ Marketplace Pulse figures are independent estimates. Amazon publishes its own fi
 | More than 90,000 brands enrolled in Amazon's Transparency program | Since 2017 | [Amazon Trustworthy Shopping report](https://trustworthyshopping.aboutamazon.com/2025-trustworthy-shopping-experience-report) |
 | More than 33,000 brands obtained trademark protection through Amazon's IP Accelerator | Cumulative | [Amazon Selling Partners impact page](https://sellingpartners.aboutamazon.com/impact) |
 
-These numbers cover counterfeits and intellectual property violations. Unauthorized resale of genuine products is a different problem: on its own it is generally not an IP violation on Amazon. See [how to remove unauthorized sellers on Amazon](/knowledge-base/unauthorized-seller-monitoring-workflow) for how brands handle it. Epic's Brand Protection Command Center monitors offers and, with the brand's authorization, reports suspected violations through the brand's Brand Registry; Amazon decides each report, so removal is never guaranteed.
+These numbers cover counterfeits and intellectual property violations. Unauthorized resale of genuine products is a different problem: on its own it is generally not an IP violation on Amazon. [Removing unauthorized sellers on Amazon](/knowledge-base/unauthorized-seller-monitoring-workflow) takes a different process. Epic's Brand Protection Command Center monitors offers and, with the brand's authorization, reports suspected violations through the brand's Brand Registry; Amazon decides each report, so removal is never guaranteed.
 
 ## Are Amazon sellers profitable?
 
@@ -105,7 +105,7 @@ These numbers cover counterfeits and intellectual property violations. Unauthori
 
 | Statistic | Period | Source |
 |---|---|---|
-| US online spending on Cyber Monday: $15.6 billion, up 9.5%; 59% came through phones | Dec 1, 2026 | [Adobe Analytics](https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record) |
+| US online spending on Cyber Monday: $15.6 billion, up 9.5%; 59% came through phones | Nov 30, 2026 | [Adobe Analytics](https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record) |
 | US online spending over Cyber Week: $48.6 billion, up 9.9% | 2026 | [Adobe Analytics](https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record) |
 | Traffic from AI tools to US retail sites grew 91% year over year over Cyber Monday | 2026 | [Adobe Analytics](https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record) |
 
