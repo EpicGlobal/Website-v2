@@ -37,6 +37,16 @@ export function FaqAccordion({
           </AccordionTrigger>
           <AccordionContent forceMount className={`${MEASURE} text-base sm:text-[1.0625rem] leading-relaxed pb-6 ${BODY}`}>
             {faq.answer}
+            {faq.sources && (
+              <span className="flex flex-wrap gap-x-6 gap-y-2 mt-3">
+                {faq.sources.map((s) => (
+                  <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" className="font-medium underline underline-offset-4">
+                    {s.label}
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                ))}
+              </span>
+            )}
             {faq.learnMore && links[faq.learnMore] && (
               <span className="block mt-3">
                 <Link href={links[faq.learnMore].href} className="font-medium underline underline-offset-4">

@@ -6,7 +6,13 @@
  * homepage are static, so when a new article goes live its FAQ link appears with the next deployment, not on its
  * own. A slug that isn't an article fails the build.
  */
-export type Faq = { question: string; answer: string; learnMore?: string };
+export type Faq = {
+  question: string;
+  answer: string;
+  learnMore?: string;
+  /** Pages outside the site shown under the answer (our seller pages). */
+  sources?: { label: string; href: string }[];
+};
 
 /** A Learn more link the server has checked: the article was published when the page was built. */
 export type FaqLink = { href: string; title: string };
@@ -175,7 +181,11 @@ export const FAQS: Faq[] = [
   {
     question: 'How can we check Epic\'s track record?',
     answer:
-      'Across all of Epic’s Amazon stores, customers rate us 4.9 out of 5 from 265,000+ ratings (December 2026). Our main Amazon US store is "Epic Global," and on Walmart we sell as Epic Global Inc. You can see both seller pages, and our case studies show results for partner brands.',
+      'Across all of Epic’s Amazon stores, customers rate us 4.9 out of 5 from 265,000+ ratings (December 2026). Our main Amazon US store is "Epic Global," and on Walmart we sell as Epic Global Inc. That total combines several Amazon stores, so each store page shows only its own ratings. Our case studies show results for partner brands.',
+    sources: [
+      { label: 'Epic Global on Amazon', href: 'https://www.amazon.com/sp?seller=A36Z6L3RI4IXSS' },
+      { label: 'Epic Global Inc. on Walmart', href: 'https://www.walmart.com/seller/13412' },
+    ],
   },
 ];
 
