@@ -40,11 +40,11 @@ const CONTACT_ROLES = [
   { value: 'other', label: 'Something else (agency, press, partner or job question)' },
 ];
 const YEARLY_SALES_RANGES = [
-  { value: 'under_1m', label: 'Under $1M' },
+  { value: 'under_500k', label: 'Under $500K' },
+  { value: '500k_to_1m', label: '$500K to $1M' },
   { value: '1m_to_5m', label: '$1M to $5M' },
   { value: '5m_to_20m', label: '$5M to $20M' },
   { value: '20m_plus', label: '$20M+' },
-  { value: 'prefer_not_to_say', label: 'Prefer not to say' },
 ];
 const HUBSPOT_CONSENT_TEXT =
   "I acknowledge Epic Global's Privacy Policy and agree that my information may be used to respond to this request.";
