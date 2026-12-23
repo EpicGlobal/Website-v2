@@ -32,7 +32,7 @@ const CHECK_ONLY = process.argv.includes('--check');
 
 const TYPES = ['Answer Page', 'Playbook', 'Checklist', 'Glossary', 'Template', 'Deep Dive'];
 const LEVELS = ['Intro', 'Operator', 'Advanced'];
-const BLOCKS = ['card', 'callout', 'warning', 'grid', 'checks', 'warnings', 'links', 'step', 'term', 'tagline', 'accent', 'small'];
+const BLOCKS = ['card', 'callout', 'warning', 'grid', 'checks', 'warnings', 'copy', 'faqs', 'links', 'step', 'term', 'tagline', 'accent', 'small'];
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
 /**

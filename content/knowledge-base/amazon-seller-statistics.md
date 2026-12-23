@@ -113,15 +113,17 @@ These numbers cover counterfeits and intellectual property violations. Unauthori
 
 Yes. You may use any statistic on this page in your article, class or report. Please credit the original source shown next to it, and link to this page so readers can find the latest numbers.
 
-Copy this link:
-
+:::copy{label="Link to this page"}
 `https://www.epicglobalinc.com/knowledge-base/amazon-seller-statistics`
+:::
 
-Or copy this credit line:
-
+:::copy{label="Credit line"}
 `Source: Epic Global Inc., Amazon Seller Statistics 2026, https://www.epicglobalinc.com/knowledge-base/amazon-seller-statistics`
+:::
 
 ## Frequently asked questions
+
+:::faqs
 
 ### What share of Amazon sales come from third-party sellers?
 
@@ -139,6 +141,4 @@ Amazon's advertising services net sales were $19.6 billion in Q3 2026 and $21.3 
 
 Only from public sources: Amazon's earnings releases and reports, the US Census Bureau, UNCTAD, other marketplaces' earnings releases, Adobe Analytics, Marketplace Pulse and Jungle Scout. Each statistic links to its source. Epic does not publish its own internal figures on this page.
 
-### How often is this page updated?
-
-Every quarter, after Amazon and the US Census Bureau release new figures.
+:::

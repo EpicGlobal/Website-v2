@@ -193,6 +193,15 @@ A numbered phase card. Text, a #### label and a checklist can go inside.
 - [How Our Model Works](/knowledge-base/how-our-model-works): One line about the page
 :::
 
+:::copy{label="Credit line"}
+`Text with a Copy button beside it`
+:::
+
+:::faqs
+### A question
+Its answer. Each question becomes a card; long answers open on hover.
+:::
+
 ::term[1P (First Party)]          small heading, used for glossary terms
 ::tagline[We buy it. You profit.™] accent-colored line
 :accent[Calculation:] text        accent-colored bold words inside a sentence

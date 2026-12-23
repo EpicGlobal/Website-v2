@@ -8,6 +8,8 @@
  *   :::checks / :::warnings             lists with icons    :::links      link cards to other pages
  *   :::checks{columns=2}                compact two-column checklist
  *   ::::step{number="01" title="Assess" note="Intake + Baseline (1-2 weeks)"}   numbered phase card
+ *   :::copy{label="Link to this page"}   text with a Copy button
+ *   :::faqs                             each "### Question" and its answer becomes a card; long answers open on hover
  *   ::term[...]  small heading (glossary term)   ::tagline[...]  accent line
  *   :accent[...] accent-colored bold text        :small[...]     small muted text
  */
@@ -19,6 +21,8 @@ import remarkDirective from 'remark-directive';
 import { visit } from 'unist-util-visit';
 import { AlertCircle, CheckCircle2 } from 'lucide-react';
 import { getPublishedArticle } from '@/app/data/knowledgeArticles';
+import { CopyBox } from './CopyBox';
+import { SURFACE } from './reading';
 
 const CLASS = {
   card: 'bg-gradient-to-br from-white/5 to-white/[0.02] backdrop-blur-xl rounded-xl p-6 border border-white/10 mb-4 [&>*:last-child]:mb-0',
@@ -108,6 +112,23 @@ function epicBlocks() {
               },
             ]),
           ];
+        } else if (name === 'copy') {
+          node.data = { hName: 'div', hProperties: { dataCopy: textOf(node).trim(), dataLabel: node.attributes?.label ?? 'Copy this' } };
+          node.children = [];
+        } else if (name === 'faqs') {
+          // One card per "### Question"; everything up to the next question is its answer.
+          const cards: MdNode[][] = [];
+          for (const child of node.children ?? []) {
+            if (child.type === 'heading' && child.depth === 3) cards.push([child]);
+            else cards[cards.length - 1]?.push(child);
+          }
+          const el = (className: string, children: MdNode[], extra = {}): MdNode => ({ type: 'faqPart', data: { hName: 'div', hProperties: { className, ...extra } }, children });
+          node.data = { hName: 'div', hProperties: { className: 'kb-faqs' } };
+          node.children = cards.map(([question, ...answer]) => {
+            question.data = { hProperties: { className: 'mb-2 text-base font-semibold text-white' } };
+            for (const p of answer) if (p.type === 'paragraph') p.data = { hProperties: { className: 'text-sm leading-relaxed text-gray-300' } };
+            return el('kb-faq', [el(`kb-faq-card ${SURFACE} p-5`, [question, el('kb-faq-answer', answer)], { tabIndex: 0 })]);
+          });
         } else if (name === 'links') {
           node.data = { hName: 'div' };
           for (const list of node.children ?? []) {
@@ -155,6 +176,11 @@ function epicBlocks() {
 const withDefault = (className: unknown, fallback: string) => (typeof className === 'string' && className ? className : fallback);
 
 const components: Components = {
+  div: ({ node, children, ...props }) => {
+    const copy = node?.properties?.dataCopy;
+    if (typeof copy === 'string') return <CopyBox text={copy} label={String(node?.properties?.dataLabel ?? '')} />;
+    return <div {...props}>{children}</div>;
+  },
   h2: ({ className, children }) => <h2 className={withDefault(className, CLASS.h2)}>{children}</h2>,
   h3: ({ className, children }) => <h3 className={withDefault(className, CLASS.h3)}>{children}</h3>,
   h4: ({ className, children }) => <h4 className={withDefault(className, CLASS.h4)}>{children}</h4>,
