@@ -40,7 +40,7 @@ function ChapterMarker({ n }: { n: number }) {
 
 /** Hero panel: the kinds of tasks the systems run (an illustration, no figures). The first one is lit. */
 const SYSTEM_TASKS: { icon: LucideIcon; title: string; detail: string }[] = [
-  { icon: Zap, title: 'Price checked on Amazon', detail: 'Our price kept at or above your MAP' },
+  { icon: Zap, title: 'Price checked on Amazon', detail: 'Our price at or above your MAP, where applicable' },
   { icon: Shield, title: 'Suspected issue flagged', detail: 'Evidence reviewed' },
   { icon: TrendingUp, title: 'Demand shift spotted', detail: 'Stock planned to where it sells' },
   { icon: LayoutGrid, title: 'Listing update approved', detail: 'Coordinated across supported marketplaces' },

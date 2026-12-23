@@ -31,7 +31,7 @@ If you know it sells, but performance is expensive and one problem can set it ba
 ## Which brands benefit most from Epic?
 
 :::checks
-- **You're a direct selling brand.** Epic works with direct selling brands and their distributor networks. Under the Distributor Price Advantage, Epic prices its marketplace listings above suggested retail, so Epic's own listings don't undercut a brand's distributors online. Epic's brand protection team also monitors unauthorized sellers of the brand's products and reports violations through the brand's Brand Registry, with the brand's authorization.
+- **You're a direct selling brand.** Epic works with direct selling brands and their distributor networks. Where applicable, Epic prices its own offers at or above the brand's MAP, so its listings don't undercut a brand's distributors online. Epic's brand protection team also monitors unauthorized sellers of the brand's products and reports violations through the brand's Brand Registry, with the brand's authorization.
 - **You're done funding the risk alone.** You want a partner that buys the inventory, pays the selling costs under its standard model and earns its margin when products sell, not through retainers.
 - **The channel needs steady operations.** Listings drift, ads decay, inventory planning limits growth and unauthorized sellers need monitoring unless someone manages them every week.
 - **You care about control, not just sales.** Stable pricing, clean listings and defended branded search matter as much as volume.
@@ -71,7 +71,7 @@ Usually established brands doing $1M+ a year in sales. Smaller brands are consid
 
 ### Does Epic work with direct selling brands?
 
-Yes. Under the Distributor Price Advantage, Epic prices its marketplace listings above suggested retail, so Epic's own listings don't undercut distributors.
+Yes. Where applicable, Epic prices its own offers at or above the brand's MAP, so its listings don't undercut distributors.
 
 ### Can a brand use Epic for just one service?
 
