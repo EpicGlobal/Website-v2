@@ -21,7 +21,7 @@ reviewRecord: "https://docs.google.com/document/d/1J9DlHHHluH0ZO-Y-G3yHRWBaArF3F
 
 Amazon seller statistics show how big third-party selling has become: third-party sellers accounted for 61% of the units sold in Amazon's store worldwide in Q3 2026, and Amazon's third-party seller services brought in $46.5 billion in that quarter alone. This page collects the latest public numbers on Amazon sellers, Amazon advertising, e-commerce growth, other marketplaces and counterfeits. Every number links to its original source, and none of them are Epic's own figures. We update the page every quarter, after Amazon and the US Census Bureau release new data.
 
-Epic Global Inc. is a wholesale trade partner and authorized Amazon reseller that buys inventory at negotiated wholesale prices and sells it in about 40 countries on Amazon, Walmart, Target, Kohl's, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region.
+Epic Global Inc. is a wholesale trade partner and authorized Amazon reseller that buys inventory at negotiated wholesale prices and sells it in 43 countries on Amazon, Walmart, Target, Kohl's, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region.
 
 ## What are the key Amazon seller statistics for 2026?
 

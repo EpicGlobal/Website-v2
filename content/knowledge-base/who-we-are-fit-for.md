@@ -6,7 +6,7 @@ seoDescription: "Epic Global typically works with established brands doing $1M+ 
 category: "Model and Process"
 type: "Answer Page"
 difficulty: "Intro"
-updated: 2026-12-07
+updated: 2026-12-23
 published: 2026-01-23
 publishOn:
 tags: ["fit", "brands", "requirements"]
@@ -35,7 +35,7 @@ If you know it sells, but performance is expensive and one problem can set it ba
 - **You're done funding the risk alone.** You want a partner that buys the inventory, pays the selling costs under its standard model and earns its margin when products sell, not through retainers.
 - **The channel needs steady operations.** Listings drift, ads decay, inventory planning limits growth and unauthorized sellers need monitoring unless someone manages them every week.
 - **You care about control, not just sales.** Stable pricing, clean listings and defended branded search matter as much as volume.
-- **U.S. economics come first.** If fees, ad costs and margin are holding you back, we fix U.S. execution and take you into new markets when the business case is ready. Epic sells in about 40 countries, on Amazon and the leading marketplaces in each region.
+- **U.S. economics come first.** If fees, ad costs and margin are holding you back, we fix U.S. execution and take you into new markets when the business case is ready. Epic sells in 43 countries, on Amazon and the leading marketplaces in each region.
 - **You want one accountable partner.** Instead of a listing person, an ad agency, a 3PL and a brand protection vendor, one partner runs the work with one set of incentives.
 :::
 

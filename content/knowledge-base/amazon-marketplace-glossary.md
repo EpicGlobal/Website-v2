@@ -14,7 +14,7 @@ order: 29
 status: review
 ---
 
-This Amazon seller glossary defines the Amazon, Walmart, TikTok Shop and wholesale terms brand owners run into when they sell through online marketplaces, in one or two plain sentences each. Where it matters, we also say how Epic Global Inc. handles that term in practice. Epic is a wholesale trade partner and authorized Amazon reseller that buys inventory at negotiated wholesale prices and sells it in about 40 countries on Amazon, Walmart, Target, Kohl's, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region.
+This Amazon seller glossary defines the Amazon, Walmart, TikTok Shop and wholesale terms brand owners run into when they sell through online marketplaces, in one or two plain sentences each. Where it matters, we also say how Epic Global Inc. handles that term in practice. Epic is a wholesale trade partner and authorized Amazon reseller that buys inventory at negotiated wholesale prices and sells it in 43 countries on Amazon, Walmart, Target, Kohl's, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region.
 
 ## What are the key terms in an Amazon seller glossary?
 
@@ -134,7 +134,7 @@ MAP is the lowest price a brand allows resellers to advertise for its products, 
 
 ::term[Marketplace Operator]
 
-A marketplace operator is a company that runs the day-to-day selling on online marketplaces: listings, pricing, advertising, inventory and customer service. The term describes what a company does, not how it is paid, so an operator can be a seller that owns the inventory or a service provider. Epic is a marketplace operator that owns the inventory it sells, in about 40 countries on Amazon, Walmart, Target, Kohl's, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region.
+A marketplace operator is a company that runs the day-to-day selling on online marketplaces: listings, pricing, advertising, inventory and customer service. The term describes what a company does, not how it is paid, so an operator can be a seller that owns the inventory or a service provider. Epic is a marketplace operator that owns the inventory it sells, in 43 countries on Amazon, Walmart, Target, Kohl's, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region.
 
 ::term[Multichannel Fulfillment (MCF)]
 

@@ -15,7 +15,7 @@ export const FAQS: Faq[] = [
   {
     question: "What is Epic Global Inc.?",
     answer:
-      "Epic Global Inc. is a wholesale trade partner, meaning an authorized Amazon reseller that buys inventory from established brands at a negotiated wholesale price and sells it as a 3P seller. Under our standard model, we pay for advertising, marketplace fees and fulfillment. Amazon is our main marketplace, and Epic sells in about 40 countries.",
+      "Epic Global Inc. is a wholesale trade partner, meaning an authorized Amazon reseller that buys inventory from established brands at a negotiated wholesale price and sells it as a 3P seller. Under our standard model, we pay for advertising, marketplace fees and fulfillment. Amazon is our main marketplace, and Epic sells in 43 countries.",
     learnMore: 'what-is-epic-global-inc',
   },
   {
@@ -38,7 +38,7 @@ export const FAQS: Faq[] = [
   {
     question: 'Which marketplaces do you operate on?',
     answer:
-      'Amazon is our main marketplace: we have been building partnerships on Amazon since 2015, including Amazon US, CA, EU and other regions. Epic sells in about 40 countries on Amazon, Walmart, Target, Kohl\'s, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, Shopee and Lazada in Southeast Asia, and JD and Tmall in China. We prioritize marketplaces based on your brand\'s category fit and regional opportunity. During assessment, we\'ll map which platforms make sense for your catalog.',
+      'Amazon is our main marketplace: we have been building partnerships on Amazon since 2015, including Amazon US, CA, EU and other regions. Epic sells in 43 countries on Amazon, Walmart, Target, Kohl\'s, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, Shopee and Lazada in Southeast Asia, and JD and Tmall in China. We prioritize marketplaces based on your brand\'s category fit and regional opportunity. During assessment, we\'ll map which platforms make sense for your catalog.',
   },
   {
     question: "Do you run Shopify stores as well as Amazon?",

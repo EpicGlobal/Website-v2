@@ -84,7 +84,7 @@ export function About() {
     { label: 'Building partnerships on Amazon since', value: '2015', icon: Flag },
     { label: 'Marketplaces we sell on', value: String(MARKETPLACE_COUNT), icon: Store },
     { label: 'Headquarters', value: 'Lindon, Utah', icon: MapPin },
-    // Dec 18 2026 (Brex): "~40" here and on the map, because countries are added all the time.
+    // Dec 23 2026 (Brex): the exact map count, here and on the map.
     { label: 'Countries in our marketplace reach', value: COUNTRY_LABEL, icon: Globe2 },
   ];
 

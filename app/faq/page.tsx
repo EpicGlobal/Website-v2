@@ -6,7 +6,7 @@ import { createPageMetadata } from '@/site/site-config';
 export const metadata = createPageMetadata({
   title: 'Wholesale Trade Partner FAQ',
   description:
-    "Epic's wholesale model explained: 1P vs 3P on Amazon, who pays ads and fees, our warehouse, unauthorized sellers and where we sell in about 40 countries.",
+    "Epic's wholesale model explained: 1P vs 3P on Amazon, who pays ads and fees, our warehouse, unauthorized sellers and where we sell in 43 countries.",
   path: '/faq',
   keywords: ['faq', 'wholesale trade partner faq', 'Amazon 1P vs 3P'],
 });

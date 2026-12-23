@@ -71,7 +71,7 @@ Our marketplace team runs the work week over week: listings, ads, inventory and 
 ::::
 
 ::::step{number="04" title="Scale" note="Replicate Across Regions (timeline set per marketplace)"}
-Once a market is working, we bring the same process to new marketplaces and regions. Epic sells in about 40 countries, on Amazon and the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, Shopee and Lazada in Southeast Asia, and JD and Tmall in China. Launch timing depends on registration, compliance, product assets, inventory and marketplace setup.
+Once a market is working, we bring the same process to new marketplaces and regions. Epic sells in 43 countries, on Amazon and the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, Shopee and Lazada in Southeast Asia, and JD and Tmall in China. Launch timing depends on registration, compliance, product assets, inventory and marketplace setup.
 
 #### Key Activities
 

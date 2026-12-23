@@ -94,7 +94,7 @@ Amazon doesn't enforce MAP, and Epic doesn't control other sellers' prices. Epic
 
 Epic's model has four parts: Buy, Sell, Advertise and Protect. We buy the inventory at negotiated wholesale prices, sell it as a 3P seller, fund the marketplace advertising, selling fees and fulfillment under our standard model, and protect the brand through the Brand Protection Command Center within the limits above. Brands get a shared dashboard from day one, monthly reports and quarterly business reviews. [How our model works](/knowledge-base/how-our-model-works) explains each step.
 
-Amazon is our main marketplace, and Epic has been selling on Amazon since 2015. Epic sells in about 40 countries on Amazon, Walmart, Target, Kohl's, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region. Which marketplaces Epic runs, and how orders are fulfilled, differ by country.
+Amazon is our main marketplace, and Epic has been selling on Amazon since 2015. Epic sells in 43 countries on Amazon, Walmart, Target, Kohl's, TikTok Shop and Facebook Marketplace, and on the leading marketplaces in each region. Which marketplaces Epic runs, and how orders are fulfilled, differ by country.
 
 ## Which brands is Epic a fit for?
 

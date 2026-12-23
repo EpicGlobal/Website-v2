@@ -330,14 +330,14 @@ export const MARKETPLACE_PLATFORMS = [...new Set(countryData.flatMap((c) => c.ma
  */
 export const MARKETPLACE_COUNT = MARKETPLACE_PLATFORMS.filter((name) => name !== 'Shopify').length;
 
-// Dec 4 2026 (Darren Q5): public copy says "about 40 countries" (COUNTRY_COUNT is the literal map list).
 // Dec 7 2026 (Brex, operations OK): Target and Kohl's are live and named. Macy's, Nordstrom and Lowe's stay unnamed.
 
 /** Countries Epic sells in (the map list). */
 export const COUNTRY_COUNT = countryData.length;
 
 /**
- * What the site shows for countries (Dec 18 2026, Brex): "~40" everywhere, the map included, because countries are added
- * all the time and an exact count goes stale. Matches the public copy "about 40 countries".
+ * What the site shows for countries (Dec 23 2026, Brex): the exact count of the map list, so the number and the list
+ * always match. The written copy says "43 countries" (faqs.ts, SkimSections, llms.txt, articles): when a country is
+ * added to the map, change those too; the content test fails until they agree.
  */
-export const COUNTRY_LABEL = '~40';
+export const COUNTRY_LABEL = String(COUNTRY_COUNT);

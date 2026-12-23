@@ -18,7 +18,7 @@ status: live-unreviewed
 
 ## How does Epic's wholesale trade partner model work?
 
-Epic Global Inc. is an Amazon wholesale trade partner and authorized reseller that buys your inventory. We buy a brand's inventory at agreed wholesale prices and pay on agreed terms, then run the marketplace business in four parts: Buy, Sell, Advertise, Protect. We sell on Amazon first, plus Walmart, Target, Kohl's, TikTok Shop, Facebook Marketplace and the leading marketplaces in about 40 countries. Under our standard model, we pay the advertising, marketplace fees and fulfillment for the stock we own. Where applicable, we price our offers at or above your MAP.
+Epic Global Inc. is an Amazon wholesale trade partner and authorized reseller that buys your inventory. We buy a brand's inventory at agreed wholesale prices and pay on agreed terms, then run the marketplace business in four parts: Buy, Sell, Advertise, Protect. We sell on Amazon first, plus Walmart, Target, Kohl's, TikTok Shop, Facebook Marketplace and the leading marketplaces in 43 countries. Under our standard model, we pay the advertising, marketplace fees and fulfillment for the stock we own. Where applicable, we price our offers at or above your MAP.
 
 The brand keeps its business, trademarks and Brand Registry, and is paid on the wholesale terms in its contract. This article explains the economics behind the model: who pays which costs, why that changes incentives, and what to check when you compare partners. For a short overview, see [our model](/our-model).
 
@@ -92,7 +92,7 @@ The [Sutera case study](/case-studies/sutera-amazon-fees-conversion-brand-defens
 
 ## Does the same model work outside the U.S.?
 
-Yes. Epic extends the same Buy, Sell, Advertise, Protect framework to international marketplaces through its teams and systems, so a brand doesn't rebuild its setup for each new market. Epic sells in about 40 countries, on Amazon and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, Shopee and Lazada in Southeast Asia, and JD and Tmall in China.
+Yes. Epic extends the same Buy, Sell, Advertise, Protect framework to international marketplaces through its teams and systems, so a brand doesn't rebuild its setup for each new market. Epic sells in 43 countries, on Amazon and on the leading marketplaces in each region, such as Mercado Libre in Latin America, Rakuten in Japan, Coupang in South Korea, Shopee and Lazada in Southeast Asia, and JD and Tmall in China.
 
 ## Which brands is this model built for?
 
@@ -119,7 +119,7 @@ No. The brand keeps its business, trademarks and Brand Registry.
 
 ### Does Epic sell outside the U.S.?
 
-Yes. Epic sells in about 40 countries on Amazon and the leading marketplaces in each region.
+Yes. Epic sells in 43 countries on Amazon and the leading marketplaces in each region.
 
 ### Can a brand use Epic only for fulfillment?
 

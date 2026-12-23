@@ -28,7 +28,7 @@ function common(countries: readonly Market[]) {
 
 const Title = ({ data }: { data: readonly Market[] }) => (
   <h3 className={`mt-8 mb-5 text-lg font-semibold ${HEAD}`}>
-    About 40 countries and {MARKETPLACE_COUNT} marketplaces
+    {data.length} countries and {MARKETPLACE_COUNT} marketplaces
   </h3>
 );
 

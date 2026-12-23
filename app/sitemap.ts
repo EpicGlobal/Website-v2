@@ -10,14 +10,14 @@ const NOV17 = '2026-11-17'; // wording, rating and 1P/3P updates
 const NOV19 = '2026-11-19'; // Our Model copy, negotiated price, audit fixes
 const LAUNCH = '2026-12-14'; // Dec 14 launch: Contact us buttons, final-check copy fixes, new hero description
 const staticRoutes = [
-  { path: '/', priority: 1, updated: '2026-12-22' }, // brand strip, map, link to brand protection and analytics
-  { path: '/about', priority: 0.9, updated: '2026-12-18' }, // founded 2014, on Amazon since 2015, ~40 countries
+  { path: '/', priority: 1, updated: '2026-12-23' }, // brand strip, map, link to brand protection and analytics
+  { path: '/about', priority: 0.9, updated: '2026-12-23' }, // 43 countries, the exact map list
   { path: '/our-model', priority: 0.9, updated: '2026-12-22' }, // link to brand protection and analytics
   { path: '/intelligence', priority: 0.8, updated: '2026-12-22' }, // brand protection steps and reporting added
   { path: '/case-studies', priority: 0.8, updated: LAUNCH },
   // /knowledge-base gets the newest published article's date in sitemap() below.
   { path: '/knowledge-base', priority: 0.8, updated: LAUNCH },
-  { path: '/faq', priority: 0.7, updated: '2026-12-22' }, // seven new answers (Dec 16 and 22)
+  { path: '/faq', priority: 0.7, updated: '2026-12-23' }, // seven new answers (Dec 16 and 22)
   { path: '/contact', priority: 0.6, updated: '2026-12-03' }, // new Contact page with the HubSpot form
   { path: '/privacy', priority: 0.4, updated: RELEASE },
   { path: '/terms', priority: 0.4, updated: RELEASE },

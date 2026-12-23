@@ -62,7 +62,7 @@ export const generatedArticles: KnowledgeArticle[] = [
     "category": "Model and Process",
     "type": "Answer Page",
     "difficulty": "Intro",
-    "lastUpdated": "December 7, 2026",
+    "lastUpdated": "December 23, 2026",
     "published": "2026-01-23",
     "tags": [
       "fit",

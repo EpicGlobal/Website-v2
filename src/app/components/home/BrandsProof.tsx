@@ -12,7 +12,7 @@ import { CountUp } from '@/app/components/scroll/ScrollEffects';
 import { TrustLogosMarquee, type MarqueeBrand } from '@/app/components/TrustLogosMarquee';
 import { ACCENT, BODY, H2, HEAD, LEAD } from '@/app/components/story/tokens';
 import { CARD } from './homeStyles';
-import { MARKETPLACE_COUNT } from '@/app/data/markets';
+import { COUNTRY_COUNT, MARKETPLACE_COUNT } from '@/app/data/markets';
 
 type Brand = MarqueeBrand;
 
@@ -36,7 +36,7 @@ const STATS: Stat[] = [
     icon: Layers,
   },
   {
-    value: <CountUp value={40} prefix="~" />, // Darren Q5: "about 40 countries"
+    value: <CountUp value={COUNTRY_COUNT} />,
     word: 'Countries',
     line: 'your brand can reach through us',
     icon: Globe2,

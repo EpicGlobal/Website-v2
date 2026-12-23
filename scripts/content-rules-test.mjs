@@ -3,6 +3,8 @@
  * writing that must still pass (so the rules don't block legitimate articles).
  */
 import assert from 'node:assert/strict';
+import { execSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import { dollarAmounts, scanContent } from './content-rules.mjs';
 
 const mustBlock = [
@@ -48,7 +50,7 @@ const mustPass = [
   'We work with brands doing $1M+ a year.',
   'Under Epic’s offer, brand net revenue per unit is 159% higher than under 1P.',
   'A 4.9/5 rating from 9,600+ ratings on Amazon US.',
-  '50+ brands, about 40 countries and 12 marketplaces.',
+  '50+ brands, 43 countries and 16 marketplaces.',
   // Ordinary marketplace teaching.
   'Amazon’s referral fee is typically 8-15% of the sale price.',
   'An FBA fulfillment fee of $3.22 per unit adds up.',
@@ -71,5 +73,12 @@ const wrongly = mustPass.map((s) => [s, scanContent(s)]).filter(([, p]) => p.len
 assert.deepEqual(missed, [], `should be blocked:\n  ${missed.join('\n  ')}`);
 assert.deepEqual(wrongly, [], `should pass:\n  ${wrongly.map(([s, p]) => `${s}  ->  ${p.join('; ')}`).join('\n  ')}`);
 assert.deepEqual(dollarAmounts('cost $1,250.50 and ＄ 9'), ['$1,250.50', '$ 9'], 'full-width dollar signs count too');
+
+// The written country count must match the list on the About map (Dec 23 2026: exact number everywhere).
+const mapCount = (readFileSync('src/app/data/markets.ts', 'utf8').match(/^\s*country: '|\{ country: '/gm) ?? []).length;
+const ourReach = /\b(?:sells?|marketplaces|and more)\b[^.\n]{0,160}?\bin (?:about |over |more than |~)?(\d+)\+? countries/gi;
+const files = execSync('git ls-files src app content', { encoding: 'utf8' }).trim().split(/\r?\n/).filter((p) => /\.(tsx?|md|txt)$/.test(p));
+const stale = files.flatMap((p) => [...readFileSync(p, 'utf8').matchAll(ourReach)].filter((m) => Number(m[1]) !== mapCount).map((m) => `${p}: ${m[0].slice(-60)}`));
+assert.deepEqual(stale, [], `the About map lists ${mapCount} countries, but the site also says:\n  ${stale.join('\n  ')}`);
 
 console.log(`Content rule tests passed: ${mustBlock.length} confidential or competitor sentences are blocked, ${mustPass.length} ordinary sentences pass.`);
