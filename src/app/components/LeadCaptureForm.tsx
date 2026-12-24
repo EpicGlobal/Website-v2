@@ -488,7 +488,7 @@ export function LeadCaptureForm({
         </label>
       </div>
       <label className={`flex items-start gap-3 text-sm leading-5 ${dark ? 'text-slate-300' : 'text-slate-700'}`}>
-        <input className="mt-1 h-4 w-4 rounded border-slate-300 accent-[var(--pop)]" name="privacyAcknowledged" type="checkbox" required />
+        <input className="mt-1 h-4 w-4 shrink-0 rounded border-slate-300 accent-[var(--pop)] user-invalid:outline-solid user-invalid:outline-3 user-invalid:outline-offset-3 user-invalid:outline-[var(--pop)]" name="privacyAcknowledged" type="checkbox" required />
         <span>
           I acknowledge Epic Global&apos;s <a className={`font-medium underline ${dark ? 'text-[var(--pop)]' : 'text-cyan-700'}`} href="/privacy" target="_blank" rel="noreferrer">Privacy Policy</a> and agree that my information may be used to respond to this request.
         </span>
