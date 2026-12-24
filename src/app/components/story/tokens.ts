@@ -37,8 +37,8 @@ export const INNER = 'max-w-5xl mx-auto';
 /** The one main button style (pop color). */
 export const POP_BUTTON =
   'inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-lg bg-[var(--pop)] text-[var(--on-pop)] font-semibold hover:bg-[var(--pop-hover)] transition-colors shadow-lg shadow-black/20 text-base';
-/** Secondary button: outlined, same size. */
-export const QUIET_BUTTON = `inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-lg border font-semibold transition-colors text-base ${RULE} ${HEAD} hover:bg-white/10 orange:hover:bg-[#101828]/5 light:hover:bg-gray-100 leaf:hover:bg-white/50 water:hover:bg-white/50 soft-dark:hover:bg-white/50`;
+/** Secondary button: outlined, same size. Turns Epic green on hover on every page (Brex, Dec 24 2026). */
+export const QUIET_BUTTON = `inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-lg border font-semibold transition-colors text-base ${RULE} ${HEAD} hover:!border-[var(--pop)] hover:!bg-[var(--pop)] hover:!text-[var(--on-pop)] focus-visible:!border-[var(--pop)]`;
 
 /**
  * Hover for every card that is a link (and only those, so a lift always means "you can click this"): it lifts and

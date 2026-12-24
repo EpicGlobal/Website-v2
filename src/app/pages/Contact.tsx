@@ -16,10 +16,6 @@ import { siteConfig } from '@/site/site-config';
  * email. No calendar booking: Shane's Aug 14 request to drop "Book a Call" still stands.
  */
 
-// Dec 3 2026 (Brex): the two buttons turn Epic green on hover.
-const GREEN_HOVER =
-  'transition-colors hover:!border-[var(--pop)] hover:!bg-[var(--pop)] hover:!text-[var(--on-pop)] focus-visible:!border-[var(--pop)]';
-
 export function Contact() {
   return (
     <div className={PAGE_BG}>
@@ -46,11 +42,11 @@ export function Contact() {
               </p>
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <Link href="/our-model" className={`${QUIET_BUTTON} ${GREEN_HOVER}`}>
+                <Link href="/our-model" className={QUIET_BUTTON}>
                   How the wholesale model works
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
-                <Link href="/case-studies" className={`${QUIET_BUTTON} ${GREEN_HOVER}`}>
+                <Link href="/case-studies" className={QUIET_BUTTON}>
                   Read the case studies
                 </Link>
               </div>
