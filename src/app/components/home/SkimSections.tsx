@@ -311,9 +311,9 @@ export function HomeFaq({ links = {} }: { links?: Record<string, FaqLink> }) {
       <div className={`divide-y rounded-2xl border ${RULE} [&>details]:border-inherit`}>
         {HOME_FAQ.map((f) => (
           <details key={f.q} className="group px-5 sm:px-6">
-            <summary className={`flex cursor-pointer list-none items-center justify-between gap-6 py-5 font-semibold [&::-webkit-details-marker]:hidden ${HEAD}`}>
+            <summary className={`group/row flex cursor-pointer list-none items-center justify-between gap-6 py-5 font-semibold [&::-webkit-details-marker]:hidden ${HEAD}`}>
               <h3 className="text-base sm:text-lg">{f.q}</h3>
-              <span aria-hidden="true" className={`text-2xl leading-none transition-transform group-open:rotate-45 ${ACCENT}`}>+</span>
+              <span aria-hidden="true" className={`text-2xl leading-none transition-transform duration-300 motion-reduce:transition-none group-open:rotate-[135deg] group-hover/row:rotate-[135deg] ${ACCENT}`}>+</span>
             </summary>
             <p className={`pb-5 -mt-1 max-w-3xl leading-relaxed ${BODY}`}>{f.a}</p>
             {f.learnMore && links[f.learnMore] && (

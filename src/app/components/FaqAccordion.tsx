@@ -31,7 +31,7 @@ export function FaqAccordion({
       {faqs.map((faq) => (
         <AccordionItem key={faqSlug(faq.question)} id={faqSlug(faq.question)} value={faqSlug(faq.question)} className={`scroll-mt-28 border-b last:border-b ${RULE}`}>
           <AccordionTrigger
-            className={`py-6 text-lg sm:text-xl font-semibold leading-snug hover:no-underline underline-offset-4 decoration-1 focus-visible:ring-0 focus-visible:underline [&:hover>span]:underline ${HEAD} [&>svg]:size-5 [&>svg]:translate-y-1 [&>svg]:text-[var(--pop)] orange:[&>svg]:text-orange-800`}
+            className={`py-6 text-lg sm:text-xl font-semibold leading-snug hover:no-underline underline-offset-4 decoration-1 focus-visible:ring-0 focus-visible:underline [&:hover>span]:underline ${HEAD} [&>svg]:size-5 [&>svg]:duration-300 motion-reduce:[&>svg]:transition-none hover:[&>svg]:rotate-[135deg] [&[data-state=open]>svg]:rotate-[135deg] [&>svg]:translate-y-1 [&>svg]:text-[var(--pop)] orange:[&>svg]:text-orange-800`}
           >
             <span>{faq.question}</span>
           </AccordionTrigger>
