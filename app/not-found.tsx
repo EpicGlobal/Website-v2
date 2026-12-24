@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const WAYS_IN = [
   { href: '/', label: 'Home', note: 'Start from the top' },
   { href: '/our-model', label: 'Our Model', note: 'How the wholesale model works' },
-  { href: '/intelligence', label: 'AI Intelligence', note: 'Data, forecasting and reporting' },
+  { href: '/intelligence', label: 'Intelligence', note: 'Data, forecasting and reporting' },
   { href: '/case-studies', label: 'Case Studies', note: 'Results from real brands' },
   { href: '/knowledge-base', label: 'Knowledge Base', note: 'Guides and checklists' },
   { href: '/faq', label: 'FAQ', note: 'Common questions' },

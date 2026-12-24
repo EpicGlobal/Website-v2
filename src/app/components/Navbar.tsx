@@ -39,7 +39,7 @@ export function Navbar() {
     { to: '/', label: 'Home' },
     { to: '/about', label: 'About' },
     { to: '/our-model', label: 'Our Model' },
-    { to: '/intelligence', label: 'AI Intelligence' },
+    { to: '/intelligence', label: 'Intelligence' },
     { to: '/case-studies', label: 'Case Studies' },
     { to: '/knowledge-base', label: 'Knowledge Base' },
   ];

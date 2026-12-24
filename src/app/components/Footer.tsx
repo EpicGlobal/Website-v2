@@ -61,7 +61,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/intelligence" className="text-sm text-gray-200 hover:text-[var(--pop)] leaf:text-gray-100 leaf:hover:text-sky-200 transition-colors">
-                  AI Intelligence
+                  Intelligence
                 </Link>
               </li>
               <li>

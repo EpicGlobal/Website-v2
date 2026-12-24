@@ -185,7 +185,7 @@ export function Intelligence() {
         },
       })} />
 
-      <ChapterRail chapters={CHAPTERS} label="AI Intelligence page chapters" />
+      <ChapterRail chapters={CHAPTERS} label="Intelligence page chapters" />
 
       {/* 01 The claim, answer first, beside an illustration of what the system does day to day. */}
       <section id="intelligence-layer" data-chapter className="scroll-mt-20 pt-32 pb-16 px-4 sm:px-6 lg:px-8">
