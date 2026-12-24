@@ -17,4 +17,14 @@ export const AUTHOR_BIOS: Record<string, AuthorBio> = {
     jobTitle: 'Chief Operating Officer',
     bio: 'Darren Jensen is Chief Operating Officer of Epic Global Inc. He has spent more than 30 years as an executive in direct selling, serving as CEO, president, COO and chief sales officer. At Epic he oversees supply chain, warehousing, brand protection and international operations across North America, Europe and Asia Pacific, and he leads Univera Brands, Epic’s in-house brands division.',
   },
+  // Placeholder (Brex, Dec 24 2026): title from the org chart. Gary still has to OK it before it goes live.
+  'Gary Hasson': {
+    jobTitle: 'VP, Brand Partnerships & Development',
+    bio: 'Gary Hasson is Vice President of Brand Partnerships and Development at Epic Global Inc. Gary leads Epic’s work with its brand partners and the brand managers who support them, from onboarding through ongoing growth on Amazon and other marketplaces.',
+  },
+  // Brex asked for a short one (Dec 24 2026).
+  'Brexton Hansen': {
+    jobTitle: 'Administrative Assistant',
+    bio: 'Brexton Hansen is the Administrative Assistant at Epic Global Inc. and helps with AI visibility: how Epic shows up when brands ask ChatGPT or Google for help selling on Amazon.',
+  },
 };
