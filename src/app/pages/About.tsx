@@ -167,7 +167,7 @@ export function About() {
                 href={siteConfig.founderLinkedIn}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`mt-4 inline-flex items-center gap-2 text-sm font-medium underline underline-offset-4 decoration-1 hover:decoration-2 ${BODY}`}
+                className={`mt-4 inline-flex items-center gap-2 text-sm font-medium link-line link-line-on ${BODY}`}
               >
                 <Linkedin className="w-4 h-4" aria-hidden="true" />
                 Glen on LinkedIn

@@ -27,7 +27,7 @@ export function QuickAnswers({ questions, id, previews }: { questions: string[];
     <div aria-labelledby={id} className="mb-14">
       <div className="flex flex-wrap items-baseline justify-between gap-3 mb-5">
         <h3 id={id} className={`text-xs font-bold uppercase tracking-[0.16em] ${MUTED}`}>Quick answers</h3>
-        <Link href="/faq" className={`text-sm font-medium underline underline-offset-4 ${ACCENT}`}>
+        <Link href="/faq" className={`text-sm font-medium link-line link-line-on ${ACCENT}`}>
           See all questions
         </Link>
       </div>

@@ -31,9 +31,11 @@ export function FaqAccordion({
       {faqs.map((faq) => (
         <AccordionItem key={faqSlug(faq.question)} id={faqSlug(faq.question)} value={faqSlug(faq.question)} className={`scroll-mt-28 border-b last:border-b ${RULE}`}>
           <AccordionTrigger
-            className={`py-6 text-lg sm:text-xl font-semibold leading-snug hover:no-underline underline-offset-4 decoration-1 focus-visible:ring-0 focus-visible:underline [&:hover>span]:underline ${HEAD} [&>svg]:size-5 [&>svg]:duration-300 motion-reduce:[&>svg]:transition-none hover:[&>svg]:rotate-[135deg] [&[data-state=open]>svg]:rotate-[135deg] [&>svg]:translate-y-1 [&>svg]:text-[var(--pop)] orange:[&>svg]:text-orange-800`}
+            className={`py-6 text-lg sm:text-xl font-semibold leading-snug hover:no-underline focus-visible:ring-0 ${HEAD} [&>svg]:size-5 [&>svg]:duration-300 motion-reduce:[&>svg]:transition-none hover:[&>svg]:rotate-[135deg] [&[data-state=open]>svg]:rotate-[135deg] [&>svg]:translate-y-1 [&>svg]:text-[var(--pop)] orange:[&>svg]:text-orange-800`}
           >
-            <span>{faq.question}</span>
+            <span>
+              <span className="link-line">{faq.question}</span>
+            </span>
           </AccordionTrigger>
           <AccordionContent forceMount className={`${MEASURE} text-base sm:text-[1.0625rem] leading-relaxed pb-6 ${BODY}`}>
             {faq.answer}
@@ -41,11 +43,11 @@ export function FaqAccordion({
               <span className="flex flex-wrap gap-x-6 gap-y-2 mt-3">
                 {faq.sources.map((s) =>
                   s.href.startsWith('/') ? (
-                    <Link key={s.href} href={s.href} className="font-medium underline underline-offset-4">
+                    <Link key={s.href} href={s.href} className="font-medium link-line link-line-on">
                       {s.label}
                     </Link>
                   ) : (
-                    <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" className="font-medium underline underline-offset-4">
+                    <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" className="font-medium link-line link-line-on">
                       {s.label}
                       <span className="sr-only"> (opens in a new tab)</span>
                     </a>
@@ -55,7 +57,7 @@ export function FaqAccordion({
             )}
             {faq.learnMore && links[faq.learnMore] && (
               <span className="block mt-3">
-                <Link href={links[faq.learnMore].href} className="font-medium underline underline-offset-4">
+                <Link href={links[faq.learnMore].href} className="font-medium link-line link-line-on">
                   Learn more: {links[faq.learnMore].title}
                 </Link>
               </span>

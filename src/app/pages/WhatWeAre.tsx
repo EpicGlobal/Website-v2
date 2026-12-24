@@ -144,12 +144,12 @@ export function WhatWeAre() {
               <p className={`${LEAD} mb-8`}>
                 Epic Global purchases inventory from established consumer brands and manages authorized marketplace sales across Amazon, Walmart and international markets. We fund advertising, selling fees and fulfillment for the inventory we buy. Brands retain ownership of their businesses and trademarks.
               </p>
-              <a href="#how-it-works" className={`text-base font-semibold underline-offset-4 hover:underline ${HEAD}`}>
+              <a href="#how-it-works" className={`text-base font-semibold link-line ${HEAD}`}>
                 How it works &darr;
               </a>
               <p className={`mt-4 text-sm ${MUTED}`}>
                 Want the economics in detail? Read{' '}
-                <Link href="/knowledge-base/how-our-model-works" className={`font-semibold underline underline-offset-4 ${HEAD}`}>
+                <Link href="/knowledge-base/how-our-model-works" className={`font-semibold link-line link-line-on ${HEAD}`}>
                   who pays which costs in our model
                 </Link>
                 .
@@ -236,7 +236,7 @@ export function WhatWeAre() {
               ))}
             </ul>
           </div>
-          <Link href="/intelligence" className={`mt-6 inline-block text-sm font-semibold underline-offset-4 hover:underline ${ACCENT}`}>
+          <Link href="/intelligence" className={`mt-6 inline-block text-sm font-semibold link-line ${ACCENT}`}>
             See how Epic runs brand protection and analytics →
           </Link>
         </div>

@@ -600,3 +600,39 @@ html::-webkit-scrollbar-thumb { background: var(--pop); border-radius: 9999px; b
     opacity: 0;
   }
 }
+
+/* Text links: a green line draws in from left to right on hover or keyboard focus (Brex, Dec 24 2026).
+   link-line-on keeps a thin line at rest, for links inside text. A link or button also draws the line of a
+   .link-line inside it, so cards and FAQ rows underline their title. */
+.link-line {
+  --line-rest: transparent;
+  padding-bottom: 3px;
+  background-image: linear-gradient(var(--pop), var(--pop)), linear-gradient(var(--line-rest), var(--line-rest));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 2px, 100% 1px;
+  transition: background-size 0.45s ease-out;
+}
+.link-line-on {
+  --line-rest: color-mix(in srgb, currentColor 55%, transparent);
+}
+:is(a, button):focus-visible .link-line,
+.link-line:focus-visible {
+  background-size: 100% 2px, 100% 1px;
+}
+@media (hover: hover) {
+  :is(a, button):hover .link-line,
+  .link-line:hover {
+    background-size: 100% 2px, 100% 1px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .link-line {
+    transition: none;
+  }
+}
+@media (forced-colors: active) {
+  .link-line-on {
+    text-decoration: underline;
+  }
+}

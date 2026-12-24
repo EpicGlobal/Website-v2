@@ -76,7 +76,7 @@ export function KnowledgeArticle({ article, related: relatedArticles, body, inRe
         <div className={INNER}>
           <Link
             href="/knowledge-base"
-            className={`inline-flex items-center gap-2 text-sm font-medium mb-8 underline-offset-4 decoration-1 hover:underline ${BODY}`}
+            className={`inline-flex items-center gap-2 text-sm font-medium mb-8 link-line ${BODY}`}
           >
             <ArrowLeft className="w-4 h-4" aria-hidden="true" />
             Back to Knowledge Base
@@ -86,13 +86,13 @@ export function KnowledgeArticle({ article, related: relatedArticles, body, inRe
           <nav aria-label="Breadcrumb" className={`text-sm mb-6 ${MUTED}`}>
             <ol className="flex flex-wrap items-center gap-2">
               <li>
-                <Link href="/" className="underline-offset-4 decoration-1 hover:underline">
+                <Link href="/" className="link-line">
                   Home
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
               <li>
-                <Link href="/knowledge-base" className="underline-offset-4 decoration-1 hover:underline">
+                <Link href="/knowledge-base" className="link-line">
                   Knowledge Base
                 </Link>
               </li>
@@ -142,13 +142,13 @@ export function KnowledgeArticle({ article, related: relatedArticles, body, inRe
                 href={article.downloadUrl}
                 fileName={article.title}
                 fileType="template"
-                className={`flex items-center gap-2 font-semibold underline-offset-4 decoration-1 hover:underline ${ACCENT}`}
+                className={`flex items-center gap-2 font-semibold link-line ${ACCENT}`}
               >
                 <Download className="w-4 h-4" aria-hidden="true" />
                 <span>Download Template</span>
               </GatedDownloadButton>
             )}
-            <ShareButton url={articleUrl} title={article.title} className="flex items-center gap-2 underline-offset-4 decoration-1 hover:underline" />
+            <ShareButton url={articleUrl} title={article.title} className="flex items-center gap-2 link-line" />
           </div>
         </div>
       </header>

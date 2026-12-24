@@ -210,7 +210,7 @@ export function FitColumns({ compact = false }: { compact?: boolean } = {}) {
           </ul>
         </div>
         <p className="mt-5">
-          <Link href="/our-model#who-its-for" className={`text-sm font-semibold underline-offset-4 hover:underline ${HEAD}`}>
+          <Link href="/our-model#who-its-for" className={`text-sm font-semibold link-line ${HEAD}`}>
             See who we&apos;re a fit for &rarr;
           </Link>
         </p>
@@ -318,7 +318,7 @@ export function HomeFaq({ links = {} }: { links?: Record<string, FaqLink> }) {
             <p className={`pb-5 -mt-1 max-w-3xl leading-relaxed ${BODY}`}>{f.a}</p>
             {f.learnMore && links[f.learnMore] && (
               <p className="-mt-2 pb-5">
-                <Link href={links[f.learnMore].href} className={`text-sm font-semibold ${ACCENT}`}>
+                <Link href={links[f.learnMore].href} className={`link-line text-sm font-semibold ${ACCENT}`}>
                   Learn more: {links[f.learnMore].title} →
                 </Link>
               </p>
@@ -326,7 +326,7 @@ export function HomeFaq({ links = {} }: { links?: Record<string, FaqLink> }) {
           </details>
         ))}
       </div>
-      <Link href="/faq" className={`inline-block mt-5 text-sm font-semibold ${ACCENT}`}>
+      <Link href="/faq" className={`link-line inline-block mt-5 text-sm font-semibold ${ACCENT}`}>
         All questions →
       </Link>
     </div>

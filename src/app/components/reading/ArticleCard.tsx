@@ -20,7 +20,7 @@ export function ArticleCard({ article, showType = true, showDate = true }: { art
         ))}
         {!article.hasContent ? <span className={`font-normal ${MUTED}`}> · Coming Soon</span> : null}
       </p>
-      <h3 className={`text-lg font-semibold leading-snug mb-2 ${HEAD} group-hover:underline underline-offset-4 decoration-1`}>{article.title}</h3>
+      <h3 className={`text-lg font-semibold leading-snug mb-2 ${HEAD}`}><span className="link-line">{article.title}</span></h3>
       <p className={`text-sm leading-relaxed line-clamp-2 ${MUTED}`}>
         {!article.hasContent ? 'Coming Soon - ' : ''}
         {article.summary}

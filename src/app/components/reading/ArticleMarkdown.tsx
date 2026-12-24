@@ -48,7 +48,7 @@ const CLASS = {
   tagline: 'text-cyan-400 font-semibold text-lg mb-4',
   ul: 'list-disc pl-6 space-y-2 text-gray-300 mb-4',
   ol: 'list-decimal pl-6 space-y-2 text-gray-300 mb-4',
-  link: 'text-cyan-400 underline underline-offset-2 hover:text-cyan-300',
+  link: 'text-cyan-400 link-line link-line-on hover:text-cyan-300',
   table: 'bg-gradient-to-br from-cyan-500/5 to-cyan-600/5 backdrop-blur-xl rounded-xl p-6 border border-cyan-500/20 overflow-x-auto mb-4',
 };
 

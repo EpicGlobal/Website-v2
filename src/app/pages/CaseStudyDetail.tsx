@@ -40,9 +40,9 @@ export function CaseStudyDetail({ study }: { study: CaseStudy }) {
         <header className="pt-28 pb-10 px-4 sm:px-6 lg:px-8">
           <div className={INNER}>
             <nav aria-label="Breadcrumb" className={`mb-8 text-sm ${MUTED}`}>
-              <Link href="/" className="underline-offset-4 hover:underline">Home</Link>
+              <Link href="/" className="link-line">Home</Link>
               <span aria-hidden="true"> / </span>
-              <Link href="/case-studies" className="underline-offset-4 hover:underline">Case Studies</Link>
+              <Link href="/case-studies" className="link-line">Case Studies</Link>
               <span aria-hidden="true"> / </span>
               <span aria-current="page">{study.brand}</span>
             </nav>
@@ -194,7 +194,7 @@ export function CaseStudyDetail({ study }: { study: CaseStudy }) {
               <ul className="space-y-3">
                 {study.related.map((r) => (
                   <li key={r.href}>
-                    <Link href={r.href} className={`inline-flex items-center gap-2 font-semibold ${ACCENT} underline-offset-4 hover:underline`}>
+                    <Link href={r.href} className={`inline-flex items-center gap-2 font-semibold ${ACCENT} link-line`}>
                       {r.label}
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
                     </Link>

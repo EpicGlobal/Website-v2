@@ -283,7 +283,7 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles, faq
                 <Link key={tile.title} href={tile.link} className={`${CARD_LINK} flex gap-4 items-start`}>
                   <Icon className={`w-5 h-5 mt-1 shrink-0 ${ACCENT}`} aria-hidden="true" />
                   <div>
-                    <h3 className={`text-lg font-semibold mb-1 ${HEAD} group-hover:underline underline-offset-4 decoration-1`}>{tile.title}</h3>
+                    <h3 className={`text-lg font-semibold mb-1 ${HEAD}`}><span className="link-line">{tile.title}</span></h3>
                     <p className={`text-sm leading-relaxed ${MUTED}`}>{tile.description}</p>
                   </div>
                 </Link>
@@ -298,7 +298,7 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles, faq
             >
               <HelpCircle className={`w-5 h-5 mt-1 shrink-0 ${ACCENT}`} aria-hidden="true" />
               <div>
-                <h3 className={`text-lg font-semibold mb-1 ${HEAD} group-hover:underline underline-offset-4 decoration-1`}>FAQs</h3>
+                <h3 className={`text-lg font-semibold mb-1 ${HEAD}`}><span className="link-line">FAQs</span></h3>
                 <p className={`text-sm leading-relaxed ${MUTED}`}>Every common question about how we work, answered here.</p>
               </div>
             </button>
@@ -329,7 +329,7 @@ export function KnowledgeBase({ initialFilters, articles: knowledgeArticles, faq
                 <h2 className={H2}>Frequently Asked Questions</h2>
                 <div className="flex items-baseline gap-4">
                   <p className={`text-sm shrink-0 ${MUTED}`}>{filteredFaqs.length} questions</p>
-                  <button type="button" onClick={showArticles} className={`text-sm font-medium underline underline-offset-4 ${HEAD}`}>
+                  <button type="button" onClick={showArticles} className={`text-sm font-medium link-line link-line-on ${HEAD}`}>
                     Back to all articles
                   </button>
                 </div>
