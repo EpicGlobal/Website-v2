@@ -285,7 +285,7 @@ export function Intelligence() {
           <p className={`mt-5 flex items-start gap-3 rounded-2xl border border-dashed border-current/20 px-5 py-4 ${BODY}`}>
             <UserRound aria-hidden="true" className={`w-5 h-5 shrink-0 mt-0.5 ${ACCENT}`} />
             <span>
-              <strong className={`font-semibold ${HEAD}`}>Technology informs.</strong> Epic&apos;s team executes.
+              <strong className={`font-semibold ${HEAD}`}>Artificial intelligence</strong> helps us analyze data, improve ads and run reports. Epic&apos;s team makes the decisions.
             </span>
           </p>
         </div>
