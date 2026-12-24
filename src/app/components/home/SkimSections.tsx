@@ -4,7 +4,7 @@
  */
 import Link from 'next/link';
 import type { FaqLink } from '@/app/data/faqs';
-import { Check, Minus, X } from 'lucide-react';
+import { Check, Minus, X, Plus } from 'lucide-react';
 import { ACCENT, BODY, HEAD, MUTED, RULE } from '@/app/components/story/tokens';
 import { CARD } from './homeStyles';
 
@@ -313,7 +313,7 @@ export function HomeFaq({ links = {} }: { links?: Record<string, FaqLink> }) {
           <details key={f.q} className="group px-5 sm:px-6">
             <summary className={`group/row flex cursor-pointer list-none items-center justify-between gap-6 py-5 font-semibold [&::-webkit-details-marker]:hidden ${HEAD}`}>
               <h3 className="text-base sm:text-lg">{f.q}</h3>
-              <span aria-hidden="true" className={`text-2xl leading-none transition-transform duration-300 motion-reduce:transition-none group-open:rotate-[135deg] group-hover/row:rotate-[135deg] ${ACCENT}`}>+</span>
+              <Plus aria-hidden="true" className={`size-5 shrink-0 transition-transform duration-300 motion-reduce:transition-none group-open:rotate-[135deg] group-hover/row:rotate-[135deg] ${ACCENT}`} />
             </summary>
             <p className={`pb-5 -mt-1 max-w-3xl leading-relaxed ${BODY}`}>{f.a}</p>
             {f.learnMore && links[f.learnMore] && (
