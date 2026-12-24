@@ -34,7 +34,7 @@ export function Byline({
         </summary>
         <div className="absolute left-0 top-full z-30 mt-2 w-[min(34rem,85vw)] rounded-xl border border-white/15 bg-slate-900/95 p-4 text-sm leading-6 text-slate-200 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.6)] backdrop-blur">
           <p className="font-semibold">{author}, {bio.jobTitle}, Epic Global Inc.</p>
-          <p className="mt-1">{bio.bio}</p>
+          {bio.bio ? <p className="mt-1">{bio.bio}</p> : null}
         </div>
       </details>
     );
