@@ -16,7 +16,7 @@ import { CtaButton } from '@/app/components/CtaButton';
 import { DeferredMount } from '@/app/components/DeferredMount';
 import { useScrollStory, type StoryExtra } from '@/app/components/story/useScrollStory';
 import { ChapterMarker as KitChapterMarker, ChapterRail } from '@/app/components/story/StoryKit';
-import { ACCENT, BODY, CHAPTER, H2, H3, HEAD, LEAD, MUTED, PAGE_BG, QUIET_BUTTON, RULE } from '@/app/components/story/tokens';
+import { ACCENT, BODY, CHAPTER, H2, H3, HEAD, HERO_QUIET_BUTTON, LEAD, MUTED, PAGE_BG, QUIET_BUTTON, RULE } from '@/app/components/story/tokens';
 import '@/app/components/story/story.css';
 
 /** Homepage width: every chapter matches How it works (max-w-7xl), Brex Nov 16. */
@@ -250,7 +250,7 @@ export function Home({ faqLinks = {} }: { faqLinks?: Record<string, FaqLink> }) 
                 <Link
                   href="/case-studies"
                   onClick={() => trackClick('View Case Studies', 'CTA Button', { location: 'Hero Section' })}
-                  className={QUIET_BUTTON}
+                  className={HERO_QUIET_BUTTON}
                 >
                   View Case Studies
                 </Link>
